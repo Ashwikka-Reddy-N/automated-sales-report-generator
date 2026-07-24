@@ -1,0 +1,3363 @@
+order_id,date,item,category,quantity,unit_price,total,payment_method
+1000,2026-06-01,Veg Biryani,Meals,3,90,270,Cash
+1001,2026-06-01,Idli Sambar,Breakfast,1,40,40,UPI
+1002,2026-06-01,Chicken Biryani,Meals,3,130,390,Card
+1003,2026-06-01,Tea,Beverages,2,15,30,Card
+1004,2026-06-01,Veg Biryani,Meals,1,90,90,UPI
+1005,2026-06-01,Idli Sambar,Breakfast,3,40,120,Card
+1006,2026-06-01,Fried Rice,Meals,1,80,80,Wallet
+1007,2026-06-01,Idli Sambar,Breakfast,2,40,80,Cash
+1008,2026-06-01,Veg Biryani,Meals,1,90,90,Wallet
+1009,2026-06-01,Cold Coffee,Beverages,2,45,90,UPI
+1010,2026-06-01,Idli Sambar,Breakfast,2,40,80,Card
+1011,2026-06-01,Chicken Biryani,Meals,2,130,260,Card
+1012,2026-06-01,Cold Coffee,Beverages,2,45,90,Cash
+1013,2026-06-01,Veg Biryani,Meals,3,90,270,Wallet
+1014,2026-06-01,Fried Rice,Meals,1,80,80,Wallet
+1015,2026-06-01,Chicken Biryani,Meals,3,130,390,Cash
+1016,2026-06-01,Tea,Beverages,2,15,30,UPI
+1017,2026-06-01,Chicken Biryani,Meals,1,130,130,UPI
+1018,2026-06-01,Paneer Roll,Snacks,1,70,70,UPI
+1019,2026-06-01,Chicken Biryani,Meals,2,130,260,Cash
+1020,2026-06-01,Veg Sandwich,Snacks,3,50,150,Cash
+1021,2026-06-01,Masala Dosa,Breakfast,2,60,120,Cash
+1022,2026-06-01,Idli Sambar,Breakfast,3,40,120,Cash
+1023,2026-06-01,Chicken Biryani,Meals,3,130,390,UPI
+1024,2026-06-01,Fried Rice,Meals,3,80,240,UPI
+1025,2026-06-01,Masala Dosa,Breakfast,2,60,120,Wallet
+1026,2026-06-01,Paneer Roll,Snacks,3,70,210,UPI
+1027,2026-06-01,Cold Coffee,Beverages,1,45,45,UPI
+1028,2026-06-01,Veg Biryani,Meals,2,90,180,Wallet
+1029,2026-06-01,Paneer Roll,Snacks,1,70,70,UPI
+1030,2026-06-01,Tea,Beverages,3,15,45,Cash
+1031,2026-06-01,Idli Sambar,Breakfast,3,40,120,Wallet
+1032,2026-06-01,Samosa,Snacks,3,20,60,Wallet
+1033,2026-06-01,Masala Dosa,Breakfast,2,60,120,UPI
+1034,2026-06-01,Idli Sambar,Breakfast,3,40,120,Cash
+1035,2026-06-01,Tea,Beverages,2,15,30,Wallet
+1036,2026-06-01,Cold Coffee,Beverages,1,45,45,UPI
+1037,2026-06-01,Fried Rice,Meals,2,80,160,Card
+1038,2026-06-01,Veg Biryani,Meals,1,90,90,UPI
+1039,2026-06-01,Masala Dosa,Breakfast,3,60,180,Wallet
+1040,2026-06-01,Tea,Beverages,1,15,15,Wallet
+1041,2026-06-01,Samosa,Snacks,3,20,60,Wallet
+1042,2026-06-01,Fried Rice,Meals,2,80,160,Card
+1043,2026-06-01,Chicken Biryani,Meals,3,130,390,Cash
+1044,2026-06-01,Cold Coffee,Beverages,1,45,45,Cash
+1045,2026-06-01,Samosa,Snacks,1,20,20,Wallet
+1046,2026-06-01,Veg Biryani,Meals,3,90,270,Cash
+1047,2026-06-01,Fried Rice,Meals,1,80,80,Card
+1048,2026-06-01,Paneer Roll,Snacks,3,70,210,UPI
+1049,2026-06-01,Masala Dosa,Breakfast,2,60,120,UPI
+1050,2026-06-01,Fried Rice,Meals,3,80,240,Card
+1051,2026-06-01,Tea,Beverages,2,15,30,Wallet
+1052,2026-06-01,Veg Biryani,Meals,1,90,90,Cash
+1053,2026-06-01,Paneer Roll,Snacks,1,70,70,Card
+1054,2026-06-01,Idli Sambar,Breakfast,3,40,120,Card
+1055,2026-06-01,Chicken Biryani,Meals,3,130,390,Wallet
+1056,2026-06-01,Chicken Biryani,Meals,3,130,390,UPI
+1057,2026-06-01,Masala Dosa,Breakfast,3,60,180,Wallet
+1058,2026-06-01,Fried Rice,Meals,1,80,80,Cash
+1059,2026-06-01,Fried Rice,Meals,3,80,240,Wallet
+1060,2026-06-01,Idli Sambar,Breakfast,3,40,120,UPI
+1061,2026-06-01,Paneer Roll,Snacks,2,70,140,Cash
+1062,2026-06-01,Veg Sandwich,Snacks,3,50,150,Wallet
+1063,2026-06-01,Chicken Biryani,Meals,1,130,130,UPI
+1064,2026-06-01,Chicken Biryani,Meals,2,130,260,Card
+1065,2026-06-01,Tea,Beverages,3,15,45,UPI
+1066,2026-06-01,Tea,Beverages,1,15,15,Card
+1067,2026-06-01,Chicken Biryani,Meals,3,130,390,Card
+1068,2026-06-01,Idli Sambar,Breakfast,1,40,40,Card
+1069,2026-06-01,Cold Coffee,Beverages,1,45,45,UPI
+1070,2026-06-01,Paneer Roll,Snacks,3,70,210,Wallet
+1071,2026-06-01,Idli Sambar,Breakfast,3,40,120,UPI
+1072,2026-06-01,Tea,Beverages,3,15,45,Wallet
+1073,2026-06-01,Idli Sambar,Breakfast,2,40,80,Wallet
+1074,2026-06-01,Idli Sambar,Breakfast,1,40,40,Card
+1075,2026-06-01,Samosa,Snacks,2,20,40,Wallet
+1076,2026-06-01,Samosa,Snacks,2,20,40,Card
+1077,2026-06-01,Chicken Biryani,Meals,1,130,130,Wallet
+1078,2026-06-01,Cold Coffee,Beverages,1,45,45,UPI
+1079,2026-06-01,Idli Sambar,Breakfast,1,40,40,Wallet
+1080,2026-06-01,Masala Dosa,Breakfast,2,60,120,UPI
+1081,2026-06-01,Paneer Roll,Snacks,2,70,140,UPI
+1082,2026-06-01,Chicken Biryani,Meals,2,130,260,Card
+1083,2026-06-01,Veg Biryani,Meals,3,90,270,Card
+1084,2026-06-01,Chicken Biryani,Meals,1,130,130,UPI
+1085,2026-06-01,Samosa,Snacks,2,20,40,Wallet
+1086,2026-06-01,Idli Sambar,Breakfast,2,40,80,Card
+1087,2026-06-01,Masala Dosa,Breakfast,2,60,120,Card
+1088,2026-06-01,Samosa,Snacks,2,20,40,Wallet
+1089,2026-06-01,Paneer Roll,Snacks,2,70,140,Wallet
+1090,2026-06-01,Masala Dosa,Breakfast,1,60,60,Cash
+1091,2026-06-01,Idli Sambar,Breakfast,1,40,40,Card
+1092,2026-06-01,Cold Coffee,Beverages,1,45,45,Card
+1093,2026-06-01,Tea,Beverages,2,15,30,UPI
+1094,2026-06-02,Fried Rice,Meals,1,80,80,UPI
+1095,2026-06-02,Chicken Biryani,Meals,3,130,390,Card
+1096,2026-06-02,Idli Sambar,Breakfast,2,40,80,Card
+1097,2026-06-02,Tea,Beverages,1,15,15,Card
+1098,2026-06-02,Tea,Beverages,1,15,15,Wallet
+1099,2026-06-02,Tea,Beverages,3,15,45,Cash
+1100,2026-06-02,Paneer Roll,Snacks,1,70,70,Cash
+1101,2026-06-02,Idli Sambar,Breakfast,2,40,80,Wallet
+1102,2026-06-02,Masala Dosa,Breakfast,3,60,180,Cash
+1103,2026-06-02,Veg Sandwich,Snacks,2,50,100,Card
+1104,2026-06-02,Veg Biryani,Meals,2,90,180,Card
+1105,2026-06-02,Chicken Biryani,Meals,3,130,390,UPI
+1106,2026-06-02,Fried Rice,Meals,2,80,160,UPI
+1107,2026-06-02,Cold Coffee,Beverages,1,45,45,UPI
+1108,2026-06-02,Cold Coffee,Beverages,2,45,90,UPI
+1109,2026-06-02,Veg Sandwich,Snacks,3,50,150,Cash
+1110,2026-06-02,Tea,Beverages,3,15,45,Card
+1111,2026-06-02,Fried Rice,Meals,2,80,160,Card
+1112,2026-06-02,Masala Dosa,Breakfast,2,60,120,Card
+1113,2026-06-02,Chicken Biryani,Meals,3,130,390,UPI
+1114,2026-06-02,Paneer Roll,Snacks,2,70,140,UPI
+1115,2026-06-02,Cold Coffee,Beverages,1,45,45,Cash
+1116,2026-06-02,Fried Rice,Meals,2,80,160,Cash
+1117,2026-06-02,Veg Biryani,Meals,1,90,90,Wallet
+1118,2026-06-02,Paneer Roll,Snacks,1,70,70,Card
+1119,2026-06-02,Cold Coffee,Beverages,1,45,45,Cash
+1120,2026-06-02,Masala Dosa,Breakfast,3,60,180,Wallet
+1121,2026-06-02,Fried Rice,Meals,3,80,240,Wallet
+1122,2026-06-02,Fried Rice,Meals,1,80,80,Card
+1123,2026-06-02,Chicken Biryani,Meals,3,130,390,UPI
+1124,2026-06-02,Fried Rice,Meals,1,80,80,Cash
+1125,2026-06-02,Tea,Beverages,3,15,45,UPI
+1126,2026-06-02,Samosa,Snacks,1,20,20,Card
+1127,2026-06-02,Paneer Roll,Snacks,2,70,140,Card
+1128,2026-06-02,Cold Coffee,Beverages,1,45,45,UPI
+1129,2026-06-02,Chicken Biryani,Meals,2,130,260,Wallet
+1130,2026-06-02,Tea,Beverages,3,15,45,UPI
+1131,2026-06-02,Idli Sambar,Breakfast,1,40,40,UPI
+1132,2026-06-02,Samosa,Snacks,1,20,20,UPI
+1133,2026-06-02,Cold Coffee,Beverages,2,45,90,UPI
+1134,2026-06-02,Paneer Roll,Snacks,1,70,70,Card
+1135,2026-06-02,Samosa,Snacks,1,20,20,Wallet
+1136,2026-06-02,Idli Sambar,Breakfast,1,40,40,Wallet
+1137,2026-06-02,Cold Coffee,Beverages,2,45,90,UPI
+1138,2026-06-02,Idli Sambar,Breakfast,1,40,40,UPI
+1139,2026-06-02,Samosa,Snacks,2,20,40,Cash
+1140,2026-06-02,Chicken Biryani,Meals,2,130,260,Cash
+1141,2026-06-02,Fried Rice,Meals,2,80,160,Cash
+1142,2026-06-02,Veg Biryani,Meals,1,90,90,Cash
+1143,2026-06-02,Masala Dosa,Breakfast,3,60,180,Cash
+1144,2026-06-02,Veg Biryani,Meals,1,90,90,Wallet
+1145,2026-06-02,Cold Coffee,Beverages,3,45,135,Cash
+1146,2026-06-02,Samosa,Snacks,3,20,60,Card
+1147,2026-06-02,Samosa,Snacks,3,20,60,UPI
+1148,2026-06-02,Paneer Roll,Snacks,1,70,70,Wallet
+1149,2026-06-02,Veg Biryani,Meals,3,90,270,UPI
+1150,2026-06-02,Cold Coffee,Beverages,2,45,90,Card
+1151,2026-06-02,Cold Coffee,Beverages,3,45,135,Cash
+1152,2026-06-02,Chicken Biryani,Meals,3,130,390,Cash
+1153,2026-06-02,Fried Rice,Meals,2,80,160,Wallet
+1154,2026-06-02,Cold Coffee,Beverages,2,45,90,Cash
+1155,2026-06-02,Fried Rice,Meals,1,80,80,UPI
+1156,2026-06-02,Samosa,Snacks,3,20,60,Wallet
+1157,2026-06-02,Masala Dosa,Breakfast,3,60,180,Cash
+1158,2026-06-02,Samosa,Snacks,3,20,60,Card
+1159,2026-06-02,Paneer Roll,Snacks,2,70,140,UPI
+1160,2026-06-02,Samosa,Snacks,3,20,60,Cash
+1161,2026-06-02,Veg Sandwich,Snacks,2,50,100,Wallet
+1162,2026-06-02,Idli Sambar,Breakfast,3,40,120,Wallet
+1163,2026-06-02,Masala Dosa,Breakfast,3,60,180,Card
+1164,2026-06-02,Paneer Roll,Snacks,3,70,210,Cash
+1165,2026-06-02,Chicken Biryani,Meals,1,130,130,Cash
+1166,2026-06-02,Idli Sambar,Breakfast,1,40,40,UPI
+1167,2026-06-02,Veg Biryani,Meals,1,90,90,UPI
+1168,2026-06-02,Veg Sandwich,Snacks,3,50,150,Card
+1169,2026-06-02,Veg Sandwich,Snacks,2,50,100,UPI
+1170,2026-06-02,Samosa,Snacks,2,20,40,Wallet
+1171,2026-06-02,Idli Sambar,Breakfast,1,40,40,Card
+1172,2026-06-02,Chicken Biryani,Meals,2,130,260,UPI
+1173,2026-06-02,Masala Dosa,Breakfast,3,60,180,Wallet
+1174,2026-06-02,Veg Biryani,Meals,3,90,270,UPI
+1175,2026-06-02,Chicken Biryani,Meals,2,130,260,UPI
+1176,2026-06-02,Veg Sandwich,Snacks,3,50,150,Cash
+1177,2026-06-02,Veg Sandwich,Snacks,3,50,150,Wallet
+1178,2026-06-02,Fried Rice,Meals,2,80,160,UPI
+1179,2026-06-02,Veg Sandwich,Snacks,2,50,100,Cash
+1180,2026-06-02,Idli Sambar,Breakfast,3,40,120,Cash
+1181,2026-06-03,Veg Sandwich,Snacks,3,50,150,UPI
+1182,2026-06-03,Paneer Roll,Snacks,2,70,140,Card
+1183,2026-06-03,Paneer Roll,Snacks,1,70,70,Cash
+1184,2026-06-03,Cold Coffee,Beverages,2,45,90,Card
+1185,2026-06-03,Masala Dosa,Breakfast,1,60,60,UPI
+1186,2026-06-03,Samosa,Snacks,3,20,60,UPI
+1187,2026-06-03,Idli Sambar,Breakfast,1,40,40,Wallet
+1188,2026-06-03,Samosa,Snacks,2,20,40,Wallet
+1189,2026-06-03,Samosa,Snacks,1,20,20,UPI
+1190,2026-06-03,Samosa,Snacks,2,20,40,Card
+1191,2026-06-03,Tea,Beverages,2,15,30,Wallet
+1192,2026-06-03,Veg Biryani,Meals,2,90,180,Cash
+1193,2026-06-03,Samosa,Snacks,2,20,40,UPI
+1194,2026-06-03,Veg Sandwich,Snacks,1,50,50,Cash
+1195,2026-06-03,Samosa,Snacks,2,20,40,Card
+1196,2026-06-03,Samosa,Snacks,2,20,40,Wallet
+1197,2026-06-03,Masala Dosa,Breakfast,2,60,120,UPI
+1198,2026-06-03,Tea,Beverages,3,15,45,Card
+1199,2026-06-03,Samosa,Snacks,3,20,60,Card
+1200,2026-06-03,Chicken Biryani,Meals,3,130,390,Wallet
+1201,2026-06-03,Masala Dosa,Breakfast,2,60,120,UPI
+1202,2026-06-03,Veg Biryani,Meals,2,90,180,Wallet
+1203,2026-06-03,Cold Coffee,Beverages,1,45,45,Wallet
+1204,2026-06-03,Cold Coffee,Beverages,2,45,90,Wallet
+1205,2026-06-03,Paneer Roll,Snacks,2,70,140,Cash
+1206,2026-06-03,Chicken Biryani,Meals,2,130,260,Card
+1207,2026-06-03,Fried Rice,Meals,1,80,80,Cash
+1208,2026-06-03,Idli Sambar,Breakfast,3,40,120,Card
+1209,2026-06-03,Veg Biryani,Meals,1,90,90,UPI
+1210,2026-06-03,Idli Sambar,Breakfast,1,40,40,UPI
+1211,2026-06-03,Idli Sambar,Breakfast,1,40,40,Wallet
+1212,2026-06-03,Chicken Biryani,Meals,3,130,390,UPI
+1213,2026-06-03,Veg Sandwich,Snacks,3,50,150,Cash
+1214,2026-06-03,Cold Coffee,Beverages,1,45,45,Card
+1215,2026-06-03,Masala Dosa,Breakfast,2,60,120,Card
+1216,2026-06-03,Tea,Beverages,1,15,15,Cash
+1217,2026-06-03,Tea,Beverages,3,15,45,Wallet
+1218,2026-06-03,Samosa,Snacks,3,20,60,UPI
+1219,2026-06-03,Chicken Biryani,Meals,3,130,390,UPI
+1220,2026-06-03,Chicken Biryani,Meals,3,130,390,Cash
+1221,2026-06-03,Tea,Beverages,1,15,15,Card
+1222,2026-06-03,Cold Coffee,Beverages,3,45,135,Wallet
+1223,2026-06-03,Cold Coffee,Beverages,1,45,45,Cash
+1224,2026-06-03,Veg Biryani,Meals,2,90,180,Wallet
+1225,2026-06-03,Chicken Biryani,Meals,2,130,260,Cash
+1226,2026-06-03,Veg Sandwich,Snacks,3,50,150,UPI
+1227,2026-06-03,Samosa,Snacks,1,20,20,Cash
+1228,2026-06-03,Tea,Beverages,3,15,45,Wallet
+1229,2026-06-03,Veg Sandwich,Snacks,2,50,100,Cash
+1230,2026-06-03,Cold Coffee,Beverages,1,45,45,Card
+1231,2026-06-03,Paneer Roll,Snacks,2,70,140,UPI
+1232,2026-06-03,Veg Sandwich,Snacks,3,50,150,Wallet
+1233,2026-06-03,Cold Coffee,Beverages,1,45,45,Wallet
+1234,2026-06-03,Cold Coffee,Beverages,1,45,45,Wallet
+1235,2026-06-03,Idli Sambar,Breakfast,2,40,80,Cash
+1236,2026-06-03,Cold Coffee,Beverages,2,45,90,Cash
+1237,2026-06-03,Fried Rice,Meals,1,80,80,UPI
+1238,2026-06-03,Chicken Biryani,Meals,1,130,130,Wallet
+1239,2026-06-03,Veg Sandwich,Snacks,3,50,150,UPI
+1240,2026-06-03,Veg Sandwich,Snacks,3,50,150,Wallet
+1241,2026-06-03,Veg Sandwich,Snacks,1,50,50,Card
+1242,2026-06-03,Paneer Roll,Snacks,1,70,70,Wallet
+1243,2026-06-03,Idli Sambar,Breakfast,2,40,80,Cash
+1244,2026-06-03,Veg Sandwich,Snacks,3,50,150,Cash
+1245,2026-06-03,Samosa,Snacks,3,20,60,Cash
+1246,2026-06-03,Cold Coffee,Beverages,3,45,135,Wallet
+1247,2026-06-03,Paneer Roll,Snacks,2,70,140,Cash
+1248,2026-06-03,Idli Sambar,Breakfast,1,40,40,UPI
+1249,2026-06-03,Cold Coffee,Beverages,1,45,45,UPI
+1250,2026-06-03,Idli Sambar,Breakfast,1,40,40,Wallet
+1251,2026-06-03,Paneer Roll,Snacks,3,70,210,Cash
+1252,2026-06-03,Chicken Biryani,Meals,1,130,130,Cash
+1253,2026-06-03,Idli Sambar,Breakfast,2,40,80,UPI
+1254,2026-06-03,Paneer Roll,Snacks,1,70,70,UPI
+1255,2026-06-03,Paneer Roll,Snacks,1,70,70,Card
+1256,2026-06-03,Fried Rice,Meals,2,80,160,UPI
+1257,2026-06-03,Veg Sandwich,Snacks,1,50,50,Card
+1258,2026-06-03,Tea,Beverages,2,15,30,Wallet
+1259,2026-06-03,Veg Sandwich,Snacks,2,50,100,Cash
+1260,2026-06-03,Masala Dosa,Breakfast,1,60,60,Cash
+1261,2026-06-03,Veg Sandwich,Snacks,1,50,50,Card
+1262,2026-06-03,Samosa,Snacks,2,20,40,Card
+1263,2026-06-03,Tea,Beverages,3,15,45,Card
+1264,2026-06-03,Masala Dosa,Breakfast,1,60,60,Cash
+1265,2026-06-03,Chicken Biryani,Meals,1,130,130,Card
+1266,2026-06-03,Fried Rice,Meals,2,80,160,UPI
+1267,2026-06-03,Fried Rice,Meals,2,80,160,Wallet
+1268,2026-06-03,Veg Sandwich,Snacks,2,50,100,Wallet
+1269,2026-06-03,Paneer Roll,Snacks,3,70,210,Card
+1270,2026-06-03,Tea,Beverages,3,15,45,Card
+1271,2026-06-03,Idli Sambar,Breakfast,3,40,120,UPI
+1272,2026-06-03,Paneer Roll,Snacks,3,70,210,Card
+1273,2026-06-03,Masala Dosa,Breakfast,1,60,60,UPI
+1274,2026-06-03,Fried Rice,Meals,1,80,80,UPI
+1275,2026-06-03,Veg Biryani,Meals,2,90,180,Wallet
+1276,2026-06-03,Tea,Beverages,2,15,30,Cash
+1277,2026-06-03,Veg Biryani,Meals,1,90,90,Cash
+1278,2026-06-03,Paneer Roll,Snacks,3,70,210,Wallet
+1279,2026-06-03,Chicken Biryani,Meals,3,130,390,UPI
+1280,2026-06-03,Paneer Roll,Snacks,3,70,210,UPI
+1281,2026-06-03,Samosa,Snacks,1,20,20,UPI
+1282,2026-06-03,Masala Dosa,Breakfast,2,60,120,UPI
+1283,2026-06-03,Chicken Biryani,Meals,1,130,130,UPI
+1284,2026-06-03,Paneer Roll,Snacks,3,70,210,Cash
+1285,2026-06-03,Veg Sandwich,Snacks,1,50,50,Wallet
+1286,2026-06-03,Paneer Roll,Snacks,3,70,210,Wallet
+1287,2026-06-03,Paneer Roll,Snacks,3,70,210,Wallet
+1288,2026-06-03,Veg Sandwich,Snacks,1,50,50,Card
+1289,2026-06-03,Samosa,Snacks,3,20,60,Cash
+1290,2026-06-03,Tea,Beverages,2,15,30,Card
+1291,2026-06-03,Chicken Biryani,Meals,1,130,130,Card
+1292,2026-06-03,Paneer Roll,Snacks,3,70,210,Card
+1293,2026-06-03,Masala Dosa,Breakfast,2,60,120,Wallet
+1294,2026-06-03,Paneer Roll,Snacks,1,70,70,Wallet
+1295,2026-06-03,Veg Sandwich,Snacks,1,50,50,Wallet
+1296,2026-06-03,Cold Coffee,Beverages,2,45,90,Cash
+1297,2026-06-03,Cold Coffee,Beverages,3,45,135,Card
+1298,2026-06-03,Masala Dosa,Breakfast,2,60,120,Wallet
+1299,2026-06-03,Veg Sandwich,Snacks,2,50,100,Wallet
+1300,2026-06-03,Fried Rice,Meals,1,80,80,Wallet
+1301,2026-06-03,Chicken Biryani,Meals,2,130,260,Cash
+1302,2026-06-03,Cold Coffee,Beverages,1,45,45,Wallet
+1303,2026-06-03,Fried Rice,Meals,1,80,80,Wallet
+1304,2026-06-03,Samosa,Snacks,1,20,20,UPI
+1305,2026-06-03,Fried Rice,Meals,2,80,160,Wallet
+1306,2026-06-03,Veg Sandwich,Snacks,1,50,50,UPI
+1307,2026-06-03,Paneer Roll,Snacks,3,70,210,UPI
+1308,2026-06-03,Paneer Roll,Snacks,2,70,140,Wallet
+1309,2026-06-03,Chicken Biryani,Meals,1,130,130,UPI
+1310,2026-06-03,Masala Dosa,Breakfast,2,60,120,Card
+1311,2026-06-03,Fried Rice,Meals,2,80,160,Card
+1312,2026-06-03,Idli Sambar,Breakfast,1,40,40,Wallet
+1313,2026-06-03,Chicken Biryani,Meals,3,130,390,UPI
+1314,2026-06-03,Veg Sandwich,Snacks,3,50,150,Cash
+1315,2026-06-03,Fried Rice,Meals,3,80,240,Cash
+1316,2026-06-03,Samosa,Snacks,2,20,40,Wallet
+1317,2026-06-03,Idli Sambar,Breakfast,2,40,80,UPI
+1318,2026-06-03,Samosa,Snacks,1,20,20,UPI
+1319,2026-06-03,Chicken Biryani,Meals,2,130,260,Wallet
+1320,2026-06-03,Cold Coffee,Beverages,3,45,135,Cash
+1321,2026-06-03,Veg Biryani,Meals,2,90,180,Cash
+1322,2026-06-03,Tea,Beverages,3,15,45,Wallet
+1323,2026-06-03,Masala Dosa,Breakfast,2,60,120,Wallet
+1324,2026-06-03,Cold Coffee,Beverages,2,45,90,Wallet
+1325,2026-06-03,Veg Sandwich,Snacks,2,50,100,UPI
+1326,2026-06-03,Idli Sambar,Breakfast,3,40,120,Wallet
+1327,2026-06-04,Samosa,Snacks,1,20,20,Cash
+1328,2026-06-04,Veg Sandwich,Snacks,3,50,150,Wallet
+1329,2026-06-04,Samosa,Snacks,3,20,60,UPI
+1330,2026-06-04,Veg Sandwich,Snacks,1,50,50,UPI
+1331,2026-06-04,Fried Rice,Meals,3,80,240,Cash
+1332,2026-06-04,Chicken Biryani,Meals,2,130,260,Card
+1333,2026-06-04,Fried Rice,Meals,2,80,160,Card
+1334,2026-06-04,Masala Dosa,Breakfast,2,60,120,UPI
+1335,2026-06-04,Chicken Biryani,Meals,2,130,260,Cash
+1336,2026-06-04,Cold Coffee,Beverages,3,45,135,Wallet
+1337,2026-06-04,Chicken Biryani,Meals,2,130,260,Wallet
+1338,2026-06-04,Cold Coffee,Beverages,3,45,135,Wallet
+1339,2026-06-04,Fried Rice,Meals,1,80,80,Card
+1340,2026-06-04,Idli Sambar,Breakfast,3,40,120,Cash
+1341,2026-06-04,Idli Sambar,Breakfast,3,40,120,Card
+1342,2026-06-04,Samosa,Snacks,1,20,20,Card
+1343,2026-06-04,Veg Sandwich,Snacks,1,50,50,Cash
+1344,2026-06-04,Veg Biryani,Meals,1,90,90,Cash
+1345,2026-06-04,Veg Biryani,Meals,2,90,180,Cash
+1346,2026-06-04,Cold Coffee,Beverages,2,45,90,UPI
+1347,2026-06-04,Idli Sambar,Breakfast,3,40,120,Wallet
+1348,2026-06-04,Tea,Beverages,3,15,45,UPI
+1349,2026-06-04,Masala Dosa,Breakfast,1,60,60,Card
+1350,2026-06-04,Tea,Beverages,2,15,30,UPI
+1351,2026-06-04,Veg Sandwich,Snacks,3,50,150,UPI
+1352,2026-06-04,Idli Sambar,Breakfast,2,40,80,Cash
+1353,2026-06-04,Veg Sandwich,Snacks,2,50,100,Card
+1354,2026-06-04,Veg Sandwich,Snacks,2,50,100,UPI
+1355,2026-06-04,Chicken Biryani,Meals,2,130,260,Cash
+1356,2026-06-04,Tea,Beverages,2,15,30,Wallet
+1357,2026-06-04,Paneer Roll,Snacks,2,70,140,Cash
+1358,2026-06-04,Idli Sambar,Breakfast,2,40,80,Wallet
+1359,2026-06-04,Chicken Biryani,Meals,1,130,130,Wallet
+1360,2026-06-04,Tea,Beverages,2,15,30,Cash
+1361,2026-06-04,Paneer Roll,Snacks,1,70,70,Wallet
+1362,2026-06-04,Paneer Roll,Snacks,1,70,70,Card
+1363,2026-06-04,Tea,Beverages,3,15,45,Wallet
+1364,2026-06-04,Paneer Roll,Snacks,1,70,70,Cash
+1365,2026-06-04,Idli Sambar,Breakfast,3,40,120,UPI
+1366,2026-06-04,Tea,Beverages,2,15,30,UPI
+1367,2026-06-04,Chicken Biryani,Meals,3,130,390,Card
+1368,2026-06-04,Paneer Roll,Snacks,2,70,140,Card
+1369,2026-06-04,Tea,Beverages,2,15,30,UPI
+1370,2026-06-04,Chicken Biryani,Meals,2,130,260,Cash
+1371,2026-06-04,Samosa,Snacks,1,20,20,UPI
+1372,2026-06-04,Masala Dosa,Breakfast,3,60,180,Cash
+1373,2026-06-04,Fried Rice,Meals,3,80,240,Cash
+1374,2026-06-04,Masala Dosa,Breakfast,2,60,120,Wallet
+1375,2026-06-04,Paneer Roll,Snacks,3,70,210,Cash
+1376,2026-06-04,Chicken Biryani,Meals,2,130,260,Card
+1377,2026-06-04,Masala Dosa,Breakfast,1,60,60,Wallet
+1378,2026-06-04,Fried Rice,Meals,2,80,160,Card
+1379,2026-06-04,Samosa,Snacks,1,20,20,Cash
+1380,2026-06-04,Fried Rice,Meals,1,80,80,Wallet
+1381,2026-06-04,Cold Coffee,Beverages,3,45,135,Cash
+1382,2026-06-04,Tea,Beverages,2,15,30,Cash
+1383,2026-06-04,Chicken Biryani,Meals,3,130,390,UPI
+1384,2026-06-04,Veg Sandwich,Snacks,1,50,50,Cash
+1385,2026-06-04,Tea,Beverages,1,15,15,Card
+1386,2026-06-04,Veg Sandwich,Snacks,3,50,150,Cash
+1387,2026-06-04,Samosa,Snacks,1,20,20,UPI
+1388,2026-06-04,Veg Biryani,Meals,1,90,90,Cash
+1389,2026-06-04,Veg Sandwich,Snacks,1,50,50,Card
+1390,2026-06-04,Idli Sambar,Breakfast,3,40,120,UPI
+1391,2026-06-04,Samosa,Snacks,2,20,40,Cash
+1392,2026-06-04,Fried Rice,Meals,2,80,160,UPI
+1393,2026-06-04,Samosa,Snacks,3,20,60,Card
+1394,2026-06-04,Veg Sandwich,Snacks,3,50,150,Wallet
+1395,2026-06-04,Paneer Roll,Snacks,1,70,70,Cash
+1396,2026-06-04,Idli Sambar,Breakfast,2,40,80,Wallet
+1397,2026-06-04,Idli Sambar,Breakfast,2,40,80,Card
+1398,2026-06-04,Cold Coffee,Beverages,3,45,135,Cash
+1399,2026-06-04,Veg Biryani,Meals,2,90,180,Cash
+1400,2026-06-04,Idli Sambar,Breakfast,1,40,40,Wallet
+1401,2026-06-04,Chicken Biryani,Meals,3,130,390,UPI
+1402,2026-06-04,Tea,Beverages,1,15,15,Card
+1403,2026-06-04,Cold Coffee,Beverages,1,45,45,UPI
+1404,2026-06-04,Tea,Beverages,1,15,15,Card
+1405,2026-06-04,Fried Rice,Meals,1,80,80,UPI
+1406,2026-06-04,Idli Sambar,Breakfast,2,40,80,UPI
+1407,2026-06-04,Tea,Beverages,1,15,15,Cash
+1408,2026-06-04,Masala Dosa,Breakfast,1,60,60,Cash
+1409,2026-06-04,Masala Dosa,Breakfast,1,60,60,Card
+1410,2026-06-04,Masala Dosa,Breakfast,1,60,60,Cash
+1411,2026-06-04,Idli Sambar,Breakfast,3,40,120,Cash
+1412,2026-06-04,Veg Biryani,Meals,1,90,90,Cash
+1413,2026-06-04,Veg Biryani,Meals,1,90,90,Wallet
+1414,2026-06-04,Fried Rice,Meals,1,80,80,Card
+1415,2026-06-04,Veg Sandwich,Snacks,2,50,100,Cash
+1416,2026-06-04,Fried Rice,Meals,3,80,240,Card
+1417,2026-06-04,Veg Sandwich,Snacks,3,50,150,UPI
+1418,2026-06-04,Tea,Beverages,1,15,15,Cash
+1419,2026-06-04,Veg Sandwich,Snacks,3,50,150,Card
+1420,2026-06-04,Veg Biryani,Meals,2,90,180,Wallet
+1421,2026-06-04,Samosa,Snacks,3,20,60,Card
+1422,2026-06-04,Veg Sandwich,Snacks,3,50,150,Wallet
+1423,2026-06-04,Chicken Biryani,Meals,1,130,130,Cash
+1424,2026-06-04,Tea,Beverages,1,15,15,Card
+1425,2026-06-04,Masala Dosa,Breakfast,2,60,120,Cash
+1426,2026-06-04,Samosa,Snacks,3,20,60,Cash
+1427,2026-06-04,Veg Sandwich,Snacks,3,50,150,Wallet
+1428,2026-06-04,Chicken Biryani,Meals,3,130,390,Card
+1429,2026-06-04,Fried Rice,Meals,3,80,240,UPI
+1430,2026-06-04,Samosa,Snacks,2,20,40,UPI
+1431,2026-06-04,Samosa,Snacks,2,20,40,Wallet
+1432,2026-06-04,Samosa,Snacks,2,20,40,Card
+1433,2026-06-04,Cold Coffee,Beverages,2,45,90,Cash
+1434,2026-06-04,Paneer Roll,Snacks,2,70,140,UPI
+1435,2026-06-04,Veg Sandwich,Snacks,1,50,50,Card
+1436,2026-06-05,Chicken Biryani,Meals,2,130,260,Card
+1437,2026-06-05,Cold Coffee,Beverages,1,45,45,Card
+1438,2026-06-05,Tea,Beverages,3,15,45,Cash
+1439,2026-06-05,Chicken Biryani,Meals,2,130,260,Cash
+1440,2026-06-05,Samosa,Snacks,3,20,60,Card
+1441,2026-06-05,Paneer Roll,Snacks,3,70,210,Cash
+1442,2026-06-05,Cold Coffee,Beverages,1,45,45,UPI
+1443,2026-06-05,Masala Dosa,Breakfast,3,60,180,Wallet
+1444,2026-06-05,Idli Sambar,Breakfast,1,40,40,Cash
+1445,2026-06-05,Fried Rice,Meals,2,80,160,Card
+1446,2026-06-05,Paneer Roll,Snacks,3,70,210,UPI
+1447,2026-06-05,Samosa,Snacks,3,20,60,Card
+1448,2026-06-05,Tea,Beverages,3,15,45,Cash
+1449,2026-06-05,Veg Biryani,Meals,1,90,90,Cash
+1450,2026-06-05,Paneer Roll,Snacks,2,70,140,Cash
+1451,2026-06-05,Veg Biryani,Meals,1,90,90,UPI
+1452,2026-06-05,Tea,Beverages,3,15,45,Wallet
+1453,2026-06-05,Chicken Biryani,Meals,1,130,130,Card
+1454,2026-06-05,Chicken Biryani,Meals,3,130,390,UPI
+1455,2026-06-05,Samosa,Snacks,2,20,40,Wallet
+1456,2026-06-05,Cold Coffee,Beverages,1,45,45,Cash
+1457,2026-06-05,Paneer Roll,Snacks,3,70,210,Cash
+1458,2026-06-05,Tea,Beverages,3,15,45,Card
+1459,2026-06-05,Veg Biryani,Meals,1,90,90,UPI
+1460,2026-06-05,Tea,Beverages,1,15,15,Card
+1461,2026-06-05,Paneer Roll,Snacks,2,70,140,Wallet
+1462,2026-06-05,Veg Sandwich,Snacks,3,50,150,Wallet
+1463,2026-06-05,Samosa,Snacks,2,20,40,UPI
+1464,2026-06-05,Fried Rice,Meals,1,80,80,Cash
+1465,2026-06-05,Samosa,Snacks,1,20,20,Cash
+1466,2026-06-05,Tea,Beverages,2,15,30,Cash
+1467,2026-06-05,Veg Biryani,Meals,1,90,90,Wallet
+1468,2026-06-05,Tea,Beverages,1,15,15,Card
+1469,2026-06-05,Idli Sambar,Breakfast,2,40,80,UPI
+1470,2026-06-05,Masala Dosa,Breakfast,2,60,120,Cash
+1471,2026-06-05,Cold Coffee,Beverages,1,45,45,Card
+1472,2026-06-05,Veg Sandwich,Snacks,3,50,150,Wallet
+1473,2026-06-05,Masala Dosa,Breakfast,1,60,60,Wallet
+1474,2026-06-05,Fried Rice,Meals,3,80,240,UPI
+1475,2026-06-05,Fried Rice,Meals,3,80,240,Cash
+1476,2026-06-05,Chicken Biryani,Meals,2,130,260,Card
+1477,2026-06-05,Samosa,Snacks,1,20,20,Wallet
+1478,2026-06-05,Chicken Biryani,Meals,2,130,260,Wallet
+1479,2026-06-05,Tea,Beverages,2,15,30,Wallet
+1480,2026-06-05,Paneer Roll,Snacks,1,70,70,Wallet
+1481,2026-06-05,Veg Biryani,Meals,2,90,180,UPI
+1482,2026-06-05,Tea,Beverages,2,15,30,Cash
+1483,2026-06-05,Chicken Biryani,Meals,2,130,260,Card
+1484,2026-06-05,Idli Sambar,Breakfast,2,40,80,Wallet
+1485,2026-06-05,Fried Rice,Meals,1,80,80,Wallet
+1486,2026-06-05,Paneer Roll,Snacks,3,70,210,Cash
+1487,2026-06-05,Idli Sambar,Breakfast,2,40,80,UPI
+1488,2026-06-05,Chicken Biryani,Meals,3,130,390,Card
+1489,2026-06-05,Fried Rice,Meals,3,80,240,UPI
+1490,2026-06-05,Cold Coffee,Beverages,2,45,90,UPI
+1491,2026-06-05,Idli Sambar,Breakfast,1,40,40,UPI
+1492,2026-06-05,Paneer Roll,Snacks,1,70,70,UPI
+1493,2026-06-05,Tea,Beverages,1,15,15,Card
+1494,2026-06-05,Masala Dosa,Breakfast,3,60,180,Wallet
+1495,2026-06-05,Veg Sandwich,Snacks,3,50,150,Wallet
+1496,2026-06-05,Tea,Beverages,3,15,45,Cash
+1497,2026-06-05,Cold Coffee,Beverages,1,45,45,Wallet
+1498,2026-06-05,Chicken Biryani,Meals,2,130,260,Wallet
+1499,2026-06-05,Paneer Roll,Snacks,2,70,140,Card
+1500,2026-06-05,Cold Coffee,Beverages,3,45,135,Card
+1501,2026-06-05,Paneer Roll,Snacks,2,70,140,Wallet
+1502,2026-06-05,Veg Biryani,Meals,1,90,90,Cash
+1503,2026-06-05,Paneer Roll,Snacks,1,70,70,Card
+1504,2026-06-05,Tea,Beverages,3,15,45,Wallet
+1505,2026-06-05,Veg Sandwich,Snacks,3,50,150,Card
+1506,2026-06-05,Veg Sandwich,Snacks,3,50,150,UPI
+1507,2026-06-05,Cold Coffee,Beverages,3,45,135,Wallet
+1508,2026-06-05,Fried Rice,Meals,1,80,80,Card
+1509,2026-06-05,Veg Sandwich,Snacks,1,50,50,Cash
+1510,2026-06-05,Chicken Biryani,Meals,3,130,390,UPI
+1511,2026-06-05,Veg Biryani,Meals,1,90,90,Wallet
+1512,2026-06-05,Veg Sandwich,Snacks,3,50,150,UPI
+1513,2026-06-05,Cold Coffee,Beverages,2,45,90,Cash
+1514,2026-06-05,Samosa,Snacks,2,20,40,Cash
+1515,2026-06-05,Tea,Beverages,1,15,15,Cash
+1516,2026-06-05,Chicken Biryani,Meals,2,130,260,Card
+1517,2026-06-05,Fried Rice,Meals,3,80,240,Wallet
+1518,2026-06-05,Paneer Roll,Snacks,2,70,140,UPI
+1519,2026-06-05,Cold Coffee,Beverages,1,45,45,UPI
+1520,2026-06-05,Cold Coffee,Beverages,2,45,90,Wallet
+1521,2026-06-05,Masala Dosa,Breakfast,3,60,180,Card
+1522,2026-06-05,Paneer Roll,Snacks,3,70,210,Wallet
+1523,2026-06-05,Cold Coffee,Beverages,1,45,45,Card
+1524,2026-06-05,Samosa,Snacks,3,20,60,Cash
+1525,2026-06-05,Veg Biryani,Meals,2,90,180,Cash
+1526,2026-06-06,Idli Sambar,Breakfast,2,40,80,Wallet
+1527,2026-06-06,Idli Sambar,Breakfast,1,40,40,UPI
+1528,2026-06-06,Masala Dosa,Breakfast,1,60,60,Cash
+1529,2026-06-06,Chicken Biryani,Meals,3,130,390,Card
+1530,2026-06-06,Cold Coffee,Beverages,3,45,135,UPI
+1531,2026-06-06,Tea,Beverages,2,15,30,UPI
+1532,2026-06-06,Masala Dosa,Breakfast,1,60,60,UPI
+1533,2026-06-06,Veg Sandwich,Snacks,1,50,50,Wallet
+1534,2026-06-06,Cold Coffee,Beverages,3,45,135,UPI
+1535,2026-06-06,Veg Sandwich,Snacks,3,50,150,Cash
+1536,2026-06-06,Veg Sandwich,Snacks,1,50,50,UPI
+1537,2026-06-06,Paneer Roll,Snacks,2,70,140,UPI
+1538,2026-06-06,Cold Coffee,Beverages,3,45,135,Wallet
+1539,2026-06-06,Veg Sandwich,Snacks,2,50,100,Wallet
+1540,2026-06-06,Fried Rice,Meals,3,80,240,Wallet
+1541,2026-06-06,Masala Dosa,Breakfast,1,60,60,UPI
+1542,2026-06-06,Paneer Roll,Snacks,1,70,70,Wallet
+1543,2026-06-06,Cold Coffee,Beverages,3,45,135,Card
+1544,2026-06-06,Fried Rice,Meals,1,80,80,Cash
+1545,2026-06-06,Chicken Biryani,Meals,1,130,130,Cash
+1546,2026-06-06,Veg Sandwich,Snacks,3,50,150,UPI
+1547,2026-06-06,Samosa,Snacks,1,20,20,UPI
+1548,2026-06-06,Veg Sandwich,Snacks,2,50,100,Card
+1549,2026-06-06,Samosa,Snacks,1,20,20,Wallet
+1550,2026-06-06,Fried Rice,Meals,2,80,160,UPI
+1551,2026-06-06,Samosa,Snacks,1,20,20,Cash
+1552,2026-06-06,Idli Sambar,Breakfast,1,40,40,Cash
+1553,2026-06-06,Chicken Biryani,Meals,3,130,390,Cash
+1554,2026-06-06,Masala Dosa,Breakfast,1,60,60,Card
+1555,2026-06-06,Paneer Roll,Snacks,2,70,140,UPI
+1556,2026-06-06,Veg Sandwich,Snacks,2,50,100,Card
+1557,2026-06-06,Chicken Biryani,Meals,1,130,130,Cash
+1558,2026-06-06,Idli Sambar,Breakfast,1,40,40,Wallet
+1559,2026-06-06,Chicken Biryani,Meals,2,130,260,UPI
+1560,2026-06-06,Paneer Roll,Snacks,1,70,70,Card
+1561,2026-06-06,Idli Sambar,Breakfast,2,40,80,Wallet
+1562,2026-06-06,Chicken Biryani,Meals,1,130,130,Wallet
+1563,2026-06-06,Tea,Beverages,3,15,45,Card
+1564,2026-06-06,Fried Rice,Meals,3,80,240,UPI
+1565,2026-06-06,Masala Dosa,Breakfast,2,60,120,Wallet
+1566,2026-06-06,Veg Biryani,Meals,3,90,270,Cash
+1567,2026-06-06,Idli Sambar,Breakfast,3,40,120,Wallet
+1568,2026-06-06,Masala Dosa,Breakfast,3,60,180,Card
+1569,2026-06-06,Fried Rice,Meals,2,80,160,Card
+1570,2026-06-06,Fried Rice,Meals,3,80,240,Card
+1571,2026-06-06,Samosa,Snacks,2,20,40,Card
+1572,2026-06-06,Samosa,Snacks,2,20,40,Cash
+1573,2026-06-06,Veg Biryani,Meals,2,90,180,Card
+1574,2026-06-06,Cold Coffee,Beverages,1,45,45,Card
+1575,2026-06-06,Tea,Beverages,3,15,45,Cash
+1576,2026-06-06,Masala Dosa,Breakfast,1,60,60,Cash
+1577,2026-06-06,Fried Rice,Meals,2,80,160,UPI
+1578,2026-06-06,Veg Sandwich,Snacks,3,50,150,Wallet
+1579,2026-06-06,Masala Dosa,Breakfast,1,60,60,Card
+1580,2026-06-06,Veg Sandwich,Snacks,1,50,50,Cash
+1581,2026-06-06,Idli Sambar,Breakfast,1,40,40,UPI
+1582,2026-06-06,Veg Biryani,Meals,2,90,180,Cash
+1583,2026-06-06,Fried Rice,Meals,2,80,160,Wallet
+1584,2026-06-06,Paneer Roll,Snacks,1,70,70,UPI
+1585,2026-06-06,Paneer Roll,Snacks,2,70,140,Card
+1586,2026-06-06,Cold Coffee,Beverages,2,45,90,Card
+1587,2026-06-06,Cold Coffee,Beverages,2,45,90,Wallet
+1588,2026-06-06,Veg Sandwich,Snacks,2,50,100,Cash
+1589,2026-06-06,Masala Dosa,Breakfast,2,60,120,Wallet
+1590,2026-06-06,Cold Coffee,Beverages,3,45,135,Cash
+1591,2026-06-06,Chicken Biryani,Meals,3,130,390,Wallet
+1592,2026-06-06,Chicken Biryani,Meals,2,130,260,UPI
+1593,2026-06-06,Fried Rice,Meals,2,80,160,Cash
+1594,2026-06-06,Chicken Biryani,Meals,1,130,130,Cash
+1595,2026-06-06,Paneer Roll,Snacks,2,70,140,Wallet
+1596,2026-06-06,Tea,Beverages,3,15,45,Wallet
+1597,2026-06-06,Masala Dosa,Breakfast,3,60,180,Wallet
+1598,2026-06-06,Cold Coffee,Beverages,2,45,90,Card
+1599,2026-06-06,Cold Coffee,Beverages,3,45,135,Wallet
+1600,2026-06-06,Paneer Roll,Snacks,3,70,210,Card
+1601,2026-06-06,Chicken Biryani,Meals,3,130,390,Wallet
+1602,2026-06-06,Cold Coffee,Beverages,3,45,135,UPI
+1603,2026-06-06,Veg Biryani,Meals,1,90,90,Wallet
+1604,2026-06-06,Veg Biryani,Meals,1,90,90,Card
+1605,2026-06-06,Idli Sambar,Breakfast,3,40,120,Cash
+1606,2026-06-06,Cold Coffee,Beverages,2,45,90,Card
+1607,2026-06-06,Tea,Beverages,1,15,15,Wallet
+1608,2026-06-06,Cold Coffee,Beverages,2,45,90,Wallet
+1609,2026-06-06,Chicken Biryani,Meals,3,130,390,UPI
+1610,2026-06-06,Fried Rice,Meals,2,80,160,Wallet
+1611,2026-06-06,Cold Coffee,Beverages,3,45,135,Cash
+1612,2026-06-06,Idli Sambar,Breakfast,1,40,40,Card
+1613,2026-06-06,Masala Dosa,Breakfast,2,60,120,Wallet
+1614,2026-06-06,Fried Rice,Meals,1,80,80,Cash
+1615,2026-06-06,Paneer Roll,Snacks,3,70,210,Wallet
+1616,2026-06-06,Idli Sambar,Breakfast,3,40,120,Cash
+1617,2026-06-06,Veg Sandwich,Snacks,1,50,50,Card
+1618,2026-06-06,Masala Dosa,Breakfast,1,60,60,Wallet
+1619,2026-06-06,Masala Dosa,Breakfast,3,60,180,Wallet
+1620,2026-06-06,Chicken Biryani,Meals,3,130,390,Cash
+1621,2026-06-06,Cold Coffee,Beverages,3,45,135,Card
+1622,2026-06-06,Fried Rice,Meals,3,80,240,Cash
+1623,2026-06-06,Paneer Roll,Snacks,1,70,70,UPI
+1624,2026-06-06,Cold Coffee,Beverages,3,45,135,UPI
+1625,2026-06-06,Chicken Biryani,Meals,1,130,130,UPI
+1626,2026-06-06,Idli Sambar,Breakfast,2,40,80,Card
+1627,2026-06-06,Cold Coffee,Beverages,3,45,135,Cash
+1628,2026-06-06,Veg Sandwich,Snacks,3,50,150,UPI
+1629,2026-06-07,Chicken Biryani,Meals,2,130,260,Wallet
+1630,2026-06-07,Veg Sandwich,Snacks,3,50,150,Wallet
+1631,2026-06-07,Samosa,Snacks,3,20,60,Card
+1632,2026-06-07,Masala Dosa,Breakfast,2,60,120,Card
+1633,2026-06-07,Veg Sandwich,Snacks,2,50,100,Cash
+1634,2026-06-07,Masala Dosa,Breakfast,3,60,180,UPI
+1635,2026-06-07,Masala Dosa,Breakfast,2,60,120,Card
+1636,2026-06-07,Chicken Biryani,Meals,3,130,390,UPI
+1637,2026-06-07,Paneer Roll,Snacks,1,70,70,UPI
+1638,2026-06-07,Cold Coffee,Beverages,3,45,135,UPI
+1639,2026-06-07,Cold Coffee,Beverages,3,45,135,Cash
+1640,2026-06-07,Chicken Biryani,Meals,2,130,260,UPI
+1641,2026-06-07,Fried Rice,Meals,2,80,160,UPI
+1642,2026-06-07,Paneer Roll,Snacks,3,70,210,Card
+1643,2026-06-07,Fried Rice,Meals,3,80,240,UPI
+1644,2026-06-07,Tea,Beverages,3,15,45,UPI
+1645,2026-06-07,Masala Dosa,Breakfast,3,60,180,Cash
+1646,2026-06-07,Tea,Beverages,1,15,15,Card
+1647,2026-06-07,Chicken Biryani,Meals,1,130,130,Cash
+1648,2026-06-07,Idli Sambar,Breakfast,3,40,120,Wallet
+1649,2026-06-07,Tea,Beverages,3,15,45,Card
+1650,2026-06-07,Veg Sandwich,Snacks,3,50,150,Cash
+1651,2026-06-07,Paneer Roll,Snacks,2,70,140,UPI
+1652,2026-06-07,Samosa,Snacks,2,20,40,Wallet
+1653,2026-06-07,Chicken Biryani,Meals,3,130,390,Card
+1654,2026-06-07,Masala Dosa,Breakfast,2,60,120,Wallet
+1655,2026-06-07,Veg Sandwich,Snacks,2,50,100,UPI
+1656,2026-06-07,Cold Coffee,Beverages,3,45,135,UPI
+1657,2026-06-07,Cold Coffee,Beverages,3,45,135,Cash
+1658,2026-06-07,Cold Coffee,Beverages,2,45,90,UPI
+1659,2026-06-07,Cold Coffee,Beverages,3,45,135,Card
+1660,2026-06-07,Cold Coffee,Beverages,1,45,45,Wallet
+1661,2026-06-07,Chicken Biryani,Meals,2,130,260,Wallet
+1662,2026-06-07,Idli Sambar,Breakfast,1,40,40,Card
+1663,2026-06-07,Veg Biryani,Meals,2,90,180,Wallet
+1664,2026-06-07,Tea,Beverages,2,15,30,UPI
+1665,2026-06-07,Masala Dosa,Breakfast,2,60,120,Cash
+1666,2026-06-07,Idli Sambar,Breakfast,1,40,40,Wallet
+1667,2026-06-07,Fried Rice,Meals,2,80,160,Wallet
+1668,2026-06-07,Paneer Roll,Snacks,2,70,140,Card
+1669,2026-06-07,Chicken Biryani,Meals,2,130,260,Wallet
+1670,2026-06-07,Idli Sambar,Breakfast,1,40,40,Cash
+1671,2026-06-07,Veg Biryani,Meals,1,90,90,Cash
+1672,2026-06-07,Veg Sandwich,Snacks,3,50,150,Wallet
+1673,2026-06-07,Paneer Roll,Snacks,3,70,210,Card
+1674,2026-06-07,Chicken Biryani,Meals,2,130,260,UPI
+1675,2026-06-07,Paneer Roll,Snacks,3,70,210,Cash
+1676,2026-06-07,Samosa,Snacks,2,20,40,Card
+1677,2026-06-07,Samosa,Snacks,1,20,20,UPI
+1678,2026-06-07,Cold Coffee,Beverages,3,45,135,Cash
+1679,2026-06-07,Chicken Biryani,Meals,2,130,260,Wallet
+1680,2026-06-07,Fried Rice,Meals,2,80,160,Card
+1681,2026-06-07,Masala Dosa,Breakfast,1,60,60,Wallet
+1682,2026-06-07,Cold Coffee,Beverages,2,45,90,Cash
+1683,2026-06-07,Masala Dosa,Breakfast,1,60,60,Wallet
+1684,2026-06-07,Fried Rice,Meals,1,80,80,Card
+1685,2026-06-07,Veg Biryani,Meals,1,90,90,Cash
+1686,2026-06-07,Veg Sandwich,Snacks,3,50,150,Wallet
+1687,2026-06-07,Masala Dosa,Breakfast,3,60,180,UPI
+1688,2026-06-07,Cold Coffee,Beverages,3,45,135,Cash
+1689,2026-06-07,Masala Dosa,Breakfast,2,60,120,Cash
+1690,2026-06-07,Tea,Beverages,2,15,30,Wallet
+1691,2026-06-07,Tea,Beverages,2,15,30,Wallet
+1692,2026-06-07,Veg Biryani,Meals,2,90,180,Cash
+1693,2026-06-07,Chicken Biryani,Meals,2,130,260,Cash
+1694,2026-06-07,Veg Biryani,Meals,3,90,270,Wallet
+1695,2026-06-07,Paneer Roll,Snacks,3,70,210,UPI
+1696,2026-06-07,Veg Biryani,Meals,3,90,270,Wallet
+1697,2026-06-07,Masala Dosa,Breakfast,3,60,180,Wallet
+1698,2026-06-07,Masala Dosa,Breakfast,3,60,180,UPI
+1699,2026-06-07,Veg Biryani,Meals,3,90,270,Card
+1700,2026-06-07,Idli Sambar,Breakfast,1,40,40,Wallet
+1701,2026-06-07,Cold Coffee,Beverages,2,45,90,UPI
+1702,2026-06-07,Samosa,Snacks,3,20,60,UPI
+1703,2026-06-07,Samosa,Snacks,3,20,60,Wallet
+1704,2026-06-07,Veg Biryani,Meals,3,90,270,UPI
+1705,2026-06-07,Fried Rice,Meals,1,80,80,Cash
+1706,2026-06-07,Veg Sandwich,Snacks,3,50,150,Wallet
+1707,2026-06-07,Cold Coffee,Beverages,1,45,45,Wallet
+1708,2026-06-07,Fried Rice,Meals,2,80,160,Cash
+1709,2026-06-07,Paneer Roll,Snacks,3,70,210,Wallet
+1710,2026-06-07,Idli Sambar,Breakfast,1,40,40,Cash
+1711,2026-06-07,Fried Rice,Meals,2,80,160,UPI
+1712,2026-06-07,Paneer Roll,Snacks,2,70,140,UPI
+1713,2026-06-07,Veg Sandwich,Snacks,2,50,100,Wallet
+1714,2026-06-07,Cold Coffee,Beverages,3,45,135,Cash
+1715,2026-06-07,Paneer Roll,Snacks,1,70,70,Wallet
+1716,2026-06-07,Samosa,Snacks,2,20,40,UPI
+1717,2026-06-07,Paneer Roll,Snacks,1,70,70,Cash
+1718,2026-06-07,Chicken Biryani,Meals,2,130,260,Wallet
+1719,2026-06-07,Paneer Roll,Snacks,3,70,210,Wallet
+1720,2026-06-08,Idli Sambar,Breakfast,3,40,120,Cash
+1721,2026-06-08,Fried Rice,Meals,3,80,240,Cash
+1722,2026-06-08,Masala Dosa,Breakfast,1,60,60,UPI
+1723,2026-06-08,Idli Sambar,Breakfast,1,40,40,UPI
+1724,2026-06-08,Idli Sambar,Breakfast,1,40,40,Card
+1725,2026-06-08,Samosa,Snacks,2,20,40,Wallet
+1726,2026-06-08,Chicken Biryani,Meals,3,130,390,UPI
+1727,2026-06-08,Veg Biryani,Meals,3,90,270,UPI
+1728,2026-06-08,Samosa,Snacks,3,20,60,Wallet
+1729,2026-06-08,Veg Sandwich,Snacks,3,50,150,UPI
+1730,2026-06-08,Paneer Roll,Snacks,2,70,140,Cash
+1731,2026-06-08,Veg Biryani,Meals,1,90,90,UPI
+1732,2026-06-08,Fried Rice,Meals,3,80,240,Card
+1733,2026-06-08,Masala Dosa,Breakfast,2,60,120,UPI
+1734,2026-06-08,Veg Biryani,Meals,2,90,180,Wallet
+1735,2026-06-08,Masala Dosa,Breakfast,3,60,180,Cash
+1736,2026-06-08,Veg Biryani,Meals,1,90,90,Cash
+1737,2026-06-08,Tea,Beverages,3,15,45,Card
+1738,2026-06-08,Cold Coffee,Beverages,2,45,90,Wallet
+1739,2026-06-08,Fried Rice,Meals,3,80,240,Wallet
+1740,2026-06-08,Masala Dosa,Breakfast,3,60,180,Wallet
+1741,2026-06-08,Paneer Roll,Snacks,1,70,70,Card
+1742,2026-06-08,Cold Coffee,Beverages,1,45,45,Wallet
+1743,2026-06-08,Paneer Roll,Snacks,3,70,210,UPI
+1744,2026-06-08,Veg Biryani,Meals,3,90,270,Cash
+1745,2026-06-08,Paneer Roll,Snacks,3,70,210,UPI
+1746,2026-06-08,Masala Dosa,Breakfast,3,60,180,Wallet
+1747,2026-06-08,Samosa,Snacks,3,20,60,Cash
+1748,2026-06-08,Chicken Biryani,Meals,2,130,260,Card
+1749,2026-06-08,Masala Dosa,Breakfast,1,60,60,Wallet
+1750,2026-06-08,Cold Coffee,Beverages,1,45,45,Card
+1751,2026-06-08,Paneer Roll,Snacks,2,70,140,UPI
+1752,2026-06-08,Veg Sandwich,Snacks,2,50,100,Cash
+1753,2026-06-08,Paneer Roll,Snacks,3,70,210,Card
+1754,2026-06-08,Paneer Roll,Snacks,3,70,210,Cash
+1755,2026-06-08,Idli Sambar,Breakfast,1,40,40,Card
+1756,2026-06-08,Veg Sandwich,Snacks,2,50,100,UPI
+1757,2026-06-08,Samosa,Snacks,3,20,60,Cash
+1758,2026-06-08,Chicken Biryani,Meals,3,130,390,Cash
+1759,2026-06-08,Cold Coffee,Beverages,3,45,135,UPI
+1760,2026-06-08,Idli Sambar,Breakfast,1,40,40,Wallet
+1761,2026-06-08,Masala Dosa,Breakfast,2,60,120,Cash
+1762,2026-06-08,Samosa,Snacks,3,20,60,Wallet
+1763,2026-06-08,Fried Rice,Meals,3,80,240,UPI
+1764,2026-06-08,Idli Sambar,Breakfast,3,40,120,Card
+1765,2026-06-08,Fried Rice,Meals,2,80,160,Cash
+1766,2026-06-08,Chicken Biryani,Meals,3,130,390,Card
+1767,2026-06-08,Veg Biryani,Meals,3,90,270,UPI
+1768,2026-06-08,Tea,Beverages,3,15,45,UPI
+1769,2026-06-08,Masala Dosa,Breakfast,2,60,120,Wallet
+1770,2026-06-08,Chicken Biryani,Meals,3,130,390,UPI
+1771,2026-06-08,Tea,Beverages,2,15,30,Card
+1772,2026-06-08,Fried Rice,Meals,2,80,160,Card
+1773,2026-06-08,Veg Sandwich,Snacks,1,50,50,Wallet
+1774,2026-06-08,Veg Sandwich,Snacks,3,50,150,Card
+1775,2026-06-08,Fried Rice,Meals,2,80,160,Cash
+1776,2026-06-08,Veg Biryani,Meals,2,90,180,Cash
+1777,2026-06-08,Veg Biryani,Meals,3,90,270,UPI
+1778,2026-06-08,Tea,Beverages,1,15,15,Card
+1779,2026-06-08,Samosa,Snacks,2,20,40,Card
+1780,2026-06-08,Fried Rice,Meals,1,80,80,Card
+1781,2026-06-08,Veg Sandwich,Snacks,1,50,50,Cash
+1782,2026-06-08,Samosa,Snacks,1,20,20,UPI
+1783,2026-06-08,Samosa,Snacks,2,20,40,Wallet
+1784,2026-06-08,Veg Sandwich,Snacks,2,50,100,Wallet
+1785,2026-06-08,Chicken Biryani,Meals,3,130,390,UPI
+1786,2026-06-08,Cold Coffee,Beverages,1,45,45,UPI
+1787,2026-06-08,Fried Rice,Meals,2,80,160,UPI
+1788,2026-06-08,Idli Sambar,Breakfast,1,40,40,Card
+1789,2026-06-08,Paneer Roll,Snacks,2,70,140,Wallet
+1790,2026-06-08,Fried Rice,Meals,2,80,160,UPI
+1791,2026-06-08,Idli Sambar,Breakfast,2,40,80,Cash
+1792,2026-06-08,Masala Dosa,Breakfast,2,60,120,UPI
+1793,2026-06-08,Chicken Biryani,Meals,1,130,130,Wallet
+1794,2026-06-08,Tea,Beverages,1,15,15,UPI
+1795,2026-06-08,Idli Sambar,Breakfast,1,40,40,Card
+1796,2026-06-08,Tea,Beverages,1,15,15,Wallet
+1797,2026-06-08,Tea,Beverages,3,15,45,Card
+1798,2026-06-08,Idli Sambar,Breakfast,3,40,120,Card
+1799,2026-06-08,Samosa,Snacks,2,20,40,UPI
+1800,2026-06-08,Fried Rice,Meals,1,80,80,Card
+1801,2026-06-08,Masala Dosa,Breakfast,3,60,180,Cash
+1802,2026-06-08,Idli Sambar,Breakfast,3,40,120,Cash
+1803,2026-06-08,Tea,Beverages,3,15,45,Cash
+1804,2026-06-08,Idli Sambar,Breakfast,2,40,80,UPI
+1805,2026-06-08,Fried Rice,Meals,1,80,80,Wallet
+1806,2026-06-08,Paneer Roll,Snacks,2,70,140,Card
+1807,2026-06-08,Fried Rice,Meals,3,80,240,UPI
+1808,2026-06-08,Samosa,Snacks,3,20,60,Wallet
+1809,2026-06-08,Veg Biryani,Meals,2,90,180,Wallet
+1810,2026-06-08,Fried Rice,Meals,2,80,160,Wallet
+1811,2026-06-08,Samosa,Snacks,1,20,20,Cash
+1812,2026-06-08,Samosa,Snacks,1,20,20,Wallet
+1813,2026-06-08,Idli Sambar,Breakfast,1,40,40,Cash
+1814,2026-06-08,Masala Dosa,Breakfast,2,60,120,Card
+1815,2026-06-08,Fried Rice,Meals,2,80,160,Wallet
+1816,2026-06-08,Fried Rice,Meals,3,80,240,UPI
+1817,2026-06-08,Samosa,Snacks,1,20,20,Cash
+1818,2026-06-08,Idli Sambar,Breakfast,2,40,80,Card
+1819,2026-06-08,Veg Sandwich,Snacks,2,50,100,Card
+1820,2026-06-08,Fried Rice,Meals,3,80,240,UPI
+1821,2026-06-08,Veg Biryani,Meals,2,90,180,Wallet
+1822,2026-06-08,Tea,Beverages,3,15,45,Card
+1823,2026-06-08,Chicken Biryani,Meals,1,130,130,UPI
+1824,2026-06-08,Veg Sandwich,Snacks,1,50,50,Cash
+1825,2026-06-08,Paneer Roll,Snacks,1,70,70,UPI
+1826,2026-06-08,Idli Sambar,Breakfast,3,40,120,Card
+1827,2026-06-09,Idli Sambar,Breakfast,3,40,120,UPI
+1828,2026-06-09,Samosa,Snacks,1,20,20,Cash
+1829,2026-06-09,Paneer Roll,Snacks,2,70,140,Wallet
+1830,2026-06-09,Fried Rice,Meals,3,80,240,Cash
+1831,2026-06-09,Paneer Roll,Snacks,2,70,140,Cash
+1832,2026-06-09,Fried Rice,Meals,2,80,160,Wallet
+1833,2026-06-09,Chicken Biryani,Meals,3,130,390,Wallet
+1834,2026-06-09,Cold Coffee,Beverages,1,45,45,Cash
+1835,2026-06-09,Cold Coffee,Beverages,2,45,90,Card
+1836,2026-06-09,Tea,Beverages,1,15,15,UPI
+1837,2026-06-09,Veg Biryani,Meals,2,90,180,Wallet
+1838,2026-06-09,Paneer Roll,Snacks,1,70,70,UPI
+1839,2026-06-09,Cold Coffee,Beverages,1,45,45,Wallet
+1840,2026-06-09,Tea,Beverages,1,15,15,Wallet
+1841,2026-06-09,Fried Rice,Meals,3,80,240,Cash
+1842,2026-06-09,Paneer Roll,Snacks,2,70,140,Wallet
+1843,2026-06-09,Veg Sandwich,Snacks,1,50,50,Cash
+1844,2026-06-09,Masala Dosa,Breakfast,1,60,60,Wallet
+1845,2026-06-09,Masala Dosa,Breakfast,3,60,180,Card
+1846,2026-06-09,Fried Rice,Meals,1,80,80,Card
+1847,2026-06-09,Veg Biryani,Meals,1,90,90,Wallet
+1848,2026-06-09,Masala Dosa,Breakfast,3,60,180,UPI
+1849,2026-06-09,Chicken Biryani,Meals,3,130,390,UPI
+1850,2026-06-09,Veg Biryani,Meals,1,90,90,Wallet
+1851,2026-06-09,Cold Coffee,Beverages,1,45,45,Wallet
+1852,2026-06-09,Veg Sandwich,Snacks,1,50,50,Card
+1853,2026-06-09,Fried Rice,Meals,3,80,240,Wallet
+1854,2026-06-09,Veg Biryani,Meals,1,90,90,Cash
+1855,2026-06-09,Fried Rice,Meals,2,80,160,Card
+1856,2026-06-09,Fried Rice,Meals,3,80,240,Wallet
+1857,2026-06-09,Masala Dosa,Breakfast,1,60,60,Card
+1858,2026-06-09,Fried Rice,Meals,1,80,80,UPI
+1859,2026-06-09,Idli Sambar,Breakfast,3,40,120,Cash
+1860,2026-06-09,Cold Coffee,Beverages,2,45,90,Wallet
+1861,2026-06-09,Chicken Biryani,Meals,2,130,260,Wallet
+1862,2026-06-09,Veg Sandwich,Snacks,3,50,150,UPI
+1863,2026-06-09,Idli Sambar,Breakfast,2,40,80,Card
+1864,2026-06-09,Veg Biryani,Meals,1,90,90,Wallet
+1865,2026-06-09,Samosa,Snacks,2,20,40,Wallet
+1866,2026-06-09,Veg Biryani,Meals,3,90,270,Card
+1867,2026-06-09,Masala Dosa,Breakfast,1,60,60,Wallet
+1868,2026-06-09,Samosa,Snacks,3,20,60,Cash
+1869,2026-06-09,Tea,Beverages,1,15,15,Card
+1870,2026-06-09,Idli Sambar,Breakfast,1,40,40,Wallet
+1871,2026-06-09,Paneer Roll,Snacks,1,70,70,Card
+1872,2026-06-09,Paneer Roll,Snacks,3,70,210,Card
+1873,2026-06-09,Masala Dosa,Breakfast,2,60,120,Card
+1874,2026-06-09,Idli Sambar,Breakfast,3,40,120,UPI
+1875,2026-06-09,Samosa,Snacks,1,20,20,Cash
+1876,2026-06-09,Masala Dosa,Breakfast,3,60,180,UPI
+1877,2026-06-09,Tea,Beverages,2,15,30,Cash
+1878,2026-06-09,Samosa,Snacks,3,20,60,UPI
+1879,2026-06-09,Chicken Biryani,Meals,3,130,390,Cash
+1880,2026-06-09,Veg Biryani,Meals,1,90,90,Wallet
+1881,2026-06-09,Idli Sambar,Breakfast,1,40,40,Cash
+1882,2026-06-09,Tea,Beverages,3,15,45,Wallet
+1883,2026-06-09,Cold Coffee,Beverages,1,45,45,Cash
+1884,2026-06-09,Veg Sandwich,Snacks,2,50,100,UPI
+1885,2026-06-09,Cold Coffee,Beverages,3,45,135,Wallet
+1886,2026-06-09,Samosa,Snacks,1,20,20,Wallet
+1887,2026-06-09,Chicken Biryani,Meals,3,130,390,Cash
+1888,2026-06-09,Idli Sambar,Breakfast,3,40,120,Card
+1889,2026-06-09,Chicken Biryani,Meals,2,130,260,UPI
+1890,2026-06-09,Samosa,Snacks,3,20,60,UPI
+1891,2026-06-09,Samosa,Snacks,2,20,40,Cash
+1892,2026-06-09,Chicken Biryani,Meals,1,130,130,Card
+1893,2026-06-09,Paneer Roll,Snacks,2,70,140,Cash
+1894,2026-06-09,Paneer Roll,Snacks,1,70,70,UPI
+1895,2026-06-09,Chicken Biryani,Meals,1,130,130,Wallet
+1896,2026-06-09,Veg Sandwich,Snacks,3,50,150,Wallet
+1897,2026-06-09,Chicken Biryani,Meals,1,130,130,Card
+1898,2026-06-09,Cold Coffee,Beverages,3,45,135,Card
+1899,2026-06-09,Tea,Beverages,3,15,45,Cash
+1900,2026-06-09,Samosa,Snacks,1,20,20,Cash
+1901,2026-06-09,Samosa,Snacks,2,20,40,Card
+1902,2026-06-09,Fried Rice,Meals,1,80,80,UPI
+1903,2026-06-09,Samosa,Snacks,1,20,20,UPI
+1904,2026-06-09,Paneer Roll,Snacks,2,70,140,Cash
+1905,2026-06-09,Veg Sandwich,Snacks,1,50,50,Card
+1906,2026-06-09,Masala Dosa,Breakfast,2,60,120,Cash
+1907,2026-06-09,Samosa,Snacks,2,20,40,Wallet
+1908,2026-06-09,Chicken Biryani,Meals,2,130,260,Cash
+1909,2026-06-09,Idli Sambar,Breakfast,3,40,120,Wallet
+1910,2026-06-09,Tea,Beverages,3,15,45,UPI
+1911,2026-06-09,Veg Sandwich,Snacks,1,50,50,UPI
+1912,2026-06-09,Paneer Roll,Snacks,1,70,70,Wallet
+1913,2026-06-09,Cold Coffee,Beverages,3,45,135,Wallet
+1914,2026-06-09,Cold Coffee,Beverages,2,45,90,Cash
+1915,2026-06-09,Samosa,Snacks,3,20,60,UPI
+1916,2026-06-09,Paneer Roll,Snacks,2,70,140,UPI
+1917,2026-06-09,Veg Sandwich,Snacks,2,50,100,UPI
+1918,2026-06-09,Samosa,Snacks,2,20,40,Cash
+1919,2026-06-09,Veg Sandwich,Snacks,3,50,150,UPI
+1920,2026-06-09,Cold Coffee,Beverages,2,45,90,Cash
+1921,2026-06-09,Samosa,Snacks,2,20,40,Card
+1922,2026-06-09,Tea,Beverages,1,15,15,UPI
+1923,2026-06-09,Fried Rice,Meals,1,80,80,Wallet
+1924,2026-06-09,Idli Sambar,Breakfast,2,40,80,Cash
+1925,2026-06-09,Chicken Biryani,Meals,2,130,260,Wallet
+1926,2026-06-09,Masala Dosa,Breakfast,3,60,180,Cash
+1927,2026-06-09,Idli Sambar,Breakfast,2,40,80,UPI
+1928,2026-06-09,Samosa,Snacks,2,20,40,Card
+1929,2026-06-09,Veg Sandwich,Snacks,3,50,150,Wallet
+1930,2026-06-09,Tea,Beverages,2,15,30,Wallet
+1931,2026-06-09,Fried Rice,Meals,1,80,80,Cash
+1932,2026-06-09,Fried Rice,Meals,3,80,240,Card
+1933,2026-06-09,Chicken Biryani,Meals,1,130,130,Cash
+1934,2026-06-09,Masala Dosa,Breakfast,3,60,180,Card
+1935,2026-06-09,Tea,Beverages,3,15,45,Wallet
+1936,2026-06-09,Cold Coffee,Beverages,2,45,90,Card
+1937,2026-06-09,Veg Biryani,Meals,1,90,90,Cash
+1938,2026-06-09,Idli Sambar,Breakfast,3,40,120,UPI
+1939,2026-06-09,Veg Sandwich,Snacks,2,50,100,Wallet
+1940,2026-06-09,Veg Sandwich,Snacks,3,50,150,UPI
+1941,2026-06-09,Cold Coffee,Beverages,1,45,45,Wallet
+1942,2026-06-09,Chicken Biryani,Meals,2,130,260,Wallet
+1943,2026-06-09,Chicken Biryani,Meals,1,130,130,UPI
+1944,2026-06-09,Cold Coffee,Beverages,2,45,90,Cash
+1945,2026-06-09,Veg Sandwich,Snacks,1,50,50,Wallet
+1946,2026-06-09,Cold Coffee,Beverages,2,45,90,Card
+1947,2026-06-09,Veg Sandwich,Snacks,3,50,150,Wallet
+1948,2026-06-09,Cold Coffee,Beverages,1,45,45,Cash
+1949,2026-06-09,Veg Biryani,Meals,3,90,270,Card
+1950,2026-06-09,Veg Biryani,Meals,2,90,180,Card
+1951,2026-06-09,Masala Dosa,Breakfast,3,60,180,UPI
+1952,2026-06-09,Fried Rice,Meals,1,80,80,UPI
+1953,2026-06-09,Cold Coffee,Beverages,3,45,135,Wallet
+1954,2026-06-09,Veg Sandwich,Snacks,1,50,50,Wallet
+1955,2026-06-09,Masala Dosa,Breakfast,1,60,60,Wallet
+1956,2026-06-09,Samosa,Snacks,1,20,20,UPI
+1957,2026-06-09,Veg Sandwich,Snacks,3,50,150,Wallet
+1958,2026-06-09,Samosa,Snacks,1,20,20,UPI
+1959,2026-06-09,Idli Sambar,Breakfast,2,40,80,Card
+1960,2026-06-09,Tea,Beverages,1,15,15,UPI
+1961,2026-06-09,Cold Coffee,Beverages,2,45,90,UPI
+1962,2026-06-09,Veg Sandwich,Snacks,1,50,50,Cash
+1963,2026-06-09,Veg Sandwich,Snacks,3,50,150,Cash
+1964,2026-06-09,Tea,Beverages,2,15,30,Wallet
+1965,2026-06-09,Tea,Beverages,1,15,15,Cash
+1966,2026-06-09,Cold Coffee,Beverages,2,45,90,UPI
+1967,2026-06-09,Paneer Roll,Snacks,3,70,210,Card
+1968,2026-06-10,Cold Coffee,Beverages,1,45,45,UPI
+1969,2026-06-10,Paneer Roll,Snacks,1,70,70,UPI
+1970,2026-06-10,Cold Coffee,Beverages,3,45,135,UPI
+1971,2026-06-10,Fried Rice,Meals,2,80,160,Wallet
+1972,2026-06-10,Tea,Beverages,1,15,15,Wallet
+1973,2026-06-10,Samosa,Snacks,1,20,20,Wallet
+1974,2026-06-10,Fried Rice,Meals,3,80,240,UPI
+1975,2026-06-10,Fried Rice,Meals,1,80,80,Wallet
+1976,2026-06-10,Paneer Roll,Snacks,1,70,70,UPI
+1977,2026-06-10,Cold Coffee,Beverages,2,45,90,Card
+1978,2026-06-10,Cold Coffee,Beverages,1,45,45,Wallet
+1979,2026-06-10,Masala Dosa,Breakfast,1,60,60,Wallet
+1980,2026-06-10,Fried Rice,Meals,3,80,240,Wallet
+1981,2026-06-10,Samosa,Snacks,3,20,60,Wallet
+1982,2026-06-10,Samosa,Snacks,3,20,60,Wallet
+1983,2026-06-10,Veg Sandwich,Snacks,1,50,50,Card
+1984,2026-06-10,Tea,Beverages,1,15,15,UPI
+1985,2026-06-10,Paneer Roll,Snacks,1,70,70,Cash
+1986,2026-06-10,Idli Sambar,Breakfast,3,40,120,Cash
+1987,2026-06-10,Masala Dosa,Breakfast,2,60,120,Wallet
+1988,2026-06-10,Fried Rice,Meals,3,80,240,Card
+1989,2026-06-10,Tea,Beverages,1,15,15,Cash
+1990,2026-06-10,Fried Rice,Meals,2,80,160,Card
+1991,2026-06-10,Veg Sandwich,Snacks,3,50,150,UPI
+1992,2026-06-10,Samosa,Snacks,1,20,20,UPI
+1993,2026-06-10,Paneer Roll,Snacks,1,70,70,Wallet
+1994,2026-06-10,Paneer Roll,Snacks,2,70,140,Card
+1995,2026-06-10,Veg Sandwich,Snacks,1,50,50,UPI
+1996,2026-06-10,Idli Sambar,Breakfast,3,40,120,Cash
+1997,2026-06-10,Tea,Beverages,3,15,45,Wallet
+1998,2026-06-10,Masala Dosa,Breakfast,3,60,180,UPI
+1999,2026-06-10,Idli Sambar,Breakfast,1,40,40,Card
+2000,2026-06-10,Tea,Beverages,2,15,30,Cash
+2001,2026-06-10,Tea,Beverages,3,15,45,UPI
+2002,2026-06-10,Cold Coffee,Beverages,3,45,135,Cash
+2003,2026-06-10,Paneer Roll,Snacks,3,70,210,Cash
+2004,2026-06-10,Fried Rice,Meals,3,80,240,Card
+2005,2026-06-10,Masala Dosa,Breakfast,2,60,120,Card
+2006,2026-06-10,Paneer Roll,Snacks,3,70,210,UPI
+2007,2026-06-10,Masala Dosa,Breakfast,1,60,60,UPI
+2008,2026-06-10,Cold Coffee,Beverages,1,45,45,Wallet
+2009,2026-06-10,Veg Sandwich,Snacks,1,50,50,Cash
+2010,2026-06-10,Samosa,Snacks,2,20,40,Wallet
+2011,2026-06-10,Chicken Biryani,Meals,3,130,390,Card
+2012,2026-06-10,Samosa,Snacks,3,20,60,Cash
+2013,2026-06-10,Cold Coffee,Beverages,2,45,90,Wallet
+2014,2026-06-10,Cold Coffee,Beverages,3,45,135,Card
+2015,2026-06-10,Chicken Biryani,Meals,3,130,390,Wallet
+2016,2026-06-10,Cold Coffee,Beverages,1,45,45,Wallet
+2017,2026-06-10,Idli Sambar,Breakfast,2,40,80,UPI
+2018,2026-06-10,Veg Sandwich,Snacks,2,50,100,Cash
+2019,2026-06-10,Paneer Roll,Snacks,2,70,140,UPI
+2020,2026-06-10,Tea,Beverages,2,15,30,Cash
+2021,2026-06-10,Veg Biryani,Meals,1,90,90,Card
+2022,2026-06-10,Veg Sandwich,Snacks,1,50,50,Card
+2023,2026-06-10,Masala Dosa,Breakfast,2,60,120,Wallet
+2024,2026-06-10,Veg Biryani,Meals,2,90,180,UPI
+2025,2026-06-10,Masala Dosa,Breakfast,3,60,180,Cash
+2026,2026-06-10,Masala Dosa,Breakfast,2,60,120,Card
+2027,2026-06-10,Cold Coffee,Beverages,2,45,90,Card
+2028,2026-06-10,Cold Coffee,Beverages,3,45,135,UPI
+2029,2026-06-10,Veg Biryani,Meals,2,90,180,Cash
+2030,2026-06-10,Idli Sambar,Breakfast,2,40,80,Card
+2031,2026-06-10,Chicken Biryani,Meals,1,130,130,UPI
+2032,2026-06-10,Veg Sandwich,Snacks,1,50,50,UPI
+2033,2026-06-10,Tea,Beverages,1,15,15,Wallet
+2034,2026-06-10,Veg Biryani,Meals,1,90,90,Cash
+2035,2026-06-10,Chicken Biryani,Meals,2,130,260,UPI
+2036,2026-06-10,Veg Sandwich,Snacks,1,50,50,UPI
+2037,2026-06-10,Samosa,Snacks,1,20,20,Card
+2038,2026-06-10,Chicken Biryani,Meals,2,130,260,Cash
+2039,2026-06-10,Paneer Roll,Snacks,1,70,70,Wallet
+2040,2026-06-10,Masala Dosa,Breakfast,3,60,180,UPI
+2041,2026-06-10,Chicken Biryani,Meals,3,130,390,Card
+2042,2026-06-10,Tea,Beverages,3,15,45,UPI
+2043,2026-06-10,Veg Sandwich,Snacks,2,50,100,UPI
+2044,2026-06-10,Masala Dosa,Breakfast,2,60,120,Wallet
+2045,2026-06-10,Idli Sambar,Breakfast,1,40,40,Card
+2046,2026-06-10,Masala Dosa,Breakfast,1,60,60,Wallet
+2047,2026-06-10,Cold Coffee,Beverages,2,45,90,Cash
+2048,2026-06-10,Masala Dosa,Breakfast,1,60,60,Cash
+2049,2026-06-10,Chicken Biryani,Meals,1,130,130,Cash
+2050,2026-06-10,Veg Biryani,Meals,3,90,270,Cash
+2051,2026-06-10,Idli Sambar,Breakfast,3,40,120,UPI
+2052,2026-06-10,Samosa,Snacks,2,20,40,Card
+2053,2026-06-10,Idli Sambar,Breakfast,2,40,80,Wallet
+2054,2026-06-10,Chicken Biryani,Meals,1,130,130,Wallet
+2055,2026-06-10,Tea,Beverages,1,15,15,Card
+2056,2026-06-10,Cold Coffee,Beverages,2,45,90,UPI
+2057,2026-06-10,Samosa,Snacks,3,20,60,Wallet
+2058,2026-06-10,Cold Coffee,Beverages,3,45,135,UPI
+2059,2026-06-10,Veg Sandwich,Snacks,1,50,50,Card
+2060,2026-06-10,Tea,Beverages,1,15,15,Card
+2061,2026-06-10,Paneer Roll,Snacks,1,70,70,Card
+2062,2026-06-10,Veg Biryani,Meals,2,90,180,Cash
+2063,2026-06-10,Fried Rice,Meals,2,80,160,Wallet
+2064,2026-06-10,Samosa,Snacks,1,20,20,UPI
+2065,2026-06-11,Chicken Biryani,Meals,2,130,260,Card
+2066,2026-06-11,Fried Rice,Meals,1,80,80,UPI
+2067,2026-06-11,Fried Rice,Meals,2,80,160,Wallet
+2068,2026-06-11,Tea,Beverages,3,15,45,Card
+2069,2026-06-11,Paneer Roll,Snacks,3,70,210,Wallet
+2070,2026-06-11,Idli Sambar,Breakfast,1,40,40,UPI
+2071,2026-06-11,Chicken Biryani,Meals,2,130,260,Card
+2072,2026-06-11,Veg Sandwich,Snacks,3,50,150,Card
+2073,2026-06-11,Paneer Roll,Snacks,3,70,210,UPI
+2074,2026-06-11,Chicken Biryani,Meals,1,130,130,UPI
+2075,2026-06-11,Veg Biryani,Meals,1,90,90,Wallet
+2076,2026-06-11,Cold Coffee,Beverages,3,45,135,Cash
+2077,2026-06-11,Masala Dosa,Breakfast,2,60,120,UPI
+2078,2026-06-11,Paneer Roll,Snacks,3,70,210,Card
+2079,2026-06-11,Veg Biryani,Meals,2,90,180,Wallet
+2080,2026-06-11,Paneer Roll,Snacks,3,70,210,Card
+2081,2026-06-11,Paneer Roll,Snacks,3,70,210,Card
+2082,2026-06-11,Veg Sandwich,Snacks,2,50,100,Cash
+2083,2026-06-11,Veg Biryani,Meals,2,90,180,UPI
+2084,2026-06-11,Cold Coffee,Beverages,1,45,45,Cash
+2085,2026-06-11,Chicken Biryani,Meals,3,130,390,Card
+2086,2026-06-11,Idli Sambar,Breakfast,3,40,120,Card
+2087,2026-06-11,Veg Biryani,Meals,1,90,90,UPI
+2088,2026-06-11,Veg Biryani,Meals,2,90,180,Cash
+2089,2026-06-11,Samosa,Snacks,1,20,20,UPI
+2090,2026-06-11,Veg Biryani,Meals,3,90,270,Wallet
+2091,2026-06-11,Idli Sambar,Breakfast,2,40,80,UPI
+2092,2026-06-11,Samosa,Snacks,3,20,60,Cash
+2093,2026-06-11,Paneer Roll,Snacks,1,70,70,Cash
+2094,2026-06-11,Chicken Biryani,Meals,3,130,390,Card
+2095,2026-06-11,Masala Dosa,Breakfast,1,60,60,Card
+2096,2026-06-11,Samosa,Snacks,1,20,20,Wallet
+2097,2026-06-11,Paneer Roll,Snacks,2,70,140,Cash
+2098,2026-06-11,Chicken Biryani,Meals,3,130,390,Wallet
+2099,2026-06-11,Veg Biryani,Meals,2,90,180,UPI
+2100,2026-06-11,Paneer Roll,Snacks,3,70,210,Cash
+2101,2026-06-11,Tea,Beverages,1,15,15,Wallet
+2102,2026-06-11,Cold Coffee,Beverages,3,45,135,Wallet
+2103,2026-06-11,Idli Sambar,Breakfast,3,40,120,UPI
+2104,2026-06-11,Masala Dosa,Breakfast,1,60,60,Wallet
+2105,2026-06-11,Veg Biryani,Meals,1,90,90,Cash
+2106,2026-06-11,Veg Biryani,Meals,2,90,180,Card
+2107,2026-06-11,Samosa,Snacks,3,20,60,Cash
+2108,2026-06-11,Chicken Biryani,Meals,1,130,130,UPI
+2109,2026-06-11,Samosa,Snacks,2,20,40,Card
+2110,2026-06-11,Masala Dosa,Breakfast,3,60,180,Cash
+2111,2026-06-11,Chicken Biryani,Meals,1,130,130,UPI
+2112,2026-06-11,Fried Rice,Meals,2,80,160,Cash
+2113,2026-06-11,Veg Sandwich,Snacks,3,50,150,Card
+2114,2026-06-11,Tea,Beverages,1,15,15,UPI
+2115,2026-06-11,Samosa,Snacks,1,20,20,Card
+2116,2026-06-11,Samosa,Snacks,3,20,60,UPI
+2117,2026-06-11,Idli Sambar,Breakfast,2,40,80,Cash
+2118,2026-06-11,Cold Coffee,Beverages,2,45,90,Cash
+2119,2026-06-11,Cold Coffee,Beverages,2,45,90,Cash
+2120,2026-06-11,Idli Sambar,Breakfast,1,40,40,UPI
+2121,2026-06-11,Masala Dosa,Breakfast,3,60,180,Card
+2122,2026-06-11,Masala Dosa,Breakfast,1,60,60,UPI
+2123,2026-06-11,Veg Sandwich,Snacks,2,50,100,Cash
+2124,2026-06-11,Samosa,Snacks,1,20,20,Cash
+2125,2026-06-11,Idli Sambar,Breakfast,2,40,80,Cash
+2126,2026-06-11,Veg Sandwich,Snacks,2,50,100,Card
+2127,2026-06-11,Chicken Biryani,Meals,1,130,130,Cash
+2128,2026-06-11,Tea,Beverages,1,15,15,UPI
+2129,2026-06-11,Cold Coffee,Beverages,1,45,45,Card
+2130,2026-06-11,Idli Sambar,Breakfast,2,40,80,Wallet
+2131,2026-06-11,Fried Rice,Meals,1,80,80,Cash
+2132,2026-06-11,Paneer Roll,Snacks,1,70,70,Card
+2133,2026-06-11,Samosa,Snacks,2,20,40,UPI
+2134,2026-06-11,Chicken Biryani,Meals,2,130,260,Card
+2135,2026-06-11,Masala Dosa,Breakfast,1,60,60,Card
+2136,2026-06-11,Veg Biryani,Meals,1,90,90,UPI
+2137,2026-06-11,Idli Sambar,Breakfast,2,40,80,Cash
+2138,2026-06-11,Chicken Biryani,Meals,3,130,390,Cash
+2139,2026-06-11,Chicken Biryani,Meals,1,130,130,Card
+2140,2026-06-11,Idli Sambar,Breakfast,3,40,120,Wallet
+2141,2026-06-11,Masala Dosa,Breakfast,1,60,60,Cash
+2142,2026-06-11,Chicken Biryani,Meals,1,130,130,Wallet
+2143,2026-06-11,Veg Biryani,Meals,1,90,90,Wallet
+2144,2026-06-11,Samosa,Snacks,2,20,40,Card
+2145,2026-06-11,Samosa,Snacks,3,20,60,Wallet
+2146,2026-06-11,Masala Dosa,Breakfast,2,60,120,UPI
+2147,2026-06-11,Masala Dosa,Breakfast,2,60,120,Cash
+2148,2026-06-11,Veg Sandwich,Snacks,1,50,50,Card
+2149,2026-06-11,Tea,Beverages,3,15,45,UPI
+2150,2026-06-11,Paneer Roll,Snacks,2,70,140,Wallet
+2151,2026-06-11,Fried Rice,Meals,2,80,160,Card
+2152,2026-06-11,Chicken Biryani,Meals,2,130,260,Wallet
+2153,2026-06-11,Masala Dosa,Breakfast,2,60,120,UPI
+2154,2026-06-11,Fried Rice,Meals,1,80,80,Card
+2155,2026-06-11,Samosa,Snacks,3,20,60,Cash
+2156,2026-06-11,Veg Sandwich,Snacks,3,50,150,Wallet
+2157,2026-06-11,Cold Coffee,Beverages,3,45,135,Cash
+2158,2026-06-11,Samosa,Snacks,2,20,40,UPI
+2159,2026-06-11,Veg Biryani,Meals,2,90,180,UPI
+2160,2026-06-11,Veg Biryani,Meals,2,90,180,Card
+2161,2026-06-11,Veg Sandwich,Snacks,3,50,150,Cash
+2162,2026-06-11,Tea,Beverages,1,15,15,UPI
+2163,2026-06-11,Chicken Biryani,Meals,1,130,130,UPI
+2164,2026-06-11,Paneer Roll,Snacks,3,70,210,Card
+2165,2026-06-11,Idli Sambar,Breakfast,3,40,120,Wallet
+2166,2026-06-11,Cold Coffee,Beverages,1,45,45,UPI
+2167,2026-06-11,Idli Sambar,Breakfast,3,40,120,Cash
+2168,2026-06-11,Cold Coffee,Beverages,3,45,135,Card
+2169,2026-06-11,Cold Coffee,Beverages,3,45,135,UPI
+2170,2026-06-11,Tea,Beverages,1,15,15,Wallet
+2171,2026-06-11,Fried Rice,Meals,2,80,160,UPI
+2172,2026-06-11,Veg Sandwich,Snacks,1,50,50,Card
+2173,2026-06-11,Veg Biryani,Meals,1,90,90,UPI
+2174,2026-06-11,Veg Biryani,Meals,3,90,270,Wallet
+2175,2026-06-11,Veg Biryani,Meals,2,90,180,UPI
+2176,2026-06-11,Masala Dosa,Breakfast,2,60,120,UPI
+2177,2026-06-11,Cold Coffee,Beverages,1,45,45,Card
+2178,2026-06-11,Masala Dosa,Breakfast,3,60,180,UPI
+2179,2026-06-11,Chicken Biryani,Meals,3,130,390,Cash
+2180,2026-06-12,Cold Coffee,Beverages,3,45,135,Wallet
+2181,2026-06-12,Tea,Beverages,1,15,15,Cash
+2182,2026-06-12,Paneer Roll,Snacks,2,70,140,UPI
+2183,2026-06-12,Masala Dosa,Breakfast,3,60,180,Wallet
+2184,2026-06-12,Veg Sandwich,Snacks,3,50,150,Cash
+2185,2026-06-12,Masala Dosa,Breakfast,3,60,180,Cash
+2186,2026-06-12,Idli Sambar,Breakfast,3,40,120,UPI
+2187,2026-06-12,Samosa,Snacks,2,20,40,Cash
+2188,2026-06-12,Masala Dosa,Breakfast,1,60,60,Card
+2189,2026-06-12,Tea,Beverages,2,15,30,Card
+2190,2026-06-12,Masala Dosa,Breakfast,3,60,180,Cash
+2191,2026-06-12,Tea,Beverages,1,15,15,Card
+2192,2026-06-12,Veg Sandwich,Snacks,1,50,50,Cash
+2193,2026-06-12,Chicken Biryani,Meals,1,130,130,Cash
+2194,2026-06-12,Cold Coffee,Beverages,1,45,45,Card
+2195,2026-06-12,Cold Coffee,Beverages,2,45,90,Card
+2196,2026-06-12,Paneer Roll,Snacks,1,70,70,UPI
+2197,2026-06-12,Chicken Biryani,Meals,2,130,260,Cash
+2198,2026-06-12,Chicken Biryani,Meals,3,130,390,Card
+2199,2026-06-12,Veg Biryani,Meals,2,90,180,Wallet
+2200,2026-06-12,Samosa,Snacks,1,20,20,Wallet
+2201,2026-06-12,Veg Sandwich,Snacks,2,50,100,Cash
+2202,2026-06-12,Fried Rice,Meals,2,80,160,Card
+2203,2026-06-12,Veg Sandwich,Snacks,3,50,150,UPI
+2204,2026-06-12,Masala Dosa,Breakfast,2,60,120,Card
+2205,2026-06-12,Veg Biryani,Meals,2,90,180,Card
+2206,2026-06-12,Cold Coffee,Beverages,2,45,90,Card
+2207,2026-06-12,Chicken Biryani,Meals,2,130,260,UPI
+2208,2026-06-12,Samosa,Snacks,1,20,20,Card
+2209,2026-06-12,Fried Rice,Meals,1,80,80,Cash
+2210,2026-06-12,Tea,Beverages,3,15,45,Wallet
+2211,2026-06-12,Veg Biryani,Meals,2,90,180,UPI
+2212,2026-06-12,Tea,Beverages,2,15,30,UPI
+2213,2026-06-12,Veg Biryani,Meals,1,90,90,Cash
+2214,2026-06-12,Idli Sambar,Breakfast,1,40,40,Wallet
+2215,2026-06-12,Fried Rice,Meals,3,80,240,Cash
+2216,2026-06-12,Paneer Roll,Snacks,2,70,140,UPI
+2217,2026-06-12,Chicken Biryani,Meals,1,130,130,Wallet
+2218,2026-06-12,Tea,Beverages,3,15,45,Wallet
+2219,2026-06-12,Masala Dosa,Breakfast,1,60,60,Cash
+2220,2026-06-12,Veg Biryani,Meals,2,90,180,Card
+2221,2026-06-12,Paneer Roll,Snacks,3,70,210,Wallet
+2222,2026-06-12,Idli Sambar,Breakfast,1,40,40,Card
+2223,2026-06-12,Idli Sambar,Breakfast,1,40,40,Cash
+2224,2026-06-12,Chicken Biryani,Meals,2,130,260,Card
+2225,2026-06-12,Paneer Roll,Snacks,2,70,140,Wallet
+2226,2026-06-12,Veg Sandwich,Snacks,3,50,150,Cash
+2227,2026-06-12,Chicken Biryani,Meals,3,130,390,Wallet
+2228,2026-06-12,Masala Dosa,Breakfast,2,60,120,Wallet
+2229,2026-06-12,Cold Coffee,Beverages,1,45,45,Wallet
+2230,2026-06-12,Veg Biryani,Meals,2,90,180,Wallet
+2231,2026-06-12,Veg Sandwich,Snacks,2,50,100,UPI
+2232,2026-06-12,Paneer Roll,Snacks,3,70,210,Card
+2233,2026-06-12,Masala Dosa,Breakfast,3,60,180,Card
+2234,2026-06-12,Chicken Biryani,Meals,3,130,390,Cash
+2235,2026-06-12,Fried Rice,Meals,2,80,160,UPI
+2236,2026-06-12,Fried Rice,Meals,1,80,80,Wallet
+2237,2026-06-12,Fried Rice,Meals,2,80,160,Wallet
+2238,2026-06-12,Tea,Beverages,1,15,15,Wallet
+2239,2026-06-12,Paneer Roll,Snacks,1,70,70,Wallet
+2240,2026-06-12,Veg Biryani,Meals,3,90,270,UPI
+2241,2026-06-12,Chicken Biryani,Meals,2,130,260,UPI
+2242,2026-06-12,Masala Dosa,Breakfast,1,60,60,UPI
+2243,2026-06-12,Masala Dosa,Breakfast,1,60,60,Wallet
+2244,2026-06-12,Chicken Biryani,Meals,3,130,390,Wallet
+2245,2026-06-12,Idli Sambar,Breakfast,3,40,120,UPI
+2246,2026-06-12,Tea,Beverages,2,15,30,Cash
+2247,2026-06-12,Chicken Biryani,Meals,1,130,130,Wallet
+2248,2026-06-12,Fried Rice,Meals,2,80,160,Cash
+2249,2026-06-12,Paneer Roll,Snacks,3,70,210,Wallet
+2250,2026-06-12,Veg Biryani,Meals,3,90,270,Wallet
+2251,2026-06-12,Chicken Biryani,Meals,2,130,260,UPI
+2252,2026-06-12,Masala Dosa,Breakfast,3,60,180,Card
+2253,2026-06-12,Chicken Biryani,Meals,3,130,390,Card
+2254,2026-06-12,Paneer Roll,Snacks,3,70,210,Cash
+2255,2026-06-12,Samosa,Snacks,2,20,40,Wallet
+2256,2026-06-12,Veg Sandwich,Snacks,3,50,150,Wallet
+2257,2026-06-12,Veg Biryani,Meals,1,90,90,Cash
+2258,2026-06-12,Samosa,Snacks,1,20,20,Wallet
+2259,2026-06-12,Veg Biryani,Meals,2,90,180,Cash
+2260,2026-06-12,Idli Sambar,Breakfast,1,40,40,Wallet
+2261,2026-06-12,Paneer Roll,Snacks,2,70,140,Card
+2262,2026-06-12,Cold Coffee,Beverages,2,45,90,Cash
+2263,2026-06-12,Paneer Roll,Snacks,2,70,140,Card
+2264,2026-06-12,Idli Sambar,Breakfast,1,40,40,Cash
+2265,2026-06-12,Veg Sandwich,Snacks,2,50,100,Cash
+2266,2026-06-12,Samosa,Snacks,3,20,60,Card
+2267,2026-06-12,Idli Sambar,Breakfast,2,40,80,UPI
+2268,2026-06-12,Samosa,Snacks,3,20,60,Wallet
+2269,2026-06-13,Cold Coffee,Beverages,1,45,45,UPI
+2270,2026-06-13,Chicken Biryani,Meals,2,130,260,Wallet
+2271,2026-06-13,Masala Dosa,Breakfast,3,60,180,Card
+2272,2026-06-13,Masala Dosa,Breakfast,1,60,60,UPI
+2273,2026-06-13,Veg Biryani,Meals,1,90,90,Card
+2274,2026-06-13,Veg Sandwich,Snacks,1,50,50,Cash
+2275,2026-06-13,Idli Sambar,Breakfast,2,40,80,Cash
+2276,2026-06-13,Veg Sandwich,Snacks,3,50,150,Wallet
+2277,2026-06-13,Chicken Biryani,Meals,3,130,390,Card
+2278,2026-06-13,Idli Sambar,Breakfast,2,40,80,Wallet
+2279,2026-06-13,Tea,Beverages,2,15,30,UPI
+2280,2026-06-13,Veg Sandwich,Snacks,3,50,150,Cash
+2281,2026-06-13,Cold Coffee,Beverages,1,45,45,Cash
+2282,2026-06-13,Chicken Biryani,Meals,2,130,260,Card
+2283,2026-06-13,Samosa,Snacks,1,20,20,UPI
+2284,2026-06-13,Tea,Beverages,1,15,15,UPI
+2285,2026-06-13,Idli Sambar,Breakfast,3,40,120,UPI
+2286,2026-06-13,Paneer Roll,Snacks,3,70,210,Wallet
+2287,2026-06-13,Fried Rice,Meals,1,80,80,Card
+2288,2026-06-13,Veg Sandwich,Snacks,1,50,50,UPI
+2289,2026-06-13,Tea,Beverages,1,15,15,UPI
+2290,2026-06-13,Paneer Roll,Snacks,3,70,210,Cash
+2291,2026-06-13,Paneer Roll,Snacks,2,70,140,Wallet
+2292,2026-06-13,Cold Coffee,Beverages,2,45,90,Cash
+2293,2026-06-13,Idli Sambar,Breakfast,2,40,80,Cash
+2294,2026-06-13,Fried Rice,Meals,3,80,240,Wallet
+2295,2026-06-13,Tea,Beverages,1,15,15,Card
+2296,2026-06-13,Fried Rice,Meals,3,80,240,Cash
+2297,2026-06-13,Fried Rice,Meals,3,80,240,Cash
+2298,2026-06-13,Paneer Roll,Snacks,3,70,210,Card
+2299,2026-06-13,Veg Sandwich,Snacks,1,50,50,Cash
+2300,2026-06-13,Paneer Roll,Snacks,3,70,210,Cash
+2301,2026-06-13,Paneer Roll,Snacks,2,70,140,Cash
+2302,2026-06-13,Idli Sambar,Breakfast,1,40,40,UPI
+2303,2026-06-13,Veg Biryani,Meals,3,90,270,Wallet
+2304,2026-06-13,Cold Coffee,Beverages,3,45,135,UPI
+2305,2026-06-13,Veg Biryani,Meals,3,90,270,Wallet
+2306,2026-06-13,Paneer Roll,Snacks,2,70,140,Wallet
+2307,2026-06-13,Samosa,Snacks,2,20,40,Card
+2308,2026-06-13,Tea,Beverages,3,15,45,UPI
+2309,2026-06-13,Cold Coffee,Beverages,3,45,135,UPI
+2310,2026-06-13,Fried Rice,Meals,3,80,240,Wallet
+2311,2026-06-13,Cold Coffee,Beverages,3,45,135,Cash
+2312,2026-06-13,Masala Dosa,Breakfast,3,60,180,UPI
+2313,2026-06-13,Paneer Roll,Snacks,1,70,70,Wallet
+2314,2026-06-13,Masala Dosa,Breakfast,3,60,180,Cash
+2315,2026-06-13,Fried Rice,Meals,1,80,80,Cash
+2316,2026-06-13,Chicken Biryani,Meals,1,130,130,Cash
+2317,2026-06-13,Idli Sambar,Breakfast,3,40,120,Cash
+2318,2026-06-13,Samosa,Snacks,2,20,40,Cash
+2319,2026-06-13,Paneer Roll,Snacks,3,70,210,Cash
+2320,2026-06-13,Veg Sandwich,Snacks,1,50,50,Wallet
+2321,2026-06-13,Veg Biryani,Meals,3,90,270,Card
+2322,2026-06-13,Veg Sandwich,Snacks,1,50,50,Card
+2323,2026-06-13,Samosa,Snacks,3,20,60,Cash
+2324,2026-06-13,Samosa,Snacks,1,20,20,UPI
+2325,2026-06-13,Masala Dosa,Breakfast,1,60,60,Cash
+2326,2026-06-13,Samosa,Snacks,3,20,60,Wallet
+2327,2026-06-13,Masala Dosa,Breakfast,2,60,120,UPI
+2328,2026-06-13,Chicken Biryani,Meals,2,130,260,Cash
+2329,2026-06-13,Masala Dosa,Breakfast,2,60,120,Card
+2330,2026-06-13,Veg Biryani,Meals,2,90,180,Cash
+2331,2026-06-13,Idli Sambar,Breakfast,1,40,40,UPI
+2332,2026-06-13,Veg Sandwich,Snacks,1,50,50,UPI
+2333,2026-06-13,Tea,Beverages,2,15,30,Wallet
+2334,2026-06-13,Samosa,Snacks,2,20,40,Wallet
+2335,2026-06-13,Samosa,Snacks,1,20,20,Card
+2336,2026-06-13,Fried Rice,Meals,1,80,80,Cash
+2337,2026-06-13,Veg Biryani,Meals,2,90,180,UPI
+2338,2026-06-13,Veg Biryani,Meals,3,90,270,Card
+2339,2026-06-13,Idli Sambar,Breakfast,1,40,40,Cash
+2340,2026-06-13,Paneer Roll,Snacks,1,70,70,Card
+2341,2026-06-13,Samosa,Snacks,3,20,60,Cash
+2342,2026-06-13,Masala Dosa,Breakfast,1,60,60,Card
+2343,2026-06-13,Paneer Roll,Snacks,2,70,140,Wallet
+2344,2026-06-13,Fried Rice,Meals,3,80,240,Cash
+2345,2026-06-13,Samosa,Snacks,3,20,60,UPI
+2346,2026-06-13,Cold Coffee,Beverages,2,45,90,Cash
+2347,2026-06-13,Idli Sambar,Breakfast,1,40,40,Wallet
+2348,2026-06-13,Veg Biryani,Meals,1,90,90,UPI
+2349,2026-06-13,Masala Dosa,Breakfast,1,60,60,Card
+2350,2026-06-13,Tea,Beverages,3,15,45,UPI
+2351,2026-06-13,Chicken Biryani,Meals,2,130,260,Card
+2352,2026-06-13,Samosa,Snacks,3,20,60,Cash
+2353,2026-06-13,Fried Rice,Meals,3,80,240,Card
+2354,2026-06-13,Tea,Beverages,1,15,15,Card
+2355,2026-06-13,Veg Biryani,Meals,1,90,90,Card
+2356,2026-06-13,Samosa,Snacks,2,20,40,Wallet
+2357,2026-06-13,Chicken Biryani,Meals,3,130,390,Cash
+2358,2026-06-13,Veg Sandwich,Snacks,3,50,150,UPI
+2359,2026-06-13,Idli Sambar,Breakfast,3,40,120,Card
+2360,2026-06-13,Paneer Roll,Snacks,2,70,140,Card
+2361,2026-06-13,Fried Rice,Meals,2,80,160,UPI
+2362,2026-06-13,Samosa,Snacks,1,20,20,Card
+2363,2026-06-13,Paneer Roll,Snacks,1,70,70,Card
+2364,2026-06-13,Veg Sandwich,Snacks,1,50,50,UPI
+2365,2026-06-13,Paneer Roll,Snacks,3,70,210,UPI
+2366,2026-06-13,Cold Coffee,Beverages,3,45,135,Wallet
+2367,2026-06-13,Paneer Roll,Snacks,1,70,70,Card
+2368,2026-06-13,Fried Rice,Meals,2,80,160,UPI
+2369,2026-06-13,Veg Sandwich,Snacks,2,50,100,UPI
+2370,2026-06-13,Veg Biryani,Meals,1,90,90,Card
+2371,2026-06-13,Chicken Biryani,Meals,3,130,390,Wallet
+2372,2026-06-13,Masala Dosa,Breakfast,1,60,60,Card
+2373,2026-06-13,Chicken Biryani,Meals,2,130,260,UPI
+2374,2026-06-13,Veg Sandwich,Snacks,2,50,100,Cash
+2375,2026-06-13,Veg Sandwich,Snacks,1,50,50,Card
+2376,2026-06-13,Masala Dosa,Breakfast,1,60,60,Cash
+2377,2026-06-13,Cold Coffee,Beverages,3,45,135,Cash
+2378,2026-06-13,Samosa,Snacks,3,20,60,Card
+2379,2026-06-13,Chicken Biryani,Meals,1,130,130,Card
+2380,2026-06-13,Masala Dosa,Breakfast,3,60,180,UPI
+2381,2026-06-13,Cold Coffee,Beverages,2,45,90,Wallet
+2382,2026-06-13,Tea,Beverages,2,15,30,Card
+2383,2026-06-13,Cold Coffee,Beverages,2,45,90,UPI
+2384,2026-06-13,Chicken Biryani,Meals,2,130,260,Wallet
+2385,2026-06-13,Veg Sandwich,Snacks,2,50,100,Wallet
+2386,2026-06-13,Veg Sandwich,Snacks,2,50,100,UPI
+2387,2026-06-13,Chicken Biryani,Meals,1,130,130,Card
+2388,2026-06-13,Masala Dosa,Breakfast,1,60,60,Wallet
+2389,2026-06-13,Tea,Beverages,2,15,30,Wallet
+2390,2026-06-13,Masala Dosa,Breakfast,3,60,180,Wallet
+2391,2026-06-13,Cold Coffee,Beverages,3,45,135,Card
+2392,2026-06-13,Masala Dosa,Breakfast,2,60,120,Wallet
+2393,2026-06-13,Chicken Biryani,Meals,2,130,260,Wallet
+2394,2026-06-13,Veg Biryani,Meals,1,90,90,Cash
+2395,2026-06-13,Cold Coffee,Beverages,1,45,45,UPI
+2396,2026-06-13,Cold Coffee,Beverages,3,45,135,Card
+2397,2026-06-13,Samosa,Snacks,3,20,60,UPI
+2398,2026-06-13,Veg Sandwich,Snacks,2,50,100,Wallet
+2399,2026-06-13,Masala Dosa,Breakfast,3,60,180,Card
+2400,2026-06-13,Veg Biryani,Meals,3,90,270,UPI
+2401,2026-06-13,Fried Rice,Meals,2,80,160,Wallet
+2402,2026-06-13,Masala Dosa,Breakfast,1,60,60,Wallet
+2403,2026-06-13,Cold Coffee,Beverages,1,45,45,Cash
+2404,2026-06-13,Paneer Roll,Snacks,1,70,70,UPI
+2405,2026-06-13,Fried Rice,Meals,3,80,240,Wallet
+2406,2026-06-13,Samosa,Snacks,1,20,20,Card
+2407,2026-06-13,Veg Sandwich,Snacks,2,50,100,Wallet
+2408,2026-06-13,Chicken Biryani,Meals,2,130,260,Wallet
+2409,2026-06-13,Cold Coffee,Beverages,1,45,45,Wallet
+2410,2026-06-13,Veg Biryani,Meals,1,90,90,Wallet
+2411,2026-06-13,Samosa,Snacks,1,20,20,Card
+2412,2026-06-13,Chicken Biryani,Meals,3,130,390,Cash
+2413,2026-06-13,Fried Rice,Meals,3,80,240,UPI
+2414,2026-06-13,Veg Sandwich,Snacks,2,50,100,Cash
+2415,2026-06-14,Idli Sambar,Breakfast,2,40,80,Cash
+2416,2026-06-14,Fried Rice,Meals,3,80,240,Wallet
+2417,2026-06-14,Cold Coffee,Beverages,3,45,135,Wallet
+2418,2026-06-14,Chicken Biryani,Meals,1,130,130,UPI
+2419,2026-06-14,Veg Biryani,Meals,2,90,180,Cash
+2420,2026-06-14,Paneer Roll,Snacks,3,70,210,Cash
+2421,2026-06-14,Chicken Biryani,Meals,1,130,130,UPI
+2422,2026-06-14,Veg Sandwich,Snacks,1,50,50,Wallet
+2423,2026-06-14,Chicken Biryani,Meals,2,130,260,UPI
+2424,2026-06-14,Idli Sambar,Breakfast,1,40,40,Wallet
+2425,2026-06-14,Idli Sambar,Breakfast,2,40,80,UPI
+2426,2026-06-14,Cold Coffee,Beverages,1,45,45,Wallet
+2427,2026-06-14,Veg Biryani,Meals,3,90,270,Card
+2428,2026-06-14,Veg Sandwich,Snacks,2,50,100,UPI
+2429,2026-06-14,Veg Sandwich,Snacks,1,50,50,Card
+2430,2026-06-14,Fried Rice,Meals,2,80,160,Wallet
+2431,2026-06-14,Fried Rice,Meals,1,80,80,UPI
+2432,2026-06-14,Masala Dosa,Breakfast,1,60,60,Wallet
+2433,2026-06-14,Tea,Beverages,3,15,45,Cash
+2434,2026-06-14,Fried Rice,Meals,2,80,160,Wallet
+2435,2026-06-14,Tea,Beverages,3,15,45,UPI
+2436,2026-06-14,Paneer Roll,Snacks,2,70,140,Cash
+2437,2026-06-14,Paneer Roll,Snacks,2,70,140,UPI
+2438,2026-06-14,Masala Dosa,Breakfast,2,60,120,Cash
+2439,2026-06-14,Fried Rice,Meals,2,80,160,UPI
+2440,2026-06-14,Idli Sambar,Breakfast,1,40,40,Cash
+2441,2026-06-14,Cold Coffee,Beverages,3,45,135,UPI
+2442,2026-06-14,Masala Dosa,Breakfast,3,60,180,Cash
+2443,2026-06-14,Chicken Biryani,Meals,2,130,260,Wallet
+2444,2026-06-14,Tea,Beverages,3,15,45,Wallet
+2445,2026-06-14,Fried Rice,Meals,2,80,160,Wallet
+2446,2026-06-14,Veg Biryani,Meals,3,90,270,Card
+2447,2026-06-14,Veg Biryani,Meals,2,90,180,UPI
+2448,2026-06-14,Veg Biryani,Meals,3,90,270,Card
+2449,2026-06-14,Idli Sambar,Breakfast,2,40,80,UPI
+2450,2026-06-14,Paneer Roll,Snacks,3,70,210,Cash
+2451,2026-06-14,Masala Dosa,Breakfast,1,60,60,Cash
+2452,2026-06-14,Idli Sambar,Breakfast,3,40,120,Card
+2453,2026-06-14,Cold Coffee,Beverages,2,45,90,Card
+2454,2026-06-14,Tea,Beverages,3,15,45,UPI
+2455,2026-06-14,Fried Rice,Meals,2,80,160,UPI
+2456,2026-06-14,Fried Rice,Meals,3,80,240,Cash
+2457,2026-06-14,Veg Biryani,Meals,2,90,180,Wallet
+2458,2026-06-14,Samosa,Snacks,3,20,60,Cash
+2459,2026-06-14,Fried Rice,Meals,1,80,80,Card
+2460,2026-06-14,Paneer Roll,Snacks,1,70,70,Wallet
+2461,2026-06-14,Idli Sambar,Breakfast,3,40,120,Cash
+2462,2026-06-14,Tea,Beverages,3,15,45,UPI
+2463,2026-06-14,Idli Sambar,Breakfast,2,40,80,Wallet
+2464,2026-06-14,Masala Dosa,Breakfast,3,60,180,Card
+2465,2026-06-14,Masala Dosa,Breakfast,1,60,60,Card
+2466,2026-06-14,Samosa,Snacks,1,20,20,Wallet
+2467,2026-06-14,Paneer Roll,Snacks,3,70,210,Cash
+2468,2026-06-14,Masala Dosa,Breakfast,1,60,60,Cash
+2469,2026-06-14,Veg Biryani,Meals,2,90,180,Wallet
+2470,2026-06-14,Masala Dosa,Breakfast,1,60,60,UPI
+2471,2026-06-14,Cold Coffee,Beverages,3,45,135,Card
+2472,2026-06-14,Tea,Beverages,3,15,45,Cash
+2473,2026-06-14,Veg Sandwich,Snacks,3,50,150,Cash
+2474,2026-06-14,Chicken Biryani,Meals,3,130,390,Cash
+2475,2026-06-14,Fried Rice,Meals,1,80,80,UPI
+2476,2026-06-14,Fried Rice,Meals,1,80,80,UPI
+2477,2026-06-14,Samosa,Snacks,3,20,60,Wallet
+2478,2026-06-14,Chicken Biryani,Meals,2,130,260,UPI
+2479,2026-06-14,Idli Sambar,Breakfast,3,40,120,Cash
+2480,2026-06-14,Cold Coffee,Beverages,2,45,90,Cash
+2481,2026-06-14,Idli Sambar,Breakfast,3,40,120,Wallet
+2482,2026-06-14,Fried Rice,Meals,3,80,240,Card
+2483,2026-06-14,Chicken Biryani,Meals,3,130,390,Cash
+2484,2026-06-14,Veg Sandwich,Snacks,1,50,50,UPI
+2485,2026-06-14,Veg Biryani,Meals,3,90,270,Cash
+2486,2026-06-14,Samosa,Snacks,1,20,20,Wallet
+2487,2026-06-14,Paneer Roll,Snacks,3,70,210,Cash
+2488,2026-06-14,Veg Biryani,Meals,3,90,270,Cash
+2489,2026-06-14,Fried Rice,Meals,3,80,240,Wallet
+2490,2026-06-14,Veg Sandwich,Snacks,1,50,50,Cash
+2491,2026-06-14,Idli Sambar,Breakfast,2,40,80,Card
+2492,2026-06-14,Chicken Biryani,Meals,1,130,130,Card
+2493,2026-06-14,Chicken Biryani,Meals,1,130,130,UPI
+2494,2026-06-14,Samosa,Snacks,1,20,20,UPI
+2495,2026-06-14,Fried Rice,Meals,3,80,240,Wallet
+2496,2026-06-14,Chicken Biryani,Meals,3,130,390,UPI
+2497,2026-06-14,Veg Biryani,Meals,2,90,180,Cash
+2498,2026-06-14,Veg Biryani,Meals,1,90,90,Card
+2499,2026-06-14,Veg Biryani,Meals,1,90,90,Cash
+2500,2026-06-14,Fried Rice,Meals,1,80,80,UPI
+2501,2026-06-15,Samosa,Snacks,2,20,40,Wallet
+2502,2026-06-15,Samosa,Snacks,2,20,40,Cash
+2503,2026-06-15,Veg Biryani,Meals,2,90,180,Card
+2504,2026-06-15,Fried Rice,Meals,1,80,80,Card
+2505,2026-06-15,Tea,Beverages,1,15,15,Card
+2506,2026-06-15,Cold Coffee,Beverages,3,45,135,Card
+2507,2026-06-15,Paneer Roll,Snacks,3,70,210,Cash
+2508,2026-06-15,Tea,Beverages,1,15,15,Cash
+2509,2026-06-15,Veg Sandwich,Snacks,2,50,100,Wallet
+2510,2026-06-15,Veg Biryani,Meals,2,90,180,UPI
+2511,2026-06-15,Fried Rice,Meals,1,80,80,UPI
+2512,2026-06-15,Samosa,Snacks,3,20,60,Cash
+2513,2026-06-15,Masala Dosa,Breakfast,2,60,120,Cash
+2514,2026-06-15,Veg Biryani,Meals,3,90,270,UPI
+2515,2026-06-15,Chicken Biryani,Meals,1,130,130,Card
+2516,2026-06-15,Tea,Beverages,3,15,45,Wallet
+2517,2026-06-15,Fried Rice,Meals,3,80,240,Card
+2518,2026-06-15,Paneer Roll,Snacks,1,70,70,Cash
+2519,2026-06-15,Idli Sambar,Breakfast,2,40,80,UPI
+2520,2026-06-15,Masala Dosa,Breakfast,1,60,60,UPI
+2521,2026-06-15,Tea,Beverages,2,15,30,UPI
+2522,2026-06-15,Chicken Biryani,Meals,1,130,130,Card
+2523,2026-06-15,Fried Rice,Meals,2,80,160,Card
+2524,2026-06-15,Paneer Roll,Snacks,3,70,210,Card
+2525,2026-06-15,Paneer Roll,Snacks,1,70,70,UPI
+2526,2026-06-15,Tea,Beverages,2,15,30,Cash
+2527,2026-06-15,Cold Coffee,Beverages,1,45,45,UPI
+2528,2026-06-15,Chicken Biryani,Meals,2,130,260,Card
+2529,2026-06-15,Idli Sambar,Breakfast,2,40,80,Wallet
+2530,2026-06-15,Veg Sandwich,Snacks,2,50,100,Cash
+2531,2026-06-15,Tea,Beverages,1,15,15,Cash
+2532,2026-06-15,Cold Coffee,Beverages,2,45,90,UPI
+2533,2026-06-15,Veg Biryani,Meals,2,90,180,UPI
+2534,2026-06-15,Idli Sambar,Breakfast,3,40,120,Wallet
+2535,2026-06-15,Paneer Roll,Snacks,2,70,140,UPI
+2536,2026-06-15,Cold Coffee,Beverages,2,45,90,Wallet
+2537,2026-06-15,Veg Sandwich,Snacks,2,50,100,Cash
+2538,2026-06-15,Veg Sandwich,Snacks,3,50,150,Card
+2539,2026-06-15,Masala Dosa,Breakfast,3,60,180,Card
+2540,2026-06-15,Paneer Roll,Snacks,1,70,70,UPI
+2541,2026-06-15,Paneer Roll,Snacks,3,70,210,Card
+2542,2026-06-15,Chicken Biryani,Meals,1,130,130,Card
+2543,2026-06-15,Tea,Beverages,3,15,45,Wallet
+2544,2026-06-15,Tea,Beverages,1,15,15,Card
+2545,2026-06-15,Fried Rice,Meals,2,80,160,Wallet
+2546,2026-06-15,Masala Dosa,Breakfast,2,60,120,Wallet
+2547,2026-06-15,Idli Sambar,Breakfast,3,40,120,Cash
+2548,2026-06-15,Masala Dosa,Breakfast,2,60,120,Card
+2549,2026-06-15,Samosa,Snacks,2,20,40,Card
+2550,2026-06-15,Idli Sambar,Breakfast,3,40,120,UPI
+2551,2026-06-15,Fried Rice,Meals,1,80,80,Wallet
+2552,2026-06-15,Masala Dosa,Breakfast,1,60,60,UPI
+2553,2026-06-15,Veg Sandwich,Snacks,2,50,100,Card
+2554,2026-06-15,Idli Sambar,Breakfast,2,40,80,UPI
+2555,2026-06-15,Chicken Biryani,Meals,2,130,260,Cash
+2556,2026-06-15,Idli Sambar,Breakfast,1,40,40,UPI
+2557,2026-06-15,Fried Rice,Meals,2,80,160,Wallet
+2558,2026-06-15,Veg Sandwich,Snacks,2,50,100,Card
+2559,2026-06-15,Veg Biryani,Meals,3,90,270,Cash
+2560,2026-06-15,Chicken Biryani,Meals,3,130,390,Cash
+2561,2026-06-15,Paneer Roll,Snacks,3,70,210,UPI
+2562,2026-06-15,Samosa,Snacks,3,20,60,Wallet
+2563,2026-06-15,Cold Coffee,Beverages,3,45,135,Card
+2564,2026-06-15,Fried Rice,Meals,2,80,160,Wallet
+2565,2026-06-15,Idli Sambar,Breakfast,3,40,120,Wallet
+2566,2026-06-15,Cold Coffee,Beverages,2,45,90,Wallet
+2567,2026-06-15,Veg Sandwich,Snacks,3,50,150,Card
+2568,2026-06-15,Fried Rice,Meals,1,80,80,Wallet
+2569,2026-06-15,Masala Dosa,Breakfast,1,60,60,Card
+2570,2026-06-15,Fried Rice,Meals,3,80,240,Cash
+2571,2026-06-15,Idli Sambar,Breakfast,1,40,40,UPI
+2572,2026-06-15,Masala Dosa,Breakfast,2,60,120,Card
+2573,2026-06-15,Idli Sambar,Breakfast,2,40,80,Cash
+2574,2026-06-15,Chicken Biryani,Meals,2,130,260,Wallet
+2575,2026-06-15,Veg Sandwich,Snacks,1,50,50,UPI
+2576,2026-06-15,Samosa,Snacks,1,20,20,UPI
+2577,2026-06-15,Veg Biryani,Meals,1,90,90,UPI
+2578,2026-06-15,Masala Dosa,Breakfast,3,60,180,Card
+2579,2026-06-15,Tea,Beverages,1,15,15,Card
+2580,2026-06-15,Masala Dosa,Breakfast,2,60,120,UPI
+2581,2026-06-15,Fried Rice,Meals,2,80,160,Card
+2582,2026-06-15,Paneer Roll,Snacks,1,70,70,UPI
+2583,2026-06-15,Veg Sandwich,Snacks,3,50,150,Wallet
+2584,2026-06-15,Veg Sandwich,Snacks,1,50,50,UPI
+2585,2026-06-15,Samosa,Snacks,3,20,60,UPI
+2586,2026-06-15,Tea,Beverages,1,15,15,Cash
+2587,2026-06-15,Masala Dosa,Breakfast,3,60,180,Cash
+2588,2026-06-15,Veg Sandwich,Snacks,3,50,150,Card
+2589,2026-06-15,Idli Sambar,Breakfast,2,40,80,Wallet
+2590,2026-06-15,Masala Dosa,Breakfast,1,60,60,Card
+2591,2026-06-15,Idli Sambar,Breakfast,3,40,120,Wallet
+2592,2026-06-15,Masala Dosa,Breakfast,3,60,180,Card
+2593,2026-06-15,Masala Dosa,Breakfast,2,60,120,Card
+2594,2026-06-15,Fried Rice,Meals,3,80,240,Card
+2595,2026-06-15,Chicken Biryani,Meals,2,130,260,UPI
+2596,2026-06-15,Tea,Beverages,3,15,45,Card
+2597,2026-06-15,Samosa,Snacks,3,20,60,Wallet
+2598,2026-06-15,Cold Coffee,Beverages,1,45,45,Wallet
+2599,2026-06-15,Idli Sambar,Breakfast,2,40,80,Wallet
+2600,2026-06-15,Cold Coffee,Beverages,3,45,135,Card
+2601,2026-06-15,Samosa,Snacks,1,20,20,Cash
+2602,2026-06-15,Veg Sandwich,Snacks,1,50,50,Card
+2603,2026-06-15,Paneer Roll,Snacks,3,70,210,Wallet
+2604,2026-06-15,Paneer Roll,Snacks,1,70,70,Card
+2605,2026-06-15,Veg Biryani,Meals,3,90,270,Card
+2606,2026-06-15,Fried Rice,Meals,1,80,80,Wallet
+2607,2026-06-15,Idli Sambar,Breakfast,3,40,120,Cash
+2608,2026-06-15,Samosa,Snacks,2,20,40,Card
+2609,2026-06-15,Masala Dosa,Breakfast,2,60,120,Cash
+2610,2026-06-15,Paneer Roll,Snacks,3,70,210,Wallet
+2611,2026-06-15,Tea,Beverages,2,15,30,Cash
+2612,2026-06-15,Samosa,Snacks,1,20,20,Wallet
+2613,2026-06-15,Fried Rice,Meals,3,80,240,Wallet
+2614,2026-06-16,Cold Coffee,Beverages,3,45,135,Wallet
+2615,2026-06-16,Paneer Roll,Snacks,2,70,140,Cash
+2616,2026-06-16,Samosa,Snacks,3,20,60,UPI
+2617,2026-06-16,Chicken Biryani,Meals,3,130,390,UPI
+2618,2026-06-16,Veg Sandwich,Snacks,3,50,150,UPI
+2619,2026-06-16,Chicken Biryani,Meals,1,130,130,Wallet
+2620,2026-06-16,Cold Coffee,Beverages,3,45,135,Card
+2621,2026-06-16,Masala Dosa,Breakfast,2,60,120,Card
+2622,2026-06-16,Chicken Biryani,Meals,1,130,130,Wallet
+2623,2026-06-16,Tea,Beverages,2,15,30,Card
+2624,2026-06-16,Chicken Biryani,Meals,2,130,260,UPI
+2625,2026-06-16,Cold Coffee,Beverages,1,45,45,Card
+2626,2026-06-16,Samosa,Snacks,2,20,40,Cash
+2627,2026-06-16,Tea,Beverages,1,15,15,UPI
+2628,2026-06-16,Veg Sandwich,Snacks,2,50,100,Card
+2629,2026-06-16,Idli Sambar,Breakfast,3,40,120,Cash
+2630,2026-06-16,Idli Sambar,Breakfast,1,40,40,UPI
+2631,2026-06-16,Tea,Beverages,1,15,15,Card
+2632,2026-06-16,Cold Coffee,Beverages,1,45,45,Card
+2633,2026-06-16,Masala Dosa,Breakfast,1,60,60,Cash
+2634,2026-06-16,Samosa,Snacks,2,20,40,Wallet
+2635,2026-06-16,Samosa,Snacks,3,20,60,UPI
+2636,2026-06-16,Fried Rice,Meals,1,80,80,Card
+2637,2026-06-16,Chicken Biryani,Meals,3,130,390,Cash
+2638,2026-06-16,Fried Rice,Meals,3,80,240,Cash
+2639,2026-06-16,Cold Coffee,Beverages,2,45,90,UPI
+2640,2026-06-16,Tea,Beverages,1,15,15,Wallet
+2641,2026-06-16,Samosa,Snacks,3,20,60,Card
+2642,2026-06-16,Paneer Roll,Snacks,1,70,70,Wallet
+2643,2026-06-16,Fried Rice,Meals,1,80,80,Card
+2644,2026-06-16,Fried Rice,Meals,2,80,160,Cash
+2645,2026-06-16,Chicken Biryani,Meals,3,130,390,Cash
+2646,2026-06-16,Fried Rice,Meals,3,80,240,Cash
+2647,2026-06-16,Veg Sandwich,Snacks,2,50,100,Wallet
+2648,2026-06-16,Idli Sambar,Breakfast,2,40,80,Wallet
+2649,2026-06-16,Veg Sandwich,Snacks,3,50,150,Card
+2650,2026-06-16,Veg Sandwich,Snacks,1,50,50,Cash
+2651,2026-06-16,Chicken Biryani,Meals,2,130,260,UPI
+2652,2026-06-16,Idli Sambar,Breakfast,2,40,80,Wallet
+2653,2026-06-16,Cold Coffee,Beverages,3,45,135,Card
+2654,2026-06-16,Paneer Roll,Snacks,1,70,70,Cash
+2655,2026-06-16,Chicken Biryani,Meals,2,130,260,Cash
+2656,2026-06-16,Chicken Biryani,Meals,3,130,390,UPI
+2657,2026-06-16,Veg Sandwich,Snacks,2,50,100,Cash
+2658,2026-06-16,Idli Sambar,Breakfast,3,40,120,Cash
+2659,2026-06-16,Masala Dosa,Breakfast,3,60,180,UPI
+2660,2026-06-16,Veg Sandwich,Snacks,3,50,150,UPI
+2661,2026-06-16,Idli Sambar,Breakfast,3,40,120,UPI
+2662,2026-06-16,Paneer Roll,Snacks,1,70,70,UPI
+2663,2026-06-16,Idli Sambar,Breakfast,1,40,40,Cash
+2664,2026-06-16,Masala Dosa,Breakfast,1,60,60,Card
+2665,2026-06-16,Chicken Biryani,Meals,3,130,390,Wallet
+2666,2026-06-16,Tea,Beverages,1,15,15,Card
+2667,2026-06-16,Veg Sandwich,Snacks,2,50,100,Cash
+2668,2026-06-16,Veg Sandwich,Snacks,3,50,150,Cash
+2669,2026-06-16,Veg Sandwich,Snacks,1,50,50,Cash
+2670,2026-06-16,Samosa,Snacks,1,20,20,UPI
+2671,2026-06-16,Veg Biryani,Meals,3,90,270,Wallet
+2672,2026-06-16,Veg Sandwich,Snacks,3,50,150,Card
+2673,2026-06-16,Fried Rice,Meals,2,80,160,Wallet
+2674,2026-06-16,Masala Dosa,Breakfast,2,60,120,Card
+2675,2026-06-16,Fried Rice,Meals,2,80,160,Cash
+2676,2026-06-16,Veg Biryani,Meals,1,90,90,UPI
+2677,2026-06-16,Samosa,Snacks,3,20,60,Card
+2678,2026-06-16,Cold Coffee,Beverages,2,45,90,Cash
+2679,2026-06-16,Masala Dosa,Breakfast,3,60,180,Cash
+2680,2026-06-16,Idli Sambar,Breakfast,2,40,80,Wallet
+2681,2026-06-16,Tea,Beverages,2,15,30,Cash
+2682,2026-06-16,Masala Dosa,Breakfast,2,60,120,Wallet
+2683,2026-06-16,Idli Sambar,Breakfast,2,40,80,Cash
+2684,2026-06-16,Cold Coffee,Beverages,2,45,90,Cash
+2685,2026-06-16,Veg Sandwich,Snacks,1,50,50,UPI
+2686,2026-06-16,Tea,Beverages,3,15,45,UPI
+2687,2026-06-16,Chicken Biryani,Meals,3,130,390,Cash
+2688,2026-06-16,Idli Sambar,Breakfast,3,40,120,Wallet
+2689,2026-06-16,Samosa,Snacks,1,20,20,UPI
+2690,2026-06-16,Masala Dosa,Breakfast,2,60,120,Card
+2691,2026-06-16,Masala Dosa,Breakfast,2,60,120,Wallet
+2692,2026-06-16,Masala Dosa,Breakfast,3,60,180,Cash
+2693,2026-06-16,Veg Sandwich,Snacks,2,50,100,Cash
+2694,2026-06-16,Fried Rice,Meals,3,80,240,Card
+2695,2026-06-16,Samosa,Snacks,1,20,20,UPI
+2696,2026-06-16,Veg Biryani,Meals,1,90,90,Cash
+2697,2026-06-16,Veg Sandwich,Snacks,3,50,150,Card
+2698,2026-06-16,Veg Sandwich,Snacks,3,50,150,Cash
+2699,2026-06-16,Paneer Roll,Snacks,2,70,140,Cash
+2700,2026-06-16,Fried Rice,Meals,3,80,240,Cash
+2701,2026-06-16,Cold Coffee,Beverages,1,45,45,Wallet
+2702,2026-06-16,Chicken Biryani,Meals,2,130,260,UPI
+2703,2026-06-16,Tea,Beverages,3,15,45,UPI
+2704,2026-06-16,Paneer Roll,Snacks,2,70,140,Cash
+2705,2026-06-16,Fried Rice,Meals,2,80,160,Wallet
+2706,2026-06-16,Chicken Biryani,Meals,2,130,260,Cash
+2707,2026-06-16,Veg Sandwich,Snacks,3,50,150,UPI
+2708,2026-06-16,Masala Dosa,Breakfast,3,60,180,Cash
+2709,2026-06-16,Samosa,Snacks,3,20,60,Wallet
+2710,2026-06-16,Chicken Biryani,Meals,1,130,130,UPI
+2711,2026-06-16,Cold Coffee,Beverages,1,45,45,Cash
+2712,2026-06-16,Cold Coffee,Beverages,3,45,135,Cash
+2713,2026-06-16,Paneer Roll,Snacks,3,70,210,Wallet
+2714,2026-06-16,Paneer Roll,Snacks,2,70,140,Cash
+2715,2026-06-16,Tea,Beverages,3,15,45,Wallet
+2716,2026-06-17,Masala Dosa,Breakfast,1,60,60,Card
+2717,2026-06-17,Masala Dosa,Breakfast,3,60,180,UPI
+2718,2026-06-17,Paneer Roll,Snacks,3,70,210,Card
+2719,2026-06-17,Idli Sambar,Breakfast,1,40,40,Wallet
+2720,2026-06-17,Chicken Biryani,Meals,1,130,130,Card
+2721,2026-06-17,Veg Sandwich,Snacks,3,50,150,Card
+2722,2026-06-17,Veg Biryani,Meals,2,90,180,Card
+2723,2026-06-17,Chicken Biryani,Meals,2,130,260,UPI
+2724,2026-06-17,Chicken Biryani,Meals,3,130,390,Wallet
+2725,2026-06-17,Paneer Roll,Snacks,1,70,70,UPI
+2726,2026-06-17,Paneer Roll,Snacks,2,70,140,UPI
+2727,2026-06-17,Masala Dosa,Breakfast,3,60,180,UPI
+2728,2026-06-17,Veg Biryani,Meals,1,90,90,Cash
+2729,2026-06-17,Cold Coffee,Beverages,2,45,90,Wallet
+2730,2026-06-17,Fried Rice,Meals,2,80,160,Wallet
+2731,2026-06-17,Masala Dosa,Breakfast,3,60,180,UPI
+2732,2026-06-17,Tea,Beverages,3,15,45,Wallet
+2733,2026-06-17,Tea,Beverages,2,15,30,Cash
+2734,2026-06-17,Cold Coffee,Beverages,2,45,90,UPI
+2735,2026-06-17,Chicken Biryani,Meals,2,130,260,Cash
+2736,2026-06-17,Cold Coffee,Beverages,2,45,90,Cash
+2737,2026-06-17,Masala Dosa,Breakfast,2,60,120,Card
+2738,2026-06-17,Veg Biryani,Meals,3,90,270,UPI
+2739,2026-06-17,Cold Coffee,Beverages,2,45,90,Wallet
+2740,2026-06-17,Fried Rice,Meals,1,80,80,Wallet
+2741,2026-06-17,Veg Sandwich,Snacks,2,50,100,Card
+2742,2026-06-17,Samosa,Snacks,2,20,40,UPI
+2743,2026-06-17,Veg Biryani,Meals,3,90,270,Cash
+2744,2026-06-17,Idli Sambar,Breakfast,2,40,80,Wallet
+2745,2026-06-17,Samosa,Snacks,1,20,20,UPI
+2746,2026-06-17,Samosa,Snacks,2,20,40,UPI
+2747,2026-06-17,Paneer Roll,Snacks,1,70,70,Wallet
+2748,2026-06-17,Idli Sambar,Breakfast,3,40,120,Cash
+2749,2026-06-17,Paneer Roll,Snacks,3,70,210,Cash
+2750,2026-06-17,Samosa,Snacks,1,20,20,Card
+2751,2026-06-17,Masala Dosa,Breakfast,1,60,60,Cash
+2752,2026-06-17,Chicken Biryani,Meals,3,130,390,Wallet
+2753,2026-06-17,Tea,Beverages,2,15,30,Cash
+2754,2026-06-17,Tea,Beverages,2,15,30,UPI
+2755,2026-06-17,Cold Coffee,Beverages,1,45,45,UPI
+2756,2026-06-17,Veg Biryani,Meals,3,90,270,Card
+2757,2026-06-17,Masala Dosa,Breakfast,1,60,60,Cash
+2758,2026-06-17,Paneer Roll,Snacks,1,70,70,Wallet
+2759,2026-06-17,Veg Biryani,Meals,1,90,90,Card
+2760,2026-06-17,Masala Dosa,Breakfast,1,60,60,Wallet
+2761,2026-06-17,Idli Sambar,Breakfast,2,40,80,Wallet
+2762,2026-06-17,Paneer Roll,Snacks,2,70,140,Cash
+2763,2026-06-17,Veg Sandwich,Snacks,3,50,150,Card
+2764,2026-06-17,Cold Coffee,Beverages,1,45,45,UPI
+2765,2026-06-17,Veg Biryani,Meals,2,90,180,Wallet
+2766,2026-06-17,Chicken Biryani,Meals,3,130,390,Wallet
+2767,2026-06-17,Masala Dosa,Breakfast,1,60,60,Cash
+2768,2026-06-17,Samosa,Snacks,1,20,20,Card
+2769,2026-06-17,Idli Sambar,Breakfast,2,40,80,Wallet
+2770,2026-06-17,Idli Sambar,Breakfast,3,40,120,Card
+2771,2026-06-17,Idli Sambar,Breakfast,2,40,80,Card
+2772,2026-06-17,Fried Rice,Meals,3,80,240,UPI
+2773,2026-06-17,Veg Sandwich,Snacks,2,50,100,Cash
+2774,2026-06-17,Cold Coffee,Beverages,1,45,45,Card
+2775,2026-06-17,Fried Rice,Meals,3,80,240,Card
+2776,2026-06-17,Paneer Roll,Snacks,2,70,140,Cash
+2777,2026-06-17,Idli Sambar,Breakfast,2,40,80,Card
+2778,2026-06-17,Idli Sambar,Breakfast,1,40,40,UPI
+2779,2026-06-17,Samosa,Snacks,2,20,40,Card
+2780,2026-06-17,Masala Dosa,Breakfast,2,60,120,Card
+2781,2026-06-17,Samosa,Snacks,1,20,20,Card
+2782,2026-06-17,Veg Biryani,Meals,3,90,270,Wallet
+2783,2026-06-17,Tea,Beverages,1,15,15,Cash
+2784,2026-06-17,Chicken Biryani,Meals,1,130,130,UPI
+2785,2026-06-17,Veg Sandwich,Snacks,1,50,50,Cash
+2786,2026-06-17,Veg Biryani,Meals,1,90,90,Cash
+2787,2026-06-17,Masala Dosa,Breakfast,3,60,180,Card
+2788,2026-06-17,Masala Dosa,Breakfast,2,60,120,UPI
+2789,2026-06-17,Cold Coffee,Beverages,3,45,135,Cash
+2790,2026-06-17,Veg Sandwich,Snacks,3,50,150,UPI
+2791,2026-06-17,Veg Biryani,Meals,3,90,270,Wallet
+2792,2026-06-17,Cold Coffee,Beverages,3,45,135,UPI
+2793,2026-06-17,Paneer Roll,Snacks,1,70,70,Wallet
+2794,2026-06-17,Veg Sandwich,Snacks,3,50,150,Cash
+2795,2026-06-17,Fried Rice,Meals,3,80,240,Wallet
+2796,2026-06-17,Idli Sambar,Breakfast,3,40,120,UPI
+2797,2026-06-17,Fried Rice,Meals,2,80,160,Cash
+2798,2026-06-17,Veg Sandwich,Snacks,2,50,100,UPI
+2799,2026-06-17,Chicken Biryani,Meals,3,130,390,UPI
+2800,2026-06-17,Veg Sandwich,Snacks,2,50,100,Cash
+2801,2026-06-17,Fried Rice,Meals,2,80,160,Wallet
+2802,2026-06-17,Veg Biryani,Meals,3,90,270,Wallet
+2803,2026-06-17,Masala Dosa,Breakfast,1,60,60,Cash
+2804,2026-06-17,Tea,Beverages,1,15,15,Cash
+2805,2026-06-17,Chicken Biryani,Meals,3,130,390,Wallet
+2806,2026-06-17,Idli Sambar,Breakfast,3,40,120,Wallet
+2807,2026-06-17,Fried Rice,Meals,1,80,80,Cash
+2808,2026-06-17,Cold Coffee,Beverages,2,45,90,Cash
+2809,2026-06-17,Chicken Biryani,Meals,1,130,130,Card
+2810,2026-06-17,Veg Biryani,Meals,1,90,90,UPI
+2811,2026-06-17,Veg Biryani,Meals,1,90,90,Card
+2812,2026-06-17,Veg Sandwich,Snacks,1,50,50,Card
+2813,2026-06-17,Veg Biryani,Meals,3,90,270,Wallet
+2814,2026-06-17,Veg Sandwich,Snacks,3,50,150,Cash
+2815,2026-06-17,Veg Biryani,Meals,2,90,180,UPI
+2816,2026-06-17,Tea,Beverages,3,15,45,Card
+2817,2026-06-17,Veg Biryani,Meals,1,90,90,Wallet
+2818,2026-06-17,Chicken Biryani,Meals,2,130,260,Card
+2819,2026-06-17,Cold Coffee,Beverages,3,45,135,Wallet
+2820,2026-06-17,Cold Coffee,Beverages,3,45,135,Card
+2821,2026-06-17,Tea,Beverages,2,15,30,Card
+2822,2026-06-17,Chicken Biryani,Meals,2,130,260,Card
+2823,2026-06-17,Idli Sambar,Breakfast,3,40,120,Card
+2824,2026-06-17,Chicken Biryani,Meals,3,130,390,UPI
+2825,2026-06-17,Fried Rice,Meals,2,80,160,UPI
+2826,2026-06-17,Idli Sambar,Breakfast,3,40,120,UPI
+2827,2026-06-17,Tea,Beverages,3,15,45,UPI
+2828,2026-06-17,Fried Rice,Meals,3,80,240,Wallet
+2829,2026-06-17,Chicken Biryani,Meals,3,130,390,Cash
+2830,2026-06-17,Veg Sandwich,Snacks,3,50,150,Wallet
+2831,2026-06-17,Chicken Biryani,Meals,1,130,130,UPI
+2832,2026-06-17,Fried Rice,Meals,2,80,160,Cash
+2833,2026-06-17,Masala Dosa,Breakfast,3,60,180,Wallet
+2834,2026-06-17,Cold Coffee,Beverages,2,45,90,Cash
+2835,2026-06-17,Cold Coffee,Beverages,2,45,90,Wallet
+2836,2026-06-17,Cold Coffee,Beverages,3,45,135,UPI
+2837,2026-06-17,Tea,Beverages,3,15,45,UPI
+2838,2026-06-17,Samosa,Snacks,3,20,60,Cash
+2839,2026-06-17,Cold Coffee,Beverages,2,45,90,Wallet
+2840,2026-06-17,Samosa,Snacks,1,20,20,Card
+2841,2026-06-17,Paneer Roll,Snacks,3,70,210,Card
+2842,2026-06-17,Fried Rice,Meals,1,80,80,Cash
+2843,2026-06-17,Veg Biryani,Meals,2,90,180,UPI
+2844,2026-06-17,Idli Sambar,Breakfast,2,40,80,Card
+2845,2026-06-17,Paneer Roll,Snacks,3,70,210,UPI
+2846,2026-06-17,Chicken Biryani,Meals,1,130,130,Wallet
+2847,2026-06-17,Cold Coffee,Beverages,1,45,45,UPI
+2848,2026-06-18,Cold Coffee,Beverages,3,45,135,UPI
+2849,2026-06-18,Idli Sambar,Breakfast,2,40,80,Cash
+2850,2026-06-18,Chicken Biryani,Meals,3,130,390,Wallet
+2851,2026-06-18,Tea,Beverages,1,15,15,Card
+2852,2026-06-18,Cold Coffee,Beverages,2,45,90,UPI
+2853,2026-06-18,Veg Sandwich,Snacks,3,50,150,Card
+2854,2026-06-18,Tea,Beverages,3,15,45,Cash
+2855,2026-06-18,Veg Biryani,Meals,3,90,270,Wallet
+2856,2026-06-18,Chicken Biryani,Meals,1,130,130,Cash
+2857,2026-06-18,Cold Coffee,Beverages,2,45,90,Wallet
+2858,2026-06-18,Chicken Biryani,Meals,1,130,130,Card
+2859,2026-06-18,Samosa,Snacks,1,20,20,Cash
+2860,2026-06-18,Fried Rice,Meals,1,80,80,Cash
+2861,2026-06-18,Fried Rice,Meals,3,80,240,UPI
+2862,2026-06-18,Cold Coffee,Beverages,3,45,135,UPI
+2863,2026-06-18,Masala Dosa,Breakfast,1,60,60,Wallet
+2864,2026-06-18,Veg Sandwich,Snacks,3,50,150,Card
+2865,2026-06-18,Idli Sambar,Breakfast,2,40,80,Cash
+2866,2026-06-18,Samosa,Snacks,1,20,20,UPI
+2867,2026-06-18,Cold Coffee,Beverages,1,45,45,Wallet
+2868,2026-06-18,Tea,Beverages,3,15,45,Card
+2869,2026-06-18,Fried Rice,Meals,2,80,160,Cash
+2870,2026-06-18,Chicken Biryani,Meals,2,130,260,Wallet
+2871,2026-06-18,Masala Dosa,Breakfast,1,60,60,Wallet
+2872,2026-06-18,Fried Rice,Meals,1,80,80,Wallet
+2873,2026-06-18,Samosa,Snacks,3,20,60,UPI
+2874,2026-06-18,Fried Rice,Meals,3,80,240,UPI
+2875,2026-06-18,Idli Sambar,Breakfast,1,40,40,Cash
+2876,2026-06-18,Samosa,Snacks,2,20,40,Card
+2877,2026-06-18,Chicken Biryani,Meals,3,130,390,Wallet
+2878,2026-06-18,Samosa,Snacks,2,20,40,Cash
+2879,2026-06-18,Idli Sambar,Breakfast,2,40,80,Cash
+2880,2026-06-18,Tea,Beverages,3,15,45,Card
+2881,2026-06-18,Paneer Roll,Snacks,1,70,70,Cash
+2882,2026-06-18,Tea,Beverages,2,15,30,UPI
+2883,2026-06-18,Veg Sandwich,Snacks,1,50,50,UPI
+2884,2026-06-18,Idli Sambar,Breakfast,3,40,120,Cash
+2885,2026-06-18,Masala Dosa,Breakfast,3,60,180,Card
+2886,2026-06-18,Chicken Biryani,Meals,3,130,390,Card
+2887,2026-06-18,Idli Sambar,Breakfast,3,40,120,UPI
+2888,2026-06-18,Paneer Roll,Snacks,1,70,70,Cash
+2889,2026-06-18,Chicken Biryani,Meals,2,130,260,Wallet
+2890,2026-06-18,Veg Sandwich,Snacks,1,50,50,Cash
+2891,2026-06-18,Idli Sambar,Breakfast,3,40,120,UPI
+2892,2026-06-18,Idli Sambar,Breakfast,3,40,120,Cash
+2893,2026-06-18,Fried Rice,Meals,2,80,160,UPI
+2894,2026-06-18,Veg Biryani,Meals,2,90,180,Card
+2895,2026-06-18,Paneer Roll,Snacks,1,70,70,Card
+2896,2026-06-18,Paneer Roll,Snacks,1,70,70,Cash
+2897,2026-06-18,Veg Biryani,Meals,2,90,180,Card
+2898,2026-06-18,Chicken Biryani,Meals,2,130,260,Cash
+2899,2026-06-18,Cold Coffee,Beverages,1,45,45,Card
+2900,2026-06-18,Paneer Roll,Snacks,3,70,210,Wallet
+2901,2026-06-18,Idli Sambar,Breakfast,2,40,80,Card
+2902,2026-06-18,Cold Coffee,Beverages,2,45,90,Card
+2903,2026-06-18,Masala Dosa,Breakfast,1,60,60,Wallet
+2904,2026-06-18,Fried Rice,Meals,3,80,240,Card
+2905,2026-06-18,Veg Biryani,Meals,1,90,90,Cash
+2906,2026-06-18,Cold Coffee,Beverages,2,45,90,Wallet
+2907,2026-06-18,Masala Dosa,Breakfast,1,60,60,Cash
+2908,2026-06-18,Cold Coffee,Beverages,2,45,90,Cash
+2909,2026-06-18,Idli Sambar,Breakfast,3,40,120,Cash
+2910,2026-06-18,Veg Biryani,Meals,3,90,270,Cash
+2911,2026-06-18,Samosa,Snacks,1,20,20,Cash
+2912,2026-06-18,Idli Sambar,Breakfast,1,40,40,Cash
+2913,2026-06-18,Samosa,Snacks,3,20,60,UPI
+2914,2026-06-18,Chicken Biryani,Meals,3,130,390,Wallet
+2915,2026-06-18,Fried Rice,Meals,3,80,240,UPI
+2916,2026-06-18,Samosa,Snacks,1,20,20,UPI
+2917,2026-06-18,Samosa,Snacks,2,20,40,Cash
+2918,2026-06-18,Veg Sandwich,Snacks,3,50,150,UPI
+2919,2026-06-18,Idli Sambar,Breakfast,3,40,120,UPI
+2920,2026-06-18,Tea,Beverages,3,15,45,UPI
+2921,2026-06-18,Masala Dosa,Breakfast,2,60,120,UPI
+2922,2026-06-18,Samosa,Snacks,1,20,20,UPI
+2923,2026-06-18,Cold Coffee,Beverages,1,45,45,Card
+2924,2026-06-18,Masala Dosa,Breakfast,2,60,120,UPI
+2925,2026-06-18,Veg Biryani,Meals,2,90,180,Wallet
+2926,2026-06-18,Samosa,Snacks,2,20,40,Wallet
+2927,2026-06-18,Paneer Roll,Snacks,1,70,70,UPI
+2928,2026-06-18,Chicken Biryani,Meals,1,130,130,UPI
+2929,2026-06-18,Veg Biryani,Meals,3,90,270,Cash
+2930,2026-06-18,Tea,Beverages,3,15,45,UPI
+2931,2026-06-18,Tea,Beverages,1,15,15,UPI
+2932,2026-06-18,Veg Biryani,Meals,2,90,180,Card
+2933,2026-06-18,Veg Sandwich,Snacks,1,50,50,Wallet
+2934,2026-06-18,Cold Coffee,Beverages,1,45,45,Wallet
+2935,2026-06-18,Veg Sandwich,Snacks,2,50,100,UPI
+2936,2026-06-18,Masala Dosa,Breakfast,1,60,60,UPI
+2937,2026-06-18,Veg Biryani,Meals,2,90,180,Card
+2938,2026-06-18,Paneer Roll,Snacks,2,70,140,UPI
+2939,2026-06-18,Idli Sambar,Breakfast,1,40,40,Card
+2940,2026-06-18,Masala Dosa,Breakfast,2,60,120,Wallet
+2941,2026-06-18,Cold Coffee,Beverages,2,45,90,UPI
+2942,2026-06-18,Samosa,Snacks,2,20,40,Card
+2943,2026-06-18,Tea,Beverages,3,15,45,Wallet
+2944,2026-06-18,Cold Coffee,Beverages,2,45,90,Card
+2945,2026-06-18,Fried Rice,Meals,1,80,80,Wallet
+2946,2026-06-18,Veg Sandwich,Snacks,1,50,50,UPI
+2947,2026-06-18,Fried Rice,Meals,3,80,240,Wallet
+2948,2026-06-18,Veg Biryani,Meals,3,90,270,Wallet
+2949,2026-06-18,Fried Rice,Meals,3,80,240,Card
+2950,2026-06-18,Idli Sambar,Breakfast,2,40,80,Wallet
+2951,2026-06-18,Samosa,Snacks,2,20,40,Cash
+2952,2026-06-18,Veg Sandwich,Snacks,1,50,50,Wallet
+2953,2026-06-18,Paneer Roll,Snacks,3,70,210,Card
+2954,2026-06-18,Fried Rice,Meals,1,80,80,Wallet
+2955,2026-06-18,Veg Sandwich,Snacks,1,50,50,Card
+2956,2026-06-18,Masala Dosa,Breakfast,3,60,180,UPI
+2957,2026-06-18,Samosa,Snacks,2,20,40,Cash
+2958,2026-06-18,Veg Sandwich,Snacks,1,50,50,UPI
+2959,2026-06-18,Veg Sandwich,Snacks,3,50,150,UPI
+2960,2026-06-18,Veg Sandwich,Snacks,1,50,50,Cash
+2961,2026-06-19,Masala Dosa,Breakfast,3,60,180,Card
+2962,2026-06-19,Chicken Biryani,Meals,1,130,130,Wallet
+2963,2026-06-19,Cold Coffee,Beverages,1,45,45,Wallet
+2964,2026-06-19,Fried Rice,Meals,3,80,240,UPI
+2965,2026-06-19,Samosa,Snacks,3,20,60,Wallet
+2966,2026-06-19,Veg Biryani,Meals,1,90,90,Cash
+2967,2026-06-19,Tea,Beverages,3,15,45,UPI
+2968,2026-06-19,Masala Dosa,Breakfast,1,60,60,UPI
+2969,2026-06-19,Veg Biryani,Meals,2,90,180,Cash
+2970,2026-06-19,Paneer Roll,Snacks,3,70,210,Wallet
+2971,2026-06-19,Paneer Roll,Snacks,3,70,210,UPI
+2972,2026-06-19,Chicken Biryani,Meals,1,130,130,UPI
+2973,2026-06-19,Veg Biryani,Meals,3,90,270,Cash
+2974,2026-06-19,Veg Biryani,Meals,2,90,180,Wallet
+2975,2026-06-19,Veg Sandwich,Snacks,3,50,150,Card
+2976,2026-06-19,Tea,Beverages,2,15,30,UPI
+2977,2026-06-19,Idli Sambar,Breakfast,3,40,120,Wallet
+2978,2026-06-19,Veg Sandwich,Snacks,2,50,100,Wallet
+2979,2026-06-19,Chicken Biryani,Meals,3,130,390,Card
+2980,2026-06-19,Idli Sambar,Breakfast,3,40,120,Cash
+2981,2026-06-19,Tea,Beverages,3,15,45,UPI
+2982,2026-06-19,Veg Biryani,Meals,1,90,90,UPI
+2983,2026-06-19,Veg Biryani,Meals,3,90,270,Cash
+2984,2026-06-19,Veg Biryani,Meals,1,90,90,Card
+2985,2026-06-19,Tea,Beverages,3,15,45,Cash
+2986,2026-06-19,Cold Coffee,Beverages,1,45,45,Card
+2987,2026-06-19,Chicken Biryani,Meals,2,130,260,UPI
+2988,2026-06-19,Masala Dosa,Breakfast,3,60,180,Cash
+2989,2026-06-19,Tea,Beverages,3,15,45,UPI
+2990,2026-06-19,Veg Sandwich,Snacks,3,50,150,Cash
+2991,2026-06-19,Veg Biryani,Meals,1,90,90,Cash
+2992,2026-06-19,Cold Coffee,Beverages,2,45,90,Wallet
+2993,2026-06-19,Chicken Biryani,Meals,2,130,260,Card
+2994,2026-06-19,Paneer Roll,Snacks,2,70,140,UPI
+2995,2026-06-19,Chicken Biryani,Meals,3,130,390,Cash
+2996,2026-06-19,Cold Coffee,Beverages,3,45,135,Wallet
+2997,2026-06-19,Fried Rice,Meals,1,80,80,UPI
+2998,2026-06-19,Tea,Beverages,1,15,15,Card
+2999,2026-06-19,Tea,Beverages,3,15,45,Card
+3000,2026-06-19,Veg Sandwich,Snacks,3,50,150,Cash
+3001,2026-06-19,Samosa,Snacks,3,20,60,Cash
+3002,2026-06-19,Paneer Roll,Snacks,3,70,210,Cash
+3003,2026-06-19,Masala Dosa,Breakfast,3,60,180,Wallet
+3004,2026-06-19,Fried Rice,Meals,3,80,240,Wallet
+3005,2026-06-19,Veg Sandwich,Snacks,1,50,50,UPI
+3006,2026-06-19,Paneer Roll,Snacks,1,70,70,Card
+3007,2026-06-19,Chicken Biryani,Meals,1,130,130,Wallet
+3008,2026-06-19,Chicken Biryani,Meals,3,130,390,UPI
+3009,2026-06-19,Tea,Beverages,2,15,30,Wallet
+3010,2026-06-19,Veg Biryani,Meals,2,90,180,Cash
+3011,2026-06-19,Fried Rice,Meals,3,80,240,UPI
+3012,2026-06-19,Veg Biryani,Meals,3,90,270,UPI
+3013,2026-06-19,Paneer Roll,Snacks,2,70,140,Card
+3014,2026-06-19,Paneer Roll,Snacks,2,70,140,Cash
+3015,2026-06-19,Veg Biryani,Meals,1,90,90,Cash
+3016,2026-06-19,Cold Coffee,Beverages,2,45,90,Card
+3017,2026-06-19,Masala Dosa,Breakfast,1,60,60,Cash
+3018,2026-06-19,Cold Coffee,Beverages,3,45,135,Wallet
+3019,2026-06-19,Veg Sandwich,Snacks,1,50,50,UPI
+3020,2026-06-19,Veg Sandwich,Snacks,1,50,50,Wallet
+3021,2026-06-19,Fried Rice,Meals,2,80,160,Wallet
+3022,2026-06-19,Samosa,Snacks,3,20,60,Card
+3023,2026-06-19,Fried Rice,Meals,2,80,160,Cash
+3024,2026-06-19,Fried Rice,Meals,3,80,240,Card
+3025,2026-06-19,Idli Sambar,Breakfast,3,40,120,Cash
+3026,2026-06-19,Cold Coffee,Beverages,1,45,45,UPI
+3027,2026-06-19,Paneer Roll,Snacks,1,70,70,Cash
+3028,2026-06-19,Samosa,Snacks,3,20,60,UPI
+3029,2026-06-19,Tea,Beverages,3,15,45,Wallet
+3030,2026-06-19,Masala Dosa,Breakfast,3,60,180,Card
+3031,2026-06-19,Paneer Roll,Snacks,3,70,210,Cash
+3032,2026-06-19,Veg Biryani,Meals,2,90,180,Wallet
+3033,2026-06-19,Chicken Biryani,Meals,2,130,260,UPI
+3034,2026-06-19,Cold Coffee,Beverages,2,45,90,Cash
+3035,2026-06-19,Idli Sambar,Breakfast,3,40,120,Cash
+3036,2026-06-19,Masala Dosa,Breakfast,1,60,60,Cash
+3037,2026-06-19,Veg Biryani,Meals,1,90,90,Card
+3038,2026-06-19,Veg Sandwich,Snacks,3,50,150,Card
+3039,2026-06-19,Veg Sandwich,Snacks,3,50,150,UPI
+3040,2026-06-19,Idli Sambar,Breakfast,2,40,80,Wallet
+3041,2026-06-19,Fried Rice,Meals,2,80,160,Cash
+3042,2026-06-19,Masala Dosa,Breakfast,1,60,60,UPI
+3043,2026-06-19,Idli Sambar,Breakfast,3,40,120,Card
+3044,2026-06-19,Veg Sandwich,Snacks,2,50,100,Card
+3045,2026-06-19,Veg Biryani,Meals,2,90,180,Card
+3046,2026-06-19,Tea,Beverages,1,15,15,Cash
+3047,2026-06-19,Veg Sandwich,Snacks,1,50,50,Card
+3048,2026-06-19,Fried Rice,Meals,3,80,240,Cash
+3049,2026-06-19,Veg Biryani,Meals,3,90,270,Cash
+3050,2026-06-19,Idli Sambar,Breakfast,2,40,80,UPI
+3051,2026-06-19,Idli Sambar,Breakfast,2,40,80,Cash
+3052,2026-06-19,Fried Rice,Meals,2,80,160,Wallet
+3053,2026-06-19,Chicken Biryani,Meals,2,130,260,UPI
+3054,2026-06-19,Masala Dosa,Breakfast,2,60,120,Card
+3055,2026-06-19,Veg Biryani,Meals,3,90,270,Card
+3056,2026-06-19,Idli Sambar,Breakfast,3,40,120,Cash
+3057,2026-06-19,Fried Rice,Meals,2,80,160,Cash
+3058,2026-06-19,Masala Dosa,Breakfast,3,60,180,Cash
+3059,2026-06-19,Tea,Beverages,1,15,15,UPI
+3060,2026-06-19,Chicken Biryani,Meals,2,130,260,Cash
+3061,2026-06-19,Fried Rice,Meals,2,80,160,Card
+3062,2026-06-19,Masala Dosa,Breakfast,1,60,60,Wallet
+3063,2026-06-19,Veg Biryani,Meals,1,90,90,Wallet
+3064,2026-06-19,Veg Biryani,Meals,1,90,90,Wallet
+3065,2026-06-19,Samosa,Snacks,1,20,20,Wallet
+3066,2026-06-19,Tea,Beverages,2,15,30,Cash
+3067,2026-06-19,Cold Coffee,Beverages,1,45,45,Card
+3068,2026-06-19,Veg Sandwich,Snacks,3,50,150,UPI
+3069,2026-06-19,Chicken Biryani,Meals,3,130,390,Wallet
+3070,2026-06-19,Chicken Biryani,Meals,2,130,260,Cash
+3071,2026-06-19,Veg Sandwich,Snacks,2,50,100,UPI
+3072,2026-06-19,Idli Sambar,Breakfast,1,40,40,Cash
+3073,2026-06-19,Cold Coffee,Beverages,2,45,90,UPI
+3074,2026-06-19,Cold Coffee,Beverages,2,45,90,Wallet
+3075,2026-06-19,Veg Sandwich,Snacks,1,50,50,Card
+3076,2026-06-19,Veg Sandwich,Snacks,1,50,50,Cash
+3077,2026-06-19,Veg Sandwich,Snacks,2,50,100,UPI
+3078,2026-06-19,Paneer Roll,Snacks,2,70,140,UPI
+3079,2026-06-19,Fried Rice,Meals,1,80,80,Wallet
+3080,2026-06-19,Chicken Biryani,Meals,2,130,260,Card
+3081,2026-06-19,Paneer Roll,Snacks,3,70,210,Wallet
+3082,2026-06-20,Tea,Beverages,2,15,30,UPI
+3083,2026-06-20,Tea,Beverages,1,15,15,UPI
+3084,2026-06-20,Veg Sandwich,Snacks,2,50,100,Card
+3085,2026-06-20,Cold Coffee,Beverages,1,45,45,Wallet
+3086,2026-06-20,Samosa,Snacks,3,20,60,Cash
+3087,2026-06-20,Fried Rice,Meals,3,80,240,UPI
+3088,2026-06-20,Masala Dosa,Breakfast,3,60,180,Card
+3089,2026-06-20,Tea,Beverages,2,15,30,Card
+3090,2026-06-20,Tea,Beverages,3,15,45,Wallet
+3091,2026-06-20,Cold Coffee,Beverages,3,45,135,Card
+3092,2026-06-20,Veg Sandwich,Snacks,1,50,50,Cash
+3093,2026-06-20,Samosa,Snacks,1,20,20,Card
+3094,2026-06-20,Tea,Beverages,2,15,30,Cash
+3095,2026-06-20,Veg Sandwich,Snacks,3,50,150,Card
+3096,2026-06-20,Chicken Biryani,Meals,1,130,130,UPI
+3097,2026-06-20,Tea,Beverages,3,15,45,Card
+3098,2026-06-20,Masala Dosa,Breakfast,3,60,180,UPI
+3099,2026-06-20,Veg Sandwich,Snacks,3,50,150,Cash
+3100,2026-06-20,Samosa,Snacks,3,20,60,Wallet
+3101,2026-06-20,Idli Sambar,Breakfast,1,40,40,Cash
+3102,2026-06-20,Paneer Roll,Snacks,3,70,210,Cash
+3103,2026-06-20,Samosa,Snacks,3,20,60,Cash
+3104,2026-06-20,Chicken Biryani,Meals,3,130,390,Card
+3105,2026-06-20,Tea,Beverages,3,15,45,Wallet
+3106,2026-06-20,Masala Dosa,Breakfast,2,60,120,Card
+3107,2026-06-20,Cold Coffee,Beverages,3,45,135,Card
+3108,2026-06-20,Veg Biryani,Meals,3,90,270,Cash
+3109,2026-06-20,Chicken Biryani,Meals,2,130,260,Card
+3110,2026-06-20,Idli Sambar,Breakfast,2,40,80,Wallet
+3111,2026-06-20,Cold Coffee,Beverages,3,45,135,Wallet
+3112,2026-06-20,Samosa,Snacks,2,20,40,Wallet
+3113,2026-06-20,Fried Rice,Meals,1,80,80,UPI
+3114,2026-06-20,Veg Sandwich,Snacks,1,50,50,UPI
+3115,2026-06-20,Fried Rice,Meals,2,80,160,Cash
+3116,2026-06-20,Samosa,Snacks,1,20,20,Cash
+3117,2026-06-20,Masala Dosa,Breakfast,1,60,60,Card
+3118,2026-06-20,Chicken Biryani,Meals,3,130,390,Card
+3119,2026-06-20,Masala Dosa,Breakfast,3,60,180,Wallet
+3120,2026-06-20,Samosa,Snacks,1,20,20,Card
+3121,2026-06-20,Masala Dosa,Breakfast,3,60,180,Wallet
+3122,2026-06-20,Veg Sandwich,Snacks,3,50,150,Wallet
+3123,2026-06-20,Tea,Beverages,1,15,15,Wallet
+3124,2026-06-20,Fried Rice,Meals,2,80,160,Wallet
+3125,2026-06-20,Samosa,Snacks,2,20,40,UPI
+3126,2026-06-20,Masala Dosa,Breakfast,2,60,120,Card
+3127,2026-06-20,Tea,Beverages,2,15,30,UPI
+3128,2026-06-20,Fried Rice,Meals,2,80,160,Wallet
+3129,2026-06-20,Fried Rice,Meals,3,80,240,Cash
+3130,2026-06-20,Veg Biryani,Meals,1,90,90,Wallet
+3131,2026-06-20,Cold Coffee,Beverages,1,45,45,Wallet
+3132,2026-06-20,Chicken Biryani,Meals,1,130,130,Cash
+3133,2026-06-20,Veg Sandwich,Snacks,3,50,150,Card
+3134,2026-06-20,Fried Rice,Meals,3,80,240,Card
+3135,2026-06-20,Idli Sambar,Breakfast,2,40,80,Card
+3136,2026-06-20,Fried Rice,Meals,3,80,240,Cash
+3137,2026-06-20,Tea,Beverages,1,15,15,Cash
+3138,2026-06-20,Fried Rice,Meals,1,80,80,Wallet
+3139,2026-06-20,Veg Sandwich,Snacks,3,50,150,Wallet
+3140,2026-06-20,Tea,Beverages,3,15,45,Cash
+3141,2026-06-20,Samosa,Snacks,2,20,40,Cash
+3142,2026-06-20,Paneer Roll,Snacks,1,70,70,Card
+3143,2026-06-20,Tea,Beverages,3,15,45,Cash
+3144,2026-06-20,Tea,Beverages,2,15,30,Card
+3145,2026-06-20,Veg Sandwich,Snacks,3,50,150,UPI
+3146,2026-06-20,Tea,Beverages,1,15,15,Cash
+3147,2026-06-20,Tea,Beverages,1,15,15,Cash
+3148,2026-06-20,Veg Sandwich,Snacks,1,50,50,UPI
+3149,2026-06-20,Fried Rice,Meals,1,80,80,Cash
+3150,2026-06-20,Paneer Roll,Snacks,1,70,70,Cash
+3151,2026-06-20,Paneer Roll,Snacks,2,70,140,Card
+3152,2026-06-20,Chicken Biryani,Meals,3,130,390,UPI
+3153,2026-06-20,Tea,Beverages,3,15,45,UPI
+3154,2026-06-20,Veg Sandwich,Snacks,2,50,100,UPI
+3155,2026-06-20,Paneer Roll,Snacks,3,70,210,UPI
+3156,2026-06-20,Veg Sandwich,Snacks,1,50,50,Card
+3157,2026-06-20,Cold Coffee,Beverages,1,45,45,UPI
+3158,2026-06-20,Tea,Beverages,1,15,15,Wallet
+3159,2026-06-20,Samosa,Snacks,2,20,40,UPI
+3160,2026-06-20,Veg Sandwich,Snacks,3,50,150,UPI
+3161,2026-06-20,Idli Sambar,Breakfast,3,40,120,Cash
+3162,2026-06-20,Veg Biryani,Meals,3,90,270,Cash
+3163,2026-06-20,Chicken Biryani,Meals,1,130,130,UPI
+3164,2026-06-20,Veg Sandwich,Snacks,2,50,100,Wallet
+3165,2026-06-20,Paneer Roll,Snacks,2,70,140,UPI
+3166,2026-06-20,Samosa,Snacks,3,20,60,Wallet
+3167,2026-06-20,Veg Sandwich,Snacks,2,50,100,UPI
+3168,2026-06-20,Fried Rice,Meals,2,80,160,Card
+3169,2026-06-20,Paneer Roll,Snacks,2,70,140,Wallet
+3170,2026-06-20,Cold Coffee,Beverages,3,45,135,Card
+3171,2026-06-20,Chicken Biryani,Meals,3,130,390,Cash
+3172,2026-06-20,Samosa,Snacks,3,20,60,Cash
+3173,2026-06-20,Cold Coffee,Beverages,2,45,90,Cash
+3174,2026-06-20,Chicken Biryani,Meals,2,130,260,Wallet
+3175,2026-06-20,Veg Sandwich,Snacks,3,50,150,UPI
+3176,2026-06-20,Tea,Beverages,1,15,15,Cash
+3177,2026-06-20,Masala Dosa,Breakfast,2,60,120,Card
+3178,2026-06-20,Veg Biryani,Meals,1,90,90,Card
+3179,2026-06-20,Samosa,Snacks,1,20,20,Card
+3180,2026-06-20,Veg Sandwich,Snacks,2,50,100,UPI
+3181,2026-06-20,Paneer Roll,Snacks,2,70,140,UPI
+3182,2026-06-20,Veg Biryani,Meals,1,90,90,Card
+3183,2026-06-20,Veg Biryani,Meals,3,90,270,UPI
+3184,2026-06-20,Tea,Beverages,3,15,45,Card
+3185,2026-06-20,Chicken Biryani,Meals,1,130,130,UPI
+3186,2026-06-20,Samosa,Snacks,3,20,60,UPI
+3187,2026-06-20,Chicken Biryani,Meals,3,130,390,UPI
+3188,2026-06-20,Paneer Roll,Snacks,2,70,140,Wallet
+3189,2026-06-20,Chicken Biryani,Meals,3,130,390,Wallet
+3190,2026-06-20,Paneer Roll,Snacks,2,70,140,Cash
+3191,2026-06-20,Paneer Roll,Snacks,1,70,70,Card
+3192,2026-06-20,Paneer Roll,Snacks,1,70,70,Wallet
+3193,2026-06-20,Samosa,Snacks,2,20,40,Card
+3194,2026-06-20,Paneer Roll,Snacks,2,70,140,UPI
+3195,2026-06-20,Veg Sandwich,Snacks,1,50,50,Wallet
+3196,2026-06-20,Idli Sambar,Breakfast,3,40,120,Wallet
+3197,2026-06-20,Masala Dosa,Breakfast,3,60,180,Wallet
+3198,2026-06-20,Chicken Biryani,Meals,1,130,130,Wallet
+3199,2026-06-20,Idli Sambar,Breakfast,3,40,120,Card
+3200,2026-06-20,Veg Sandwich,Snacks,3,50,150,Cash
+3201,2026-06-20,Chicken Biryani,Meals,1,130,130,Card
+3202,2026-06-20,Chicken Biryani,Meals,3,130,390,Cash
+3203,2026-06-20,Veg Sandwich,Snacks,1,50,50,Wallet
+3204,2026-06-20,Masala Dosa,Breakfast,3,60,180,Card
+3205,2026-06-20,Veg Biryani,Meals,3,90,270,Wallet
+3206,2026-06-20,Paneer Roll,Snacks,1,70,70,Cash
+3207,2026-06-20,Samosa,Snacks,3,20,60,Card
+3208,2026-06-20,Fried Rice,Meals,3,80,240,Wallet
+3209,2026-06-20,Veg Sandwich,Snacks,2,50,100,Wallet
+3210,2026-06-20,Chicken Biryani,Meals,3,130,390,UPI
+3211,2026-06-20,Veg Biryani,Meals,2,90,180,Wallet
+3212,2026-06-20,Chicken Biryani,Meals,3,130,390,Cash
+3213,2026-06-21,Paneer Roll,Snacks,2,70,140,Card
+3214,2026-06-21,Chicken Biryani,Meals,2,130,260,Cash
+3215,2026-06-21,Chicken Biryani,Meals,2,130,260,Cash
+3216,2026-06-21,Idli Sambar,Breakfast,1,40,40,Card
+3217,2026-06-21,Samosa,Snacks,3,20,60,UPI
+3218,2026-06-21,Paneer Roll,Snacks,3,70,210,Wallet
+3219,2026-06-21,Chicken Biryani,Meals,3,130,390,Cash
+3220,2026-06-21,Veg Sandwich,Snacks,1,50,50,Wallet
+3221,2026-06-21,Idli Sambar,Breakfast,1,40,40,Card
+3222,2026-06-21,Idli Sambar,Breakfast,1,40,40,UPI
+3223,2026-06-21,Veg Sandwich,Snacks,2,50,100,Card
+3224,2026-06-21,Fried Rice,Meals,3,80,240,Cash
+3225,2026-06-21,Veg Sandwich,Snacks,3,50,150,Wallet
+3226,2026-06-21,Veg Biryani,Meals,1,90,90,Cash
+3227,2026-06-21,Veg Biryani,Meals,2,90,180,Card
+3228,2026-06-21,Samosa,Snacks,1,20,20,UPI
+3229,2026-06-21,Fried Rice,Meals,2,80,160,UPI
+3230,2026-06-21,Tea,Beverages,1,15,15,Card
+3231,2026-06-21,Veg Biryani,Meals,3,90,270,UPI
+3232,2026-06-21,Veg Sandwich,Snacks,3,50,150,Card
+3233,2026-06-21,Veg Sandwich,Snacks,3,50,150,Card
+3234,2026-06-21,Idli Sambar,Breakfast,3,40,120,UPI
+3235,2026-06-21,Veg Biryani,Meals,1,90,90,Card
+3236,2026-06-21,Paneer Roll,Snacks,1,70,70,Wallet
+3237,2026-06-21,Tea,Beverages,1,15,15,Card
+3238,2026-06-21,Chicken Biryani,Meals,1,130,130,Wallet
+3239,2026-06-21,Tea,Beverages,3,15,45,UPI
+3240,2026-06-21,Chicken Biryani,Meals,1,130,130,Wallet
+3241,2026-06-21,Cold Coffee,Beverages,3,45,135,Wallet
+3242,2026-06-21,Cold Coffee,Beverages,1,45,45,UPI
+3243,2026-06-21,Cold Coffee,Beverages,1,45,45,Card
+3244,2026-06-21,Tea,Beverages,1,15,15,Cash
+3245,2026-06-21,Chicken Biryani,Meals,1,130,130,Cash
+3246,2026-06-21,Masala Dosa,Breakfast,2,60,120,UPI
+3247,2026-06-21,Cold Coffee,Beverages,3,45,135,UPI
+3248,2026-06-21,Veg Sandwich,Snacks,1,50,50,Card
+3249,2026-06-21,Masala Dosa,Breakfast,1,60,60,Wallet
+3250,2026-06-21,Masala Dosa,Breakfast,1,60,60,Wallet
+3251,2026-06-21,Chicken Biryani,Meals,1,130,130,Card
+3252,2026-06-21,Masala Dosa,Breakfast,1,60,60,Cash
+3253,2026-06-21,Samosa,Snacks,3,20,60,Wallet
+3254,2026-06-21,Masala Dosa,Breakfast,1,60,60,UPI
+3255,2026-06-21,Paneer Roll,Snacks,3,70,210,Wallet
+3256,2026-06-21,Samosa,Snacks,1,20,20,UPI
+3257,2026-06-21,Tea,Beverages,3,15,45,Card
+3258,2026-06-21,Tea,Beverages,1,15,15,Wallet
+3259,2026-06-21,Tea,Beverages,1,15,15,Cash
+3260,2026-06-21,Cold Coffee,Beverages,2,45,90,Card
+3261,2026-06-21,Fried Rice,Meals,1,80,80,UPI
+3262,2026-06-21,Chicken Biryani,Meals,3,130,390,Card
+3263,2026-06-21,Tea,Beverages,2,15,30,UPI
+3264,2026-06-21,Veg Sandwich,Snacks,3,50,150,UPI
+3265,2026-06-21,Paneer Roll,Snacks,1,70,70,UPI
+3266,2026-06-21,Chicken Biryani,Meals,1,130,130,Wallet
+3267,2026-06-21,Veg Sandwich,Snacks,1,50,50,UPI
+3268,2026-06-21,Veg Biryani,Meals,1,90,90,Cash
+3269,2026-06-21,Paneer Roll,Snacks,1,70,70,Wallet
+3270,2026-06-21,Paneer Roll,Snacks,2,70,140,Wallet
+3271,2026-06-21,Veg Biryani,Meals,1,90,90,Card
+3272,2026-06-21,Fried Rice,Meals,1,80,80,UPI
+3273,2026-06-21,Veg Biryani,Meals,2,90,180,Card
+3274,2026-06-21,Chicken Biryani,Meals,1,130,130,Wallet
+3275,2026-06-21,Tea,Beverages,3,15,45,Cash
+3276,2026-06-21,Samosa,Snacks,1,20,20,Cash
+3277,2026-06-21,Idli Sambar,Breakfast,1,40,40,Cash
+3278,2026-06-21,Idli Sambar,Breakfast,1,40,40,UPI
+3279,2026-06-21,Samosa,Snacks,1,20,20,Wallet
+3280,2026-06-21,Idli Sambar,Breakfast,1,40,40,Wallet
+3281,2026-06-21,Tea,Beverages,2,15,30,Card
+3282,2026-06-21,Samosa,Snacks,1,20,20,UPI
+3283,2026-06-21,Tea,Beverages,2,15,30,UPI
+3284,2026-06-21,Samosa,Snacks,2,20,40,UPI
+3285,2026-06-21,Veg Sandwich,Snacks,3,50,150,UPI
+3286,2026-06-21,Cold Coffee,Beverages,2,45,90,UPI
+3287,2026-06-21,Cold Coffee,Beverages,1,45,45,Card
+3288,2026-06-21,Tea,Beverages,1,15,15,Cash
+3289,2026-06-21,Masala Dosa,Breakfast,1,60,60,Wallet
+3290,2026-06-21,Veg Sandwich,Snacks,2,50,100,UPI
+3291,2026-06-21,Cold Coffee,Beverages,1,45,45,Cash
+3292,2026-06-21,Tea,Beverages,1,15,15,UPI
+3293,2026-06-21,Tea,Beverages,3,15,45,UPI
+3294,2026-06-21,Chicken Biryani,Meals,2,130,260,Wallet
+3295,2026-06-21,Idli Sambar,Breakfast,3,40,120,Wallet
+3296,2026-06-21,Veg Sandwich,Snacks,2,50,100,Card
+3297,2026-06-21,Samosa,Snacks,3,20,60,UPI
+3298,2026-06-21,Idli Sambar,Breakfast,2,40,80,Wallet
+3299,2026-06-21,Tea,Beverages,1,15,15,UPI
+3300,2026-06-21,Tea,Beverages,1,15,15,Wallet
+3301,2026-06-21,Veg Biryani,Meals,1,90,90,Wallet
+3302,2026-06-21,Fried Rice,Meals,1,80,80,Wallet
+3303,2026-06-21,Fried Rice,Meals,2,80,160,Wallet
+3304,2026-06-21,Chicken Biryani,Meals,2,130,260,Wallet
+3305,2026-06-21,Idli Sambar,Breakfast,1,40,40,Card
+3306,2026-06-21,Samosa,Snacks,1,20,20,UPI
+3307,2026-06-21,Cold Coffee,Beverages,2,45,90,UPI
+3308,2026-06-21,Chicken Biryani,Meals,1,130,130,Wallet
+3309,2026-06-21,Paneer Roll,Snacks,1,70,70,Wallet
+3310,2026-06-21,Tea,Beverages,3,15,45,Card
+3311,2026-06-21,Veg Sandwich,Snacks,2,50,100,UPI
+3312,2026-06-21,Samosa,Snacks,1,20,20,Cash
+3313,2026-06-21,Veg Sandwich,Snacks,3,50,150,Card
+3314,2026-06-21,Chicken Biryani,Meals,2,130,260,Cash
+3315,2026-06-21,Fried Rice,Meals,1,80,80,Cash
+3316,2026-06-21,Samosa,Snacks,2,20,40,UPI
+3317,2026-06-21,Chicken Biryani,Meals,3,130,390,Cash
+3318,2026-06-21,Veg Biryani,Meals,3,90,270,Cash
+3319,2026-06-21,Veg Biryani,Meals,1,90,90,Wallet
+3320,2026-06-21,Cold Coffee,Beverages,2,45,90,Card
+3321,2026-06-21,Cold Coffee,Beverages,2,45,90,UPI
+3322,2026-06-21,Fried Rice,Meals,3,80,240,Card
+3323,2026-06-21,Fried Rice,Meals,3,80,240,UPI
+3324,2026-06-21,Masala Dosa,Breakfast,2,60,120,UPI
+3325,2026-06-21,Fried Rice,Meals,1,80,80,Wallet
+3326,2026-06-21,Tea,Beverages,3,15,45,UPI
+3327,2026-06-21,Idli Sambar,Breakfast,2,40,80,Cash
+3328,2026-06-21,Paneer Roll,Snacks,3,70,210,Wallet
+3329,2026-06-21,Paneer Roll,Snacks,1,70,70,Card
+3330,2026-06-21,Cold Coffee,Beverages,2,45,90,Wallet
+3331,2026-06-21,Veg Sandwich,Snacks,3,50,150,Card
+3332,2026-06-21,Veg Sandwich,Snacks,3,50,150,Cash
+3333,2026-06-21,Veg Sandwich,Snacks,3,50,150,Cash
+3334,2026-06-21,Chicken Biryani,Meals,1,130,130,Wallet
+3335,2026-06-22,Chicken Biryani,Meals,2,130,260,UPI
+3336,2026-06-22,Paneer Roll,Snacks,1,70,70,Card
+3337,2026-06-22,Masala Dosa,Breakfast,2,60,120,Card
+3338,2026-06-22,Masala Dosa,Breakfast,2,60,120,UPI
+3339,2026-06-22,Idli Sambar,Breakfast,3,40,120,Card
+3340,2026-06-22,Paneer Roll,Snacks,2,70,140,UPI
+3341,2026-06-22,Veg Sandwich,Snacks,2,50,100,Wallet
+3342,2026-06-22,Veg Sandwich,Snacks,3,50,150,Card
+3343,2026-06-22,Paneer Roll,Snacks,1,70,70,Card
+3344,2026-06-22,Veg Biryani,Meals,1,90,90,Cash
+3345,2026-06-22,Samosa,Snacks,3,20,60,Cash
+3346,2026-06-22,Cold Coffee,Beverages,2,45,90,Wallet
+3347,2026-06-22,Veg Sandwich,Snacks,2,50,100,UPI
+3348,2026-06-22,Paneer Roll,Snacks,1,70,70,Cash
+3349,2026-06-22,Idli Sambar,Breakfast,2,40,80,Cash
+3350,2026-06-22,Paneer Roll,Snacks,1,70,70,UPI
+3351,2026-06-22,Cold Coffee,Beverages,2,45,90,Wallet
+3352,2026-06-22,Masala Dosa,Breakfast,3,60,180,UPI
+3353,2026-06-22,Fried Rice,Meals,2,80,160,UPI
+3354,2026-06-22,Masala Dosa,Breakfast,3,60,180,UPI
+3355,2026-06-22,Masala Dosa,Breakfast,1,60,60,Card
+3356,2026-06-22,Veg Biryani,Meals,2,90,180,UPI
+3357,2026-06-22,Veg Sandwich,Snacks,2,50,100,Cash
+3358,2026-06-22,Masala Dosa,Breakfast,1,60,60,Card
+3359,2026-06-22,Cold Coffee,Beverages,2,45,90,UPI
+3360,2026-06-22,Cold Coffee,Beverages,2,45,90,UPI
+3361,2026-06-22,Fried Rice,Meals,2,80,160,Card
+3362,2026-06-22,Veg Biryani,Meals,2,90,180,Wallet
+3363,2026-06-22,Masala Dosa,Breakfast,2,60,120,Cash
+3364,2026-06-22,Masala Dosa,Breakfast,1,60,60,Cash
+3365,2026-06-22,Paneer Roll,Snacks,2,70,140,Cash
+3366,2026-06-22,Tea,Beverages,3,15,45,UPI
+3367,2026-06-22,Tea,Beverages,3,15,45,Wallet
+3368,2026-06-22,Cold Coffee,Beverages,3,45,135,Card
+3369,2026-06-22,Veg Sandwich,Snacks,1,50,50,UPI
+3370,2026-06-22,Fried Rice,Meals,1,80,80,Cash
+3371,2026-06-22,Veg Biryani,Meals,2,90,180,UPI
+3372,2026-06-22,Veg Sandwich,Snacks,2,50,100,Card
+3373,2026-06-22,Cold Coffee,Beverages,1,45,45,UPI
+3374,2026-06-22,Tea,Beverages,3,15,45,UPI
+3375,2026-06-22,Paneer Roll,Snacks,1,70,70,Card
+3376,2026-06-22,Chicken Biryani,Meals,3,130,390,Wallet
+3377,2026-06-22,Chicken Biryani,Meals,3,130,390,Wallet
+3378,2026-06-22,Idli Sambar,Breakfast,2,40,80,Cash
+3379,2026-06-22,Tea,Beverages,3,15,45,Card
+3380,2026-06-22,Cold Coffee,Beverages,2,45,90,UPI
+3381,2026-06-22,Samosa,Snacks,2,20,40,Wallet
+3382,2026-06-22,Cold Coffee,Beverages,1,45,45,Cash
+3383,2026-06-22,Cold Coffee,Beverages,2,45,90,Cash
+3384,2026-06-22,Veg Sandwich,Snacks,3,50,150,Card
+3385,2026-06-22,Idli Sambar,Breakfast,3,40,120,Wallet
+3386,2026-06-22,Samosa,Snacks,2,20,40,Cash
+3387,2026-06-22,Masala Dosa,Breakfast,3,60,180,Wallet
+3388,2026-06-22,Samosa,Snacks,1,20,20,Card
+3389,2026-06-22,Masala Dosa,Breakfast,1,60,60,Cash
+3390,2026-06-22,Veg Sandwich,Snacks,3,50,150,Cash
+3391,2026-06-22,Chicken Biryani,Meals,3,130,390,Wallet
+3392,2026-06-22,Chicken Biryani,Meals,1,130,130,Wallet
+3393,2026-06-22,Paneer Roll,Snacks,2,70,140,UPI
+3394,2026-06-22,Fried Rice,Meals,2,80,160,UPI
+3395,2026-06-22,Idli Sambar,Breakfast,1,40,40,Wallet
+3396,2026-06-22,Paneer Roll,Snacks,3,70,210,Wallet
+3397,2026-06-22,Veg Biryani,Meals,2,90,180,Cash
+3398,2026-06-22,Veg Sandwich,Snacks,3,50,150,Wallet
+3399,2026-06-22,Idli Sambar,Breakfast,1,40,40,Card
+3400,2026-06-22,Masala Dosa,Breakfast,2,60,120,Cash
+3401,2026-06-22,Veg Sandwich,Snacks,1,50,50,Cash
+3402,2026-06-22,Samosa,Snacks,1,20,20,Wallet
+3403,2026-06-22,Idli Sambar,Breakfast,1,40,40,Card
+3404,2026-06-22,Paneer Roll,Snacks,2,70,140,Card
+3405,2026-06-22,Tea,Beverages,3,15,45,Cash
+3406,2026-06-22,Tea,Beverages,2,15,30,Wallet
+3407,2026-06-22,Paneer Roll,Snacks,3,70,210,Wallet
+3408,2026-06-22,Chicken Biryani,Meals,2,130,260,Card
+3409,2026-06-22,Paneer Roll,Snacks,1,70,70,Card
+3410,2026-06-22,Masala Dosa,Breakfast,2,60,120,Wallet
+3411,2026-06-22,Masala Dosa,Breakfast,2,60,120,UPI
+3412,2026-06-22,Veg Biryani,Meals,2,90,180,Cash
+3413,2026-06-22,Samosa,Snacks,3,20,60,Cash
+3414,2026-06-22,Veg Biryani,Meals,2,90,180,Cash
+3415,2026-06-22,Fried Rice,Meals,3,80,240,Card
+3416,2026-06-22,Fried Rice,Meals,1,80,80,UPI
+3417,2026-06-22,Chicken Biryani,Meals,3,130,390,UPI
+3418,2026-06-22,Fried Rice,Meals,2,80,160,Cash
+3419,2026-06-22,Paneer Roll,Snacks,2,70,140,Cash
+3420,2026-06-22,Chicken Biryani,Meals,3,130,390,Cash
+3421,2026-06-22,Masala Dosa,Breakfast,1,60,60,UPI
+3422,2026-06-22,Fried Rice,Meals,2,80,160,Cash
+3423,2026-06-22,Veg Sandwich,Snacks,2,50,100,Cash
+3424,2026-06-22,Masala Dosa,Breakfast,1,60,60,UPI
+3425,2026-06-22,Masala Dosa,Breakfast,3,60,180,UPI
+3426,2026-06-23,Fried Rice,Meals,3,80,240,Card
+3427,2026-06-23,Samosa,Snacks,2,20,40,Card
+3428,2026-06-23,Chicken Biryani,Meals,1,130,130,Card
+3429,2026-06-23,Veg Sandwich,Snacks,2,50,100,Cash
+3430,2026-06-23,Cold Coffee,Beverages,1,45,45,Wallet
+3431,2026-06-23,Tea,Beverages,3,15,45,Cash
+3432,2026-06-23,Masala Dosa,Breakfast,3,60,180,Cash
+3433,2026-06-23,Veg Biryani,Meals,3,90,270,Card
+3434,2026-06-23,Idli Sambar,Breakfast,1,40,40,UPI
+3435,2026-06-23,Idli Sambar,Breakfast,2,40,80,UPI
+3436,2026-06-23,Idli Sambar,Breakfast,1,40,40,Card
+3437,2026-06-23,Samosa,Snacks,3,20,60,Card
+3438,2026-06-23,Chicken Biryani,Meals,1,130,130,Wallet
+3439,2026-06-23,Samosa,Snacks,1,20,20,UPI
+3440,2026-06-23,Chicken Biryani,Meals,1,130,130,Card
+3441,2026-06-23,Veg Sandwich,Snacks,1,50,50,Cash
+3442,2026-06-23,Veg Biryani,Meals,1,90,90,Cash
+3443,2026-06-23,Veg Biryani,Meals,1,90,90,Card
+3444,2026-06-23,Tea,Beverages,1,15,15,UPI
+3445,2026-06-23,Masala Dosa,Breakfast,3,60,180,Cash
+3446,2026-06-23,Veg Biryani,Meals,1,90,90,UPI
+3447,2026-06-23,Paneer Roll,Snacks,3,70,210,Cash
+3448,2026-06-23,Cold Coffee,Beverages,1,45,45,UPI
+3449,2026-06-23,Fried Rice,Meals,3,80,240,Card
+3450,2026-06-23,Chicken Biryani,Meals,3,130,390,Card
+3451,2026-06-23,Fried Rice,Meals,1,80,80,UPI
+3452,2026-06-23,Paneer Roll,Snacks,1,70,70,Card
+3453,2026-06-23,Chicken Biryani,Meals,1,130,130,Wallet
+3454,2026-06-23,Cold Coffee,Beverages,3,45,135,UPI
+3455,2026-06-23,Veg Sandwich,Snacks,3,50,150,Card
+3456,2026-06-23,Masala Dosa,Breakfast,2,60,120,Wallet
+3457,2026-06-23,Samosa,Snacks,1,20,20,UPI
+3458,2026-06-23,Samosa,Snacks,1,20,20,Cash
+3459,2026-06-23,Chicken Biryani,Meals,2,130,260,Card
+3460,2026-06-23,Fried Rice,Meals,1,80,80,Wallet
+3461,2026-06-23,Cold Coffee,Beverages,3,45,135,Cash
+3462,2026-06-23,Fried Rice,Meals,3,80,240,Card
+3463,2026-06-23,Chicken Biryani,Meals,2,130,260,Wallet
+3464,2026-06-23,Chicken Biryani,Meals,2,130,260,Cash
+3465,2026-06-23,Veg Sandwich,Snacks,3,50,150,Cash
+3466,2026-06-23,Veg Sandwich,Snacks,1,50,50,Wallet
+3467,2026-06-23,Paneer Roll,Snacks,2,70,140,UPI
+3468,2026-06-23,Chicken Biryani,Meals,2,130,260,Cash
+3469,2026-06-23,Masala Dosa,Breakfast,1,60,60,Wallet
+3470,2026-06-23,Chicken Biryani,Meals,2,130,260,Wallet
+3471,2026-06-23,Fried Rice,Meals,3,80,240,Card
+3472,2026-06-23,Chicken Biryani,Meals,1,130,130,Wallet
+3473,2026-06-23,Samosa,Snacks,3,20,60,Card
+3474,2026-06-23,Masala Dosa,Breakfast,1,60,60,Cash
+3475,2026-06-23,Idli Sambar,Breakfast,2,40,80,UPI
+3476,2026-06-23,Tea,Beverages,2,15,30,Card
+3477,2026-06-23,Idli Sambar,Breakfast,2,40,80,Wallet
+3478,2026-06-23,Paneer Roll,Snacks,3,70,210,Cash
+3479,2026-06-23,Samosa,Snacks,2,20,40,Wallet
+3480,2026-06-23,Tea,Beverages,2,15,30,Wallet
+3481,2026-06-23,Fried Rice,Meals,2,80,160,UPI
+3482,2026-06-23,Veg Sandwich,Snacks,1,50,50,Card
+3483,2026-06-23,Paneer Roll,Snacks,2,70,140,Wallet
+3484,2026-06-23,Idli Sambar,Breakfast,3,40,120,UPI
+3485,2026-06-23,Veg Biryani,Meals,1,90,90,Card
+3486,2026-06-23,Chicken Biryani,Meals,2,130,260,Card
+3487,2026-06-23,Masala Dosa,Breakfast,2,60,120,Cash
+3488,2026-06-23,Masala Dosa,Breakfast,2,60,120,Card
+3489,2026-06-23,Chicken Biryani,Meals,3,130,390,Wallet
+3490,2026-06-23,Veg Sandwich,Snacks,1,50,50,Cash
+3491,2026-06-23,Veg Sandwich,Snacks,2,50,100,Cash
+3492,2026-06-23,Fried Rice,Meals,2,80,160,Card
+3493,2026-06-23,Veg Biryani,Meals,2,90,180,Card
+3494,2026-06-23,Samosa,Snacks,2,20,40,Cash
+3495,2026-06-23,Samosa,Snacks,2,20,40,Wallet
+3496,2026-06-23,Veg Biryani,Meals,1,90,90,UPI
+3497,2026-06-23,Fried Rice,Meals,3,80,240,Cash
+3498,2026-06-23,Masala Dosa,Breakfast,2,60,120,Wallet
+3499,2026-06-23,Masala Dosa,Breakfast,2,60,120,Wallet
+3500,2026-06-23,Veg Sandwich,Snacks,1,50,50,Wallet
+3501,2026-06-23,Fried Rice,Meals,3,80,240,Wallet
+3502,2026-06-23,Veg Sandwich,Snacks,3,50,150,UPI
+3503,2026-06-23,Fried Rice,Meals,1,80,80,Wallet
+3504,2026-06-23,Paneer Roll,Snacks,2,70,140,Wallet
+3505,2026-06-23,Tea,Beverages,3,15,45,Cash
+3506,2026-06-23,Paneer Roll,Snacks,2,70,140,Card
+3507,2026-06-23,Veg Biryani,Meals,3,90,270,Card
+3508,2026-06-23,Masala Dosa,Breakfast,2,60,120,Cash
+3509,2026-06-23,Tea,Beverages,1,15,15,Cash
+3510,2026-06-23,Samosa,Snacks,1,20,20,Wallet
+3511,2026-06-23,Cold Coffee,Beverages,2,45,90,Wallet
+3512,2026-06-23,Cold Coffee,Beverages,1,45,45,UPI
+3513,2026-06-23,Idli Sambar,Breakfast,1,40,40,Cash
+3514,2026-06-23,Tea,Beverages,1,15,15,Card
+3515,2026-06-23,Paneer Roll,Snacks,1,70,70,Cash
+3516,2026-06-23,Masala Dosa,Breakfast,1,60,60,Cash
+3517,2026-06-23,Veg Biryani,Meals,2,90,180,Wallet
+3518,2026-06-23,Tea,Beverages,3,15,45,Wallet
+3519,2026-06-23,Paneer Roll,Snacks,1,70,70,Wallet
+3520,2026-06-23,Tea,Beverages,1,15,15,Cash
+3521,2026-06-23,Samosa,Snacks,3,20,60,Wallet
+3522,2026-06-23,Cold Coffee,Beverages,3,45,135,Card
+3523,2026-06-23,Veg Sandwich,Snacks,1,50,50,UPI
+3524,2026-06-23,Cold Coffee,Beverages,2,45,90,Cash
+3525,2026-06-23,Masala Dosa,Breakfast,3,60,180,Cash
+3526,2026-06-23,Cold Coffee,Beverages,2,45,90,UPI
+3527,2026-06-23,Veg Sandwich,Snacks,3,50,150,Card
+3528,2026-06-23,Fried Rice,Meals,1,80,80,Cash
+3529,2026-06-23,Paneer Roll,Snacks,1,70,70,Cash
+3530,2026-06-24,Idli Sambar,Breakfast,3,40,120,Card
+3531,2026-06-24,Tea,Beverages,1,15,15,Cash
+3532,2026-06-24,Paneer Roll,Snacks,1,70,70,Wallet
+3533,2026-06-24,Samosa,Snacks,1,20,20,Cash
+3534,2026-06-24,Chicken Biryani,Meals,3,130,390,Cash
+3535,2026-06-24,Fried Rice,Meals,2,80,160,Wallet
+3536,2026-06-24,Fried Rice,Meals,2,80,160,UPI
+3537,2026-06-24,Samosa,Snacks,2,20,40,Cash
+3538,2026-06-24,Tea,Beverages,3,15,45,Wallet
+3539,2026-06-24,Fried Rice,Meals,1,80,80,Card
+3540,2026-06-24,Fried Rice,Meals,1,80,80,Wallet
+3541,2026-06-24,Idli Sambar,Breakfast,3,40,120,Wallet
+3542,2026-06-24,Paneer Roll,Snacks,3,70,210,Wallet
+3543,2026-06-24,Tea,Beverages,3,15,45,Card
+3544,2026-06-24,Fried Rice,Meals,1,80,80,Cash
+3545,2026-06-24,Veg Sandwich,Snacks,1,50,50,UPI
+3546,2026-06-24,Masala Dosa,Breakfast,3,60,180,Cash
+3547,2026-06-24,Samosa,Snacks,2,20,40,Cash
+3548,2026-06-24,Chicken Biryani,Meals,3,130,390,UPI
+3549,2026-06-24,Samosa,Snacks,2,20,40,Cash
+3550,2026-06-24,Masala Dosa,Breakfast,2,60,120,UPI
+3551,2026-06-24,Samosa,Snacks,1,20,20,Card
+3552,2026-06-24,Masala Dosa,Breakfast,1,60,60,Card
+3553,2026-06-24,Idli Sambar,Breakfast,2,40,80,Wallet
+3554,2026-06-24,Veg Sandwich,Snacks,3,50,150,Wallet
+3555,2026-06-24,Samosa,Snacks,3,20,60,Card
+3556,2026-06-24,Idli Sambar,Breakfast,1,40,40,Cash
+3557,2026-06-24,Masala Dosa,Breakfast,1,60,60,Cash
+3558,2026-06-24,Paneer Roll,Snacks,3,70,210,UPI
+3559,2026-06-24,Veg Biryani,Meals,3,90,270,Wallet
+3560,2026-06-24,Veg Biryani,Meals,1,90,90,Card
+3561,2026-06-24,Cold Coffee,Beverages,3,45,135,Cash
+3562,2026-06-24,Chicken Biryani,Meals,2,130,260,Cash
+3563,2026-06-24,Chicken Biryani,Meals,2,130,260,UPI
+3564,2026-06-24,Idli Sambar,Breakfast,1,40,40,Card
+3565,2026-06-24,Fried Rice,Meals,3,80,240,Cash
+3566,2026-06-24,Veg Sandwich,Snacks,1,50,50,UPI
+3567,2026-06-24,Tea,Beverages,1,15,15,Cash
+3568,2026-06-24,Cold Coffee,Beverages,3,45,135,Wallet
+3569,2026-06-24,Idli Sambar,Breakfast,2,40,80,UPI
+3570,2026-06-24,Masala Dosa,Breakfast,1,60,60,UPI
+3571,2026-06-24,Idli Sambar,Breakfast,2,40,80,Wallet
+3572,2026-06-24,Samosa,Snacks,2,20,40,Card
+3573,2026-06-24,Veg Sandwich,Snacks,3,50,150,Cash
+3574,2026-06-24,Chicken Biryani,Meals,2,130,260,Wallet
+3575,2026-06-24,Veg Sandwich,Snacks,3,50,150,UPI
+3576,2026-06-24,Paneer Roll,Snacks,1,70,70,Cash
+3577,2026-06-24,Veg Sandwich,Snacks,3,50,150,Cash
+3578,2026-06-24,Paneer Roll,Snacks,1,70,70,Card
+3579,2026-06-24,Veg Biryani,Meals,3,90,270,UPI
+3580,2026-06-24,Paneer Roll,Snacks,3,70,210,Wallet
+3581,2026-06-24,Paneer Roll,Snacks,3,70,210,Cash
+3582,2026-06-24,Chicken Biryani,Meals,3,130,390,UPI
+3583,2026-06-24,Veg Sandwich,Snacks,2,50,100,Card
+3584,2026-06-24,Samosa,Snacks,2,20,40,Cash
+3585,2026-06-24,Chicken Biryani,Meals,1,130,130,Cash
+3586,2026-06-24,Idli Sambar,Breakfast,1,40,40,Wallet
+3587,2026-06-24,Cold Coffee,Beverages,3,45,135,Wallet
+3588,2026-06-24,Veg Biryani,Meals,2,90,180,Card
+3589,2026-06-24,Veg Sandwich,Snacks,2,50,100,Wallet
+3590,2026-06-24,Cold Coffee,Beverages,3,45,135,Wallet
+3591,2026-06-24,Chicken Biryani,Meals,1,130,130,Cash
+3592,2026-06-24,Fried Rice,Meals,1,80,80,Cash
+3593,2026-06-24,Samosa,Snacks,3,20,60,Cash
+3594,2026-06-24,Veg Sandwich,Snacks,3,50,150,Card
+3595,2026-06-24,Veg Biryani,Meals,3,90,270,UPI
+3596,2026-06-24,Veg Sandwich,Snacks,3,50,150,UPI
+3597,2026-06-24,Veg Biryani,Meals,2,90,180,UPI
+3598,2026-06-24,Paneer Roll,Snacks,2,70,140,Card
+3599,2026-06-24,Chicken Biryani,Meals,1,130,130,UPI
+3600,2026-06-24,Fried Rice,Meals,3,80,240,UPI
+3601,2026-06-24,Tea,Beverages,3,15,45,Wallet
+3602,2026-06-24,Cold Coffee,Beverages,2,45,90,Wallet
+3603,2026-06-24,Masala Dosa,Breakfast,2,60,120,UPI
+3604,2026-06-24,Tea,Beverages,2,15,30,Cash
+3605,2026-06-24,Idli Sambar,Breakfast,1,40,40,Wallet
+3606,2026-06-24,Cold Coffee,Beverages,1,45,45,Wallet
+3607,2026-06-24,Samosa,Snacks,3,20,60,UPI
+3608,2026-06-24,Veg Biryani,Meals,1,90,90,UPI
+3609,2026-06-24,Chicken Biryani,Meals,2,130,260,UPI
+3610,2026-06-24,Paneer Roll,Snacks,3,70,210,UPI
+3611,2026-06-24,Veg Biryani,Meals,2,90,180,Wallet
+3612,2026-06-24,Tea,Beverages,2,15,30,UPI
+3613,2026-06-24,Chicken Biryani,Meals,2,130,260,UPI
+3614,2026-06-24,Tea,Beverages,1,15,15,Card
+3615,2026-06-24,Fried Rice,Meals,2,80,160,Wallet
+3616,2026-06-24,Veg Sandwich,Snacks,1,50,50,UPI
+3617,2026-06-24,Idli Sambar,Breakfast,1,40,40,Cash
+3618,2026-06-24,Paneer Roll,Snacks,3,70,210,Wallet
+3619,2026-06-24,Samosa,Snacks,1,20,20,Wallet
+3620,2026-06-24,Idli Sambar,Breakfast,3,40,120,UPI
+3621,2026-06-24,Paneer Roll,Snacks,3,70,210,UPI
+3622,2026-06-24,Samosa,Snacks,1,20,20,Wallet
+3623,2026-06-24,Masala Dosa,Breakfast,1,60,60,Cash
+3624,2026-06-24,Paneer Roll,Snacks,1,70,70,Wallet
+3625,2026-06-24,Idli Sambar,Breakfast,2,40,80,Wallet
+3626,2026-06-24,Chicken Biryani,Meals,1,130,130,Wallet
+3627,2026-06-24,Masala Dosa,Breakfast,2,60,120,Wallet
+3628,2026-06-24,Idli Sambar,Breakfast,3,40,120,Wallet
+3629,2026-06-24,Samosa,Snacks,3,20,60,Cash
+3630,2026-06-24,Chicken Biryani,Meals,1,130,130,Card
+3631,2026-06-24,Veg Biryani,Meals,2,90,180,UPI
+3632,2026-06-24,Veg Sandwich,Snacks,2,50,100,Card
+3633,2026-06-24,Veg Biryani,Meals,2,90,180,Wallet
+3634,2026-06-24,Paneer Roll,Snacks,2,70,140,Cash
+3635,2026-06-24,Masala Dosa,Breakfast,3,60,180,Card
+3636,2026-06-24,Tea,Beverages,1,15,15,Cash
+3637,2026-06-24,Masala Dosa,Breakfast,3,60,180,Wallet
+3638,2026-06-24,Cold Coffee,Beverages,2,45,90,UPI
+3639,2026-06-24,Chicken Biryani,Meals,2,130,260,Wallet
+3640,2026-06-24,Masala Dosa,Breakfast,2,60,120,Card
+3641,2026-06-24,Cold Coffee,Beverages,1,45,45,UPI
+3642,2026-06-24,Veg Sandwich,Snacks,2,50,100,Cash
+3643,2026-06-24,Samosa,Snacks,2,20,40,Cash
+3644,2026-06-24,Tea,Beverages,2,15,30,Cash
+3645,2026-06-24,Samosa,Snacks,1,20,20,Cash
+3646,2026-06-24,Veg Sandwich,Snacks,1,50,50,Wallet
+3647,2026-06-24,Veg Biryani,Meals,1,90,90,UPI
+3648,2026-06-24,Veg Biryani,Meals,1,90,90,UPI
+3649,2026-06-24,Veg Biryani,Meals,2,90,180,Cash
+3650,2026-06-24,Masala Dosa,Breakfast,3,60,180,Wallet
+3651,2026-06-24,Samosa,Snacks,1,20,20,Wallet
+3652,2026-06-24,Veg Biryani,Meals,2,90,180,Cash
+3653,2026-06-24,Fried Rice,Meals,2,80,160,Wallet
+3654,2026-06-24,Veg Sandwich,Snacks,1,50,50,UPI
+3655,2026-06-24,Chicken Biryani,Meals,2,130,260,Card
+3656,2026-06-24,Idli Sambar,Breakfast,2,40,80,UPI
+3657,2026-06-24,Masala Dosa,Breakfast,3,60,180,Cash
+3658,2026-06-24,Tea,Beverages,3,15,45,UPI
+3659,2026-06-24,Tea,Beverages,1,15,15,UPI
+3660,2026-06-24,Samosa,Snacks,1,20,20,UPI
+3661,2026-06-25,Chicken Biryani,Meals,2,130,260,Card
+3662,2026-06-25,Paneer Roll,Snacks,3,70,210,Card
+3663,2026-06-25,Samosa,Snacks,2,20,40,Card
+3664,2026-06-25,Cold Coffee,Beverages,1,45,45,Card
+3665,2026-06-25,Chicken Biryani,Meals,2,130,260,Wallet
+3666,2026-06-25,Veg Sandwich,Snacks,3,50,150,Cash
+3667,2026-06-25,Tea,Beverages,3,15,45,Card
+3668,2026-06-25,Cold Coffee,Beverages,1,45,45,Wallet
+3669,2026-06-25,Cold Coffee,Beverages,3,45,135,UPI
+3670,2026-06-25,Idli Sambar,Breakfast,1,40,40,Cash
+3671,2026-06-25,Cold Coffee,Beverages,1,45,45,Card
+3672,2026-06-25,Fried Rice,Meals,3,80,240,Wallet
+3673,2026-06-25,Chicken Biryani,Meals,2,130,260,Cash
+3674,2026-06-25,Masala Dosa,Breakfast,1,60,60,Wallet
+3675,2026-06-25,Chicken Biryani,Meals,1,130,130,UPI
+3676,2026-06-25,Masala Dosa,Breakfast,2,60,120,Wallet
+3677,2026-06-25,Paneer Roll,Snacks,3,70,210,UPI
+3678,2026-06-25,Chicken Biryani,Meals,2,130,260,Wallet
+3679,2026-06-25,Samosa,Snacks,3,20,60,Cash
+3680,2026-06-25,Tea,Beverages,1,15,15,Cash
+3681,2026-06-25,Chicken Biryani,Meals,2,130,260,UPI
+3682,2026-06-25,Veg Sandwich,Snacks,2,50,100,Wallet
+3683,2026-06-25,Veg Sandwich,Snacks,2,50,100,Wallet
+3684,2026-06-25,Chicken Biryani,Meals,2,130,260,Cash
+3685,2026-06-25,Tea,Beverages,1,15,15,Wallet
+3686,2026-06-25,Samosa,Snacks,1,20,20,Card
+3687,2026-06-25,Fried Rice,Meals,2,80,160,Wallet
+3688,2026-06-25,Idli Sambar,Breakfast,3,40,120,UPI
+3689,2026-06-25,Veg Sandwich,Snacks,3,50,150,Card
+3690,2026-06-25,Paneer Roll,Snacks,2,70,140,Wallet
+3691,2026-06-25,Chicken Biryani,Meals,2,130,260,Cash
+3692,2026-06-25,Masala Dosa,Breakfast,1,60,60,Cash
+3693,2026-06-25,Idli Sambar,Breakfast,3,40,120,Wallet
+3694,2026-06-25,Paneer Roll,Snacks,3,70,210,Card
+3695,2026-06-25,Fried Rice,Meals,1,80,80,Card
+3696,2026-06-25,Fried Rice,Meals,1,80,80,Wallet
+3697,2026-06-25,Samosa,Snacks,1,20,20,Wallet
+3698,2026-06-25,Tea,Beverages,2,15,30,Cash
+3699,2026-06-25,Paneer Roll,Snacks,3,70,210,Card
+3700,2026-06-25,Fried Rice,Meals,1,80,80,Card
+3701,2026-06-25,Veg Sandwich,Snacks,1,50,50,UPI
+3702,2026-06-25,Samosa,Snacks,1,20,20,Card
+3703,2026-06-25,Samosa,Snacks,3,20,60,Cash
+3704,2026-06-25,Cold Coffee,Beverages,3,45,135,Wallet
+3705,2026-06-25,Veg Sandwich,Snacks,3,50,150,Cash
+3706,2026-06-25,Cold Coffee,Beverages,1,45,45,UPI
+3707,2026-06-25,Masala Dosa,Breakfast,1,60,60,Cash
+3708,2026-06-25,Chicken Biryani,Meals,2,130,260,Card
+3709,2026-06-25,Veg Biryani,Meals,2,90,180,Card
+3710,2026-06-25,Veg Biryani,Meals,1,90,90,Wallet
+3711,2026-06-25,Veg Sandwich,Snacks,3,50,150,Wallet
+3712,2026-06-25,Tea,Beverages,3,15,45,Wallet
+3713,2026-06-25,Paneer Roll,Snacks,3,70,210,Cash
+3714,2026-06-25,Samosa,Snacks,2,20,40,Card
+3715,2026-06-25,Masala Dosa,Breakfast,1,60,60,Card
+3716,2026-06-25,Idli Sambar,Breakfast,1,40,40,Card
+3717,2026-06-25,Idli Sambar,Breakfast,1,40,40,UPI
+3718,2026-06-25,Veg Sandwich,Snacks,3,50,150,UPI
+3719,2026-06-25,Idli Sambar,Breakfast,2,40,80,UPI
+3720,2026-06-25,Chicken Biryani,Meals,2,130,260,Wallet
+3721,2026-06-25,Masala Dosa,Breakfast,2,60,120,Wallet
+3722,2026-06-25,Veg Biryani,Meals,1,90,90,UPI
+3723,2026-06-25,Masala Dosa,Breakfast,3,60,180,Wallet
+3724,2026-06-25,Veg Sandwich,Snacks,2,50,100,Card
+3725,2026-06-25,Veg Sandwich,Snacks,3,50,150,UPI
+3726,2026-06-25,Idli Sambar,Breakfast,2,40,80,Wallet
+3727,2026-06-25,Veg Biryani,Meals,2,90,180,Card
+3728,2026-06-25,Chicken Biryani,Meals,3,130,390,Wallet
+3729,2026-06-25,Samosa,Snacks,2,20,40,Cash
+3730,2026-06-25,Veg Biryani,Meals,2,90,180,Wallet
+3731,2026-06-25,Veg Sandwich,Snacks,3,50,150,Wallet
+3732,2026-06-25,Idli Sambar,Breakfast,3,40,120,Card
+3733,2026-06-25,Fried Rice,Meals,1,80,80,Wallet
+3734,2026-06-25,Tea,Beverages,2,15,30,Card
+3735,2026-06-25,Paneer Roll,Snacks,3,70,210,Wallet
+3736,2026-06-25,Veg Sandwich,Snacks,1,50,50,Wallet
+3737,2026-06-25,Tea,Beverages,3,15,45,Cash
+3738,2026-06-25,Veg Sandwich,Snacks,3,50,150,Wallet
+3739,2026-06-25,Veg Biryani,Meals,1,90,90,Cash
+3740,2026-06-25,Idli Sambar,Breakfast,2,40,80,Cash
+3741,2026-06-25,Veg Sandwich,Snacks,1,50,50,UPI
+3742,2026-06-25,Tea,Beverages,3,15,45,Cash
+3743,2026-06-25,Tea,Beverages,3,15,45,Wallet
+3744,2026-06-25,Masala Dosa,Breakfast,2,60,120,Wallet
+3745,2026-06-25,Samosa,Snacks,3,20,60,Cash
+3746,2026-06-25,Veg Sandwich,Snacks,1,50,50,UPI
+3747,2026-06-25,Paneer Roll,Snacks,3,70,210,Card
+3748,2026-06-25,Veg Sandwich,Snacks,1,50,50,UPI
+3749,2026-06-25,Idli Sambar,Breakfast,1,40,40,Wallet
+3750,2026-06-25,Chicken Biryani,Meals,2,130,260,Wallet
+3751,2026-06-25,Paneer Roll,Snacks,1,70,70,UPI
+3752,2026-06-25,Fried Rice,Meals,1,80,80,Card
+3753,2026-06-25,Cold Coffee,Beverages,2,45,90,Cash
+3754,2026-06-25,Masala Dosa,Breakfast,1,60,60,Card
+3755,2026-06-25,Chicken Biryani,Meals,2,130,260,Wallet
+3756,2026-06-25,Chicken Biryani,Meals,3,130,390,UPI
+3757,2026-06-25,Chicken Biryani,Meals,3,130,390,UPI
+3758,2026-06-25,Veg Sandwich,Snacks,2,50,100,Cash
+3759,2026-06-25,Cold Coffee,Beverages,1,45,45,Cash
+3760,2026-06-25,Masala Dosa,Breakfast,3,60,180,Card
+3761,2026-06-25,Veg Biryani,Meals,2,90,180,Wallet
+3762,2026-06-25,Chicken Biryani,Meals,1,130,130,Card
+3763,2026-06-25,Fried Rice,Meals,1,80,80,Card
+3764,2026-06-25,Masala Dosa,Breakfast,3,60,180,Card
+3765,2026-06-25,Idli Sambar,Breakfast,2,40,80,UPI
+3766,2026-06-25,Paneer Roll,Snacks,3,70,210,Wallet
+3767,2026-06-25,Fried Rice,Meals,2,80,160,Card
+3768,2026-06-25,Masala Dosa,Breakfast,3,60,180,Cash
+3769,2026-06-25,Cold Coffee,Beverages,1,45,45,Card
+3770,2026-06-25,Idli Sambar,Breakfast,2,40,80,Wallet
+3771,2026-06-25,Veg Biryani,Meals,1,90,90,Wallet
+3772,2026-06-25,Cold Coffee,Beverages,2,45,90,UPI
+3773,2026-06-25,Chicken Biryani,Meals,2,130,260,Cash
+3774,2026-06-25,Samosa,Snacks,2,20,40,UPI
+3775,2026-06-25,Masala Dosa,Breakfast,3,60,180,Wallet
+3776,2026-06-25,Idli Sambar,Breakfast,1,40,40,Wallet
+3777,2026-06-25,Samosa,Snacks,2,20,40,Wallet
+3778,2026-06-25,Fried Rice,Meals,3,80,240,Cash
+3779,2026-06-25,Veg Biryani,Meals,2,90,180,UPI
+3780,2026-06-25,Veg Biryani,Meals,3,90,270,Card
+3781,2026-06-25,Chicken Biryani,Meals,2,130,260,Cash
+3782,2026-06-25,Samosa,Snacks,1,20,20,Wallet
+3783,2026-06-25,Veg Biryani,Meals,2,90,180,Card
+3784,2026-06-25,Masala Dosa,Breakfast,3,60,180,Card
+3785,2026-06-25,Fried Rice,Meals,2,80,160,Wallet
+3786,2026-06-25,Samosa,Snacks,3,20,60,Cash
+3787,2026-06-25,Cold Coffee,Beverages,2,45,90,Card
+3788,2026-06-25,Paneer Roll,Snacks,3,70,210,UPI
+3789,2026-06-25,Samosa,Snacks,2,20,40,UPI
+3790,2026-06-25,Fried Rice,Meals,3,80,240,Wallet
+3791,2026-06-25,Cold Coffee,Beverages,3,45,135,Wallet
+3792,2026-06-25,Idli Sambar,Breakfast,2,40,80,Card
+3793,2026-06-25,Veg Biryani,Meals,3,90,270,Cash
+3794,2026-06-25,Samosa,Snacks,3,20,60,UPI
+3795,2026-06-25,Fried Rice,Meals,3,80,240,Cash
+3796,2026-06-25,Idli Sambar,Breakfast,1,40,40,Cash
+3797,2026-06-25,Fried Rice,Meals,2,80,160,UPI
+3798,2026-06-25,Veg Biryani,Meals,1,90,90,Cash
+3799,2026-06-25,Idli Sambar,Breakfast,2,40,80,Wallet
+3800,2026-06-25,Fried Rice,Meals,1,80,80,Card
+3801,2026-06-25,Cold Coffee,Beverages,2,45,90,Cash
+3802,2026-06-25,Chicken Biryani,Meals,1,130,130,Card
+3803,2026-06-25,Veg Sandwich,Snacks,2,50,100,Card
+3804,2026-06-26,Cold Coffee,Beverages,1,45,45,UPI
+3805,2026-06-26,Cold Coffee,Beverages,2,45,90,Cash
+3806,2026-06-26,Tea,Beverages,3,15,45,UPI
+3807,2026-06-26,Samosa,Snacks,3,20,60,UPI
+3808,2026-06-26,Chicken Biryani,Meals,2,130,260,UPI
+3809,2026-06-26,Cold Coffee,Beverages,2,45,90,Card
+3810,2026-06-26,Masala Dosa,Breakfast,3,60,180,Wallet
+3811,2026-06-26,Samosa,Snacks,1,20,20,Card
+3812,2026-06-26,Veg Biryani,Meals,2,90,180,UPI
+3813,2026-06-26,Veg Sandwich,Snacks,1,50,50,Wallet
+3814,2026-06-26,Chicken Biryani,Meals,2,130,260,Wallet
+3815,2026-06-26,Tea,Beverages,3,15,45,Wallet
+3816,2026-06-26,Paneer Roll,Snacks,3,70,210,Wallet
+3817,2026-06-26,Samosa,Snacks,2,20,40,Wallet
+3818,2026-06-26,Samosa,Snacks,1,20,20,UPI
+3819,2026-06-26,Fried Rice,Meals,1,80,80,Wallet
+3820,2026-06-26,Veg Sandwich,Snacks,1,50,50,Card
+3821,2026-06-26,Idli Sambar,Breakfast,2,40,80,Wallet
+3822,2026-06-26,Veg Biryani,Meals,3,90,270,UPI
+3823,2026-06-26,Fried Rice,Meals,2,80,160,Card
+3824,2026-06-26,Tea,Beverages,2,15,30,Card
+3825,2026-06-26,Chicken Biryani,Meals,2,130,260,Cash
+3826,2026-06-26,Veg Biryani,Meals,3,90,270,UPI
+3827,2026-06-26,Chicken Biryani,Meals,2,130,260,Cash
+3828,2026-06-26,Cold Coffee,Beverages,2,45,90,Cash
+3829,2026-06-26,Veg Sandwich,Snacks,1,50,50,UPI
+3830,2026-06-26,Masala Dosa,Breakfast,3,60,180,Wallet
+3831,2026-06-26,Veg Biryani,Meals,2,90,180,Cash
+3832,2026-06-26,Idli Sambar,Breakfast,1,40,40,Wallet
+3833,2026-06-26,Veg Biryani,Meals,1,90,90,Cash
+3834,2026-06-26,Chicken Biryani,Meals,1,130,130,Wallet
+3835,2026-06-26,Veg Sandwich,Snacks,3,50,150,Cash
+3836,2026-06-26,Tea,Beverages,2,15,30,Cash
+3837,2026-06-26,Samosa,Snacks,2,20,40,UPI
+3838,2026-06-26,Masala Dosa,Breakfast,3,60,180,Wallet
+3839,2026-06-26,Veg Sandwich,Snacks,3,50,150,Wallet
+3840,2026-06-26,Masala Dosa,Breakfast,3,60,180,Cash
+3841,2026-06-26,Chicken Biryani,Meals,3,130,390,Wallet
+3842,2026-06-26,Samosa,Snacks,1,20,20,Wallet
+3843,2026-06-26,Cold Coffee,Beverages,3,45,135,Card
+3844,2026-06-26,Veg Sandwich,Snacks,3,50,150,Cash
+3845,2026-06-26,Chicken Biryani,Meals,1,130,130,Card
+3846,2026-06-26,Tea,Beverages,3,15,45,Cash
+3847,2026-06-26,Fried Rice,Meals,3,80,240,Card
+3848,2026-06-26,Fried Rice,Meals,1,80,80,UPI
+3849,2026-06-26,Tea,Beverages,3,15,45,Card
+3850,2026-06-26,Tea,Beverages,3,15,45,UPI
+3851,2026-06-26,Veg Sandwich,Snacks,3,50,150,Card
+3852,2026-06-26,Chicken Biryani,Meals,3,130,390,UPI
+3853,2026-06-26,Veg Biryani,Meals,2,90,180,UPI
+3854,2026-06-26,Idli Sambar,Breakfast,3,40,120,Wallet
+3855,2026-06-26,Chicken Biryani,Meals,3,130,390,Cash
+3856,2026-06-26,Samosa,Snacks,3,20,60,Card
+3857,2026-06-26,Veg Sandwich,Snacks,1,50,50,Cash
+3858,2026-06-26,Samosa,Snacks,1,20,20,Wallet
+3859,2026-06-26,Veg Biryani,Meals,3,90,270,Cash
+3860,2026-06-26,Samosa,Snacks,2,20,40,Card
+3861,2026-06-26,Chicken Biryani,Meals,1,130,130,UPI
+3862,2026-06-26,Paneer Roll,Snacks,1,70,70,UPI
+3863,2026-06-26,Paneer Roll,Snacks,1,70,70,UPI
+3864,2026-06-26,Paneer Roll,Snacks,2,70,140,UPI
+3865,2026-06-26,Veg Biryani,Meals,3,90,270,Cash
+3866,2026-06-26,Masala Dosa,Breakfast,1,60,60,Card
+3867,2026-06-26,Paneer Roll,Snacks,2,70,140,Card
+3868,2026-06-26,Cold Coffee,Beverages,1,45,45,Wallet
+3869,2026-06-26,Cold Coffee,Beverages,2,45,90,Wallet
+3870,2026-06-26,Chicken Biryani,Meals,1,130,130,UPI
+3871,2026-06-26,Idli Sambar,Breakfast,3,40,120,UPI
+3872,2026-06-26,Veg Sandwich,Snacks,3,50,150,Wallet
+3873,2026-06-26,Chicken Biryani,Meals,2,130,260,Card
+3874,2026-06-26,Cold Coffee,Beverages,2,45,90,Wallet
+3875,2026-06-26,Chicken Biryani,Meals,2,130,260,Card
+3876,2026-06-26,Samosa,Snacks,3,20,60,UPI
+3877,2026-06-26,Veg Biryani,Meals,2,90,180,Card
+3878,2026-06-26,Idli Sambar,Breakfast,3,40,120,UPI
+3879,2026-06-26,Paneer Roll,Snacks,3,70,210,Wallet
+3880,2026-06-26,Veg Sandwich,Snacks,1,50,50,UPI
+3881,2026-06-26,Masala Dosa,Breakfast,2,60,120,UPI
+3882,2026-06-26,Idli Sambar,Breakfast,3,40,120,Wallet
+3883,2026-06-26,Fried Rice,Meals,2,80,160,Card
+3884,2026-06-26,Veg Biryani,Meals,2,90,180,Cash
+3885,2026-06-26,Masala Dosa,Breakfast,1,60,60,Card
+3886,2026-06-26,Veg Sandwich,Snacks,2,50,100,Cash
+3887,2026-06-26,Samosa,Snacks,2,20,40,UPI
+3888,2026-06-26,Tea,Beverages,3,15,45,Cash
+3889,2026-06-26,Veg Biryani,Meals,1,90,90,Card
+3890,2026-06-26,Paneer Roll,Snacks,1,70,70,Wallet
+3891,2026-06-26,Chicken Biryani,Meals,1,130,130,Cash
+3892,2026-06-26,Samosa,Snacks,1,20,20,Cash
+3893,2026-06-26,Cold Coffee,Beverages,3,45,135,Cash
+3894,2026-06-26,Veg Sandwich,Snacks,2,50,100,UPI
+3895,2026-06-26,Cold Coffee,Beverages,2,45,90,UPI
+3896,2026-06-26,Veg Sandwich,Snacks,3,50,150,Cash
+3897,2026-06-26,Veg Biryani,Meals,3,90,270,UPI
+3898,2026-06-26,Veg Biryani,Meals,3,90,270,Wallet
+3899,2026-06-26,Veg Biryani,Meals,1,90,90,UPI
+3900,2026-06-26,Samosa,Snacks,3,20,60,Wallet
+3901,2026-06-26,Samosa,Snacks,3,20,60,Card
+3902,2026-06-26,Chicken Biryani,Meals,3,130,390,Card
+3903,2026-06-26,Veg Sandwich,Snacks,3,50,150,Card
+3904,2026-06-26,Cold Coffee,Beverages,2,45,90,Cash
+3905,2026-06-26,Samosa,Snacks,1,20,20,Card
+3906,2026-06-26,Chicken Biryani,Meals,2,130,260,Cash
+3907,2026-06-26,Idli Sambar,Breakfast,2,40,80,Card
+3908,2026-06-26,Idli Sambar,Breakfast,3,40,120,Card
+3909,2026-06-26,Paneer Roll,Snacks,3,70,210,Cash
+3910,2026-06-26,Idli Sambar,Breakfast,1,40,40,Cash
+3911,2026-06-26,Idli Sambar,Breakfast,1,40,40,Wallet
+3912,2026-06-26,Cold Coffee,Beverages,1,45,45,Cash
+3913,2026-06-26,Veg Sandwich,Snacks,3,50,150,UPI
+3914,2026-06-26,Veg Biryani,Meals,1,90,90,Wallet
+3915,2026-06-26,Chicken Biryani,Meals,2,130,260,Wallet
+3916,2026-06-26,Masala Dosa,Breakfast,3,60,180,UPI
+3917,2026-06-26,Tea,Beverages,3,15,45,UPI
+3918,2026-06-26,Chicken Biryani,Meals,3,130,390,UPI
+3919,2026-06-26,Chicken Biryani,Meals,1,130,130,Cash
+3920,2026-06-26,Tea,Beverages,1,15,15,Cash
+3921,2026-06-26,Idli Sambar,Breakfast,3,40,120,Card
+3922,2026-06-26,Fried Rice,Meals,3,80,240,Cash
+3923,2026-06-26,Fried Rice,Meals,2,80,160,Card
+3924,2026-06-26,Samosa,Snacks,3,20,60,Card
+3925,2026-06-26,Cold Coffee,Beverages,2,45,90,Wallet
+3926,2026-06-26,Paneer Roll,Snacks,1,70,70,Wallet
+3927,2026-06-26,Veg Sandwich,Snacks,2,50,100,Card
+3928,2026-06-26,Idli Sambar,Breakfast,1,40,40,Cash
+3929,2026-06-26,Samosa,Snacks,3,20,60,Wallet
+3930,2026-06-26,Cold Coffee,Beverages,1,45,45,Wallet
+3931,2026-06-26,Idli Sambar,Breakfast,2,40,80,Card
+3932,2026-06-26,Tea,Beverages,1,15,15,UPI
+3933,2026-06-26,Samosa,Snacks,1,20,20,UPI
+3934,2026-06-26,Idli Sambar,Breakfast,1,40,40,Cash
+3935,2026-06-26,Paneer Roll,Snacks,1,70,70,Card
+3936,2026-06-26,Veg Biryani,Meals,2,90,180,Wallet
+3937,2026-06-26,Veg Biryani,Meals,3,90,270,Cash
+3938,2026-06-26,Paneer Roll,Snacks,1,70,70,Card
+3939,2026-06-26,Veg Sandwich,Snacks,1,50,50,Cash
+3940,2026-06-26,Veg Biryani,Meals,2,90,180,UPI
+3941,2026-06-26,Chicken Biryani,Meals,3,130,390,Wallet
+3942,2026-06-27,Veg Sandwich,Snacks,3,50,150,Card
+3943,2026-06-27,Chicken Biryani,Meals,1,130,130,Card
+3944,2026-06-27,Samosa,Snacks,2,20,40,Card
+3945,2026-06-27,Masala Dosa,Breakfast,1,60,60,Wallet
+3946,2026-06-27,Veg Biryani,Meals,2,90,180,Wallet
+3947,2026-06-27,Chicken Biryani,Meals,1,130,130,Card
+3948,2026-06-27,Fried Rice,Meals,1,80,80,Cash
+3949,2026-06-27,Samosa,Snacks,2,20,40,Card
+3950,2026-06-27,Tea,Beverages,2,15,30,UPI
+3951,2026-06-27,Tea,Beverages,3,15,45,Card
+3952,2026-06-27,Veg Sandwich,Snacks,2,50,100,Wallet
+3953,2026-06-27,Samosa,Snacks,3,20,60,Card
+3954,2026-06-27,Cold Coffee,Beverages,3,45,135,Card
+3955,2026-06-27,Veg Sandwich,Snacks,3,50,150,Cash
+3956,2026-06-27,Tea,Beverages,1,15,15,Card
+3957,2026-06-27,Chicken Biryani,Meals,1,130,130,Card
+3958,2026-06-27,Tea,Beverages,1,15,15,UPI
+3959,2026-06-27,Fried Rice,Meals,2,80,160,Cash
+3960,2026-06-27,Samosa,Snacks,2,20,40,Wallet
+3961,2026-06-27,Masala Dosa,Breakfast,1,60,60,UPI
+3962,2026-06-27,Veg Biryani,Meals,1,90,90,UPI
+3963,2026-06-27,Paneer Roll,Snacks,3,70,210,Wallet
+3964,2026-06-27,Fried Rice,Meals,3,80,240,Cash
+3965,2026-06-27,Paneer Roll,Snacks,3,70,210,UPI
+3966,2026-06-27,Masala Dosa,Breakfast,2,60,120,Cash
+3967,2026-06-27,Tea,Beverages,2,15,30,Cash
+3968,2026-06-27,Cold Coffee,Beverages,1,45,45,UPI
+3969,2026-06-27,Veg Biryani,Meals,1,90,90,Card
+3970,2026-06-27,Samosa,Snacks,2,20,40,UPI
+3971,2026-06-27,Idli Sambar,Breakfast,3,40,120,UPI
+3972,2026-06-27,Chicken Biryani,Meals,2,130,260,UPI
+3973,2026-06-27,Veg Sandwich,Snacks,3,50,150,Wallet
+3974,2026-06-27,Tea,Beverages,3,15,45,Cash
+3975,2026-06-27,Tea,Beverages,3,15,45,Cash
+3976,2026-06-27,Tea,Beverages,2,15,30,Wallet
+3977,2026-06-27,Cold Coffee,Beverages,1,45,45,Card
+3978,2026-06-27,Veg Sandwich,Snacks,1,50,50,Wallet
+3979,2026-06-27,Idli Sambar,Breakfast,1,40,40,UPI
+3980,2026-06-27,Idli Sambar,Breakfast,2,40,80,UPI
+3981,2026-06-27,Idli Sambar,Breakfast,2,40,80,Cash
+3982,2026-06-27,Samosa,Snacks,1,20,20,Wallet
+3983,2026-06-27,Masala Dosa,Breakfast,1,60,60,Cash
+3984,2026-06-27,Veg Biryani,Meals,1,90,90,Cash
+3985,2026-06-27,Veg Biryani,Meals,3,90,270,Card
+3986,2026-06-27,Masala Dosa,Breakfast,2,60,120,Wallet
+3987,2026-06-27,Idli Sambar,Breakfast,3,40,120,Cash
+3988,2026-06-27,Veg Biryani,Meals,1,90,90,UPI
+3989,2026-06-27,Idli Sambar,Breakfast,2,40,80,UPI
+3990,2026-06-27,Idli Sambar,Breakfast,2,40,80,UPI
+3991,2026-06-27,Cold Coffee,Beverages,3,45,135,UPI
+3992,2026-06-27,Masala Dosa,Breakfast,1,60,60,Card
+3993,2026-06-27,Masala Dosa,Breakfast,2,60,120,Card
+3994,2026-06-27,Veg Biryani,Meals,3,90,270,UPI
+3995,2026-06-27,Samosa,Snacks,3,20,60,Card
+3996,2026-06-27,Cold Coffee,Beverages,1,45,45,Cash
+3997,2026-06-27,Veg Sandwich,Snacks,1,50,50,Cash
+3998,2026-06-27,Cold Coffee,Beverages,3,45,135,UPI
+3999,2026-06-27,Fried Rice,Meals,3,80,240,Wallet
+4000,2026-06-27,Chicken Biryani,Meals,1,130,130,UPI
+4001,2026-06-27,Masala Dosa,Breakfast,1,60,60,UPI
+4002,2026-06-27,Fried Rice,Meals,2,80,160,Cash
+4003,2026-06-27,Cold Coffee,Beverages,3,45,135,Wallet
+4004,2026-06-27,Idli Sambar,Breakfast,1,40,40,UPI
+4005,2026-06-27,Fried Rice,Meals,2,80,160,UPI
+4006,2026-06-27,Cold Coffee,Beverages,1,45,45,Card
+4007,2026-06-27,Paneer Roll,Snacks,1,70,70,Wallet
+4008,2026-06-27,Idli Sambar,Breakfast,3,40,120,Card
+4009,2026-06-27,Veg Sandwich,Snacks,3,50,150,Card
+4010,2026-06-27,Masala Dosa,Breakfast,3,60,180,Wallet
+4011,2026-06-27,Fried Rice,Meals,2,80,160,Wallet
+4012,2026-06-27,Fried Rice,Meals,2,80,160,UPI
+4013,2026-06-27,Cold Coffee,Beverages,3,45,135,Cash
+4014,2026-06-27,Fried Rice,Meals,3,80,240,Wallet
+4015,2026-06-27,Veg Sandwich,Snacks,2,50,100,Cash
+4016,2026-06-27,Tea,Beverages,2,15,30,Card
+4017,2026-06-27,Idli Sambar,Breakfast,1,40,40,UPI
+4018,2026-06-27,Veg Sandwich,Snacks,1,50,50,Wallet
+4019,2026-06-27,Idli Sambar,Breakfast,2,40,80,Wallet
+4020,2026-06-27,Samosa,Snacks,3,20,60,UPI
+4021,2026-06-27,Cold Coffee,Beverages,2,45,90,Card
+4022,2026-06-27,Masala Dosa,Breakfast,1,60,60,Cash
+4023,2026-06-27,Veg Sandwich,Snacks,3,50,150,Cash
+4024,2026-06-27,Idli Sambar,Breakfast,3,40,120,Card
+4025,2026-06-27,Veg Sandwich,Snacks,3,50,150,Cash
+4026,2026-06-27,Samosa,Snacks,2,20,40,Wallet
+4027,2026-06-27,Samosa,Snacks,2,20,40,Cash
+4028,2026-06-27,Veg Sandwich,Snacks,2,50,100,Cash
+4029,2026-06-27,Samosa,Snacks,1,20,20,UPI
+4030,2026-06-27,Veg Sandwich,Snacks,1,50,50,Cash
+4031,2026-06-27,Chicken Biryani,Meals,2,130,260,Card
+4032,2026-06-27,Paneer Roll,Snacks,3,70,210,Card
+4033,2026-06-27,Paneer Roll,Snacks,1,70,70,Card
+4034,2026-06-28,Chicken Biryani,Meals,2,130,260,Card
+4035,2026-06-28,Fried Rice,Meals,1,80,80,Cash
+4036,2026-06-28,Idli Sambar,Breakfast,3,40,120,Cash
+4037,2026-06-28,Paneer Roll,Snacks,2,70,140,Cash
+4038,2026-06-28,Idli Sambar,Breakfast,3,40,120,UPI
+4039,2026-06-28,Fried Rice,Meals,2,80,160,Card
+4040,2026-06-28,Paneer Roll,Snacks,2,70,140,Cash
+4041,2026-06-28,Samosa,Snacks,2,20,40,Card
+4042,2026-06-28,Veg Sandwich,Snacks,3,50,150,UPI
+4043,2026-06-28,Samosa,Snacks,1,20,20,UPI
+4044,2026-06-28,Idli Sambar,Breakfast,2,40,80,UPI
+4045,2026-06-28,Fried Rice,Meals,3,80,240,Wallet
+4046,2026-06-28,Veg Sandwich,Snacks,2,50,100,Card
+4047,2026-06-28,Cold Coffee,Beverages,1,45,45,Wallet
+4048,2026-06-28,Samosa,Snacks,1,20,20,Wallet
+4049,2026-06-28,Veg Sandwich,Snacks,3,50,150,Card
+4050,2026-06-28,Cold Coffee,Beverages,1,45,45,UPI
+4051,2026-06-28,Paneer Roll,Snacks,3,70,210,Card
+4052,2026-06-28,Veg Sandwich,Snacks,3,50,150,Cash
+4053,2026-06-28,Cold Coffee,Beverages,1,45,45,Wallet
+4054,2026-06-28,Samosa,Snacks,3,20,60,Wallet
+4055,2026-06-28,Fried Rice,Meals,2,80,160,Cash
+4056,2026-06-28,Tea,Beverages,1,15,15,Card
+4057,2026-06-28,Masala Dosa,Breakfast,1,60,60,Cash
+4058,2026-06-28,Tea,Beverages,3,15,45,Wallet
+4059,2026-06-28,Samosa,Snacks,1,20,20,Wallet
+4060,2026-06-28,Chicken Biryani,Meals,3,130,390,Wallet
+4061,2026-06-28,Idli Sambar,Breakfast,2,40,80,Card
+4062,2026-06-28,Cold Coffee,Beverages,3,45,135,Wallet
+4063,2026-06-28,Paneer Roll,Snacks,1,70,70,UPI
+4064,2026-06-28,Chicken Biryani,Meals,3,130,390,UPI
+4065,2026-06-28,Veg Biryani,Meals,3,90,270,Wallet
+4066,2026-06-28,Veg Biryani,Meals,1,90,90,UPI
+4067,2026-06-28,Chicken Biryani,Meals,2,130,260,Cash
+4068,2026-06-28,Idli Sambar,Breakfast,1,40,40,Cash
+4069,2026-06-28,Fried Rice,Meals,1,80,80,Wallet
+4070,2026-06-28,Veg Biryani,Meals,2,90,180,Card
+4071,2026-06-28,Masala Dosa,Breakfast,2,60,120,Wallet
+4072,2026-06-28,Samosa,Snacks,1,20,20,Card
+4073,2026-06-28,Masala Dosa,Breakfast,3,60,180,Wallet
+4074,2026-06-28,Veg Sandwich,Snacks,3,50,150,Card
+4075,2026-06-28,Samosa,Snacks,1,20,20,UPI
+4076,2026-06-28,Idli Sambar,Breakfast,2,40,80,Wallet
+4077,2026-06-28,Veg Sandwich,Snacks,1,50,50,Cash
+4078,2026-06-28,Tea,Beverages,1,15,15,Wallet
+4079,2026-06-28,Paneer Roll,Snacks,1,70,70,Card
+4080,2026-06-28,Masala Dosa,Breakfast,2,60,120,Card
+4081,2026-06-28,Samosa,Snacks,3,20,60,UPI
+4082,2026-06-28,Fried Rice,Meals,2,80,160,Wallet
+4083,2026-06-28,Veg Sandwich,Snacks,2,50,100,Card
+4084,2026-06-28,Chicken Biryani,Meals,2,130,260,Wallet
+4085,2026-06-28,Cold Coffee,Beverages,3,45,135,Cash
+4086,2026-06-28,Samosa,Snacks,3,20,60,UPI
+4087,2026-06-28,Samosa,Snacks,1,20,20,UPI
+4088,2026-06-28,Tea,Beverages,3,15,45,Wallet
+4089,2026-06-28,Veg Sandwich,Snacks,2,50,100,UPI
+4090,2026-06-28,Tea,Beverages,1,15,15,Wallet
+4091,2026-06-28,Veg Biryani,Meals,1,90,90,UPI
+4092,2026-06-28,Paneer Roll,Snacks,3,70,210,Cash
+4093,2026-06-28,Chicken Biryani,Meals,3,130,390,UPI
+4094,2026-06-28,Veg Sandwich,Snacks,2,50,100,Card
+4095,2026-06-28,Cold Coffee,Beverages,1,45,45,Card
+4096,2026-06-28,Fried Rice,Meals,2,80,160,Wallet
+4097,2026-06-28,Veg Sandwich,Snacks,1,50,50,Cash
+4098,2026-06-28,Idli Sambar,Breakfast,3,40,120,Card
+4099,2026-06-28,Veg Sandwich,Snacks,1,50,50,Card
+4100,2026-06-28,Veg Sandwich,Snacks,2,50,100,Cash
+4101,2026-06-28,Samosa,Snacks,1,20,20,Wallet
+4102,2026-06-28,Veg Biryani,Meals,1,90,90,Cash
+4103,2026-06-28,Chicken Biryani,Meals,3,130,390,UPI
+4104,2026-06-28,Cold Coffee,Beverages,3,45,135,Wallet
+4105,2026-06-28,Veg Sandwich,Snacks,2,50,100,Card
+4106,2026-06-28,Chicken Biryani,Meals,3,130,390,UPI
+4107,2026-06-28,Veg Sandwich,Snacks,1,50,50,Wallet
+4108,2026-06-28,Paneer Roll,Snacks,1,70,70,UPI
+4109,2026-06-28,Veg Biryani,Meals,3,90,270,Card
+4110,2026-06-28,Masala Dosa,Breakfast,2,60,120,Card
+4111,2026-06-28,Fried Rice,Meals,3,80,240,Wallet
+4112,2026-06-28,Masala Dosa,Breakfast,1,60,60,Card
+4113,2026-06-28,Paneer Roll,Snacks,1,70,70,Wallet
+4114,2026-06-28,Cold Coffee,Beverages,1,45,45,UPI
+4115,2026-06-28,Veg Biryani,Meals,3,90,270,UPI
+4116,2026-06-28,Veg Sandwich,Snacks,3,50,150,Card
+4117,2026-06-28,Fried Rice,Meals,3,80,240,Card
+4118,2026-06-28,Samosa,Snacks,3,20,60,Cash
+4119,2026-06-28,Veg Sandwich,Snacks,1,50,50,Card
+4120,2026-06-28,Veg Biryani,Meals,2,90,180,UPI
+4121,2026-06-28,Idli Sambar,Breakfast,2,40,80,UPI
+4122,2026-06-28,Idli Sambar,Breakfast,1,40,40,Card
+4123,2026-06-28,Samosa,Snacks,1,20,20,Card
+4124,2026-06-28,Cold Coffee,Beverages,1,45,45,Card
+4125,2026-06-28,Idli Sambar,Breakfast,1,40,40,UPI
+4126,2026-06-28,Masala Dosa,Breakfast,1,60,60,Wallet
+4127,2026-06-28,Fried Rice,Meals,1,80,80,Cash
+4128,2026-06-28,Cold Coffee,Beverages,3,45,135,UPI
+4129,2026-06-29,Fried Rice,Meals,2,80,160,Wallet
+4130,2026-06-29,Chicken Biryani,Meals,1,130,130,UPI
+4131,2026-06-29,Chicken Biryani,Meals,2,130,260,Cash
+4132,2026-06-29,Masala Dosa,Breakfast,1,60,60,Wallet
+4133,2026-06-29,Cold Coffee,Beverages,1,45,45,Wallet
+4134,2026-06-29,Idli Sambar,Breakfast,2,40,80,UPI
+4135,2026-06-29,Chicken Biryani,Meals,3,130,390,Cash
+4136,2026-06-29,Tea,Beverages,2,15,30,Card
+4137,2026-06-29,Chicken Biryani,Meals,1,130,130,Wallet
+4138,2026-06-29,Paneer Roll,Snacks,3,70,210,Wallet
+4139,2026-06-29,Chicken Biryani,Meals,3,130,390,UPI
+4140,2026-06-29,Paneer Roll,Snacks,1,70,70,Cash
+4141,2026-06-29,Samosa,Snacks,3,20,60,UPI
+4142,2026-06-29,Cold Coffee,Beverages,1,45,45,Cash
+4143,2026-06-29,Veg Sandwich,Snacks,1,50,50,Cash
+4144,2026-06-29,Veg Biryani,Meals,3,90,270,Wallet
+4145,2026-06-29,Samosa,Snacks,3,20,60,UPI
+4146,2026-06-29,Fried Rice,Meals,3,80,240,Card
+4147,2026-06-29,Idli Sambar,Breakfast,1,40,40,Card
+4148,2026-06-29,Paneer Roll,Snacks,1,70,70,Wallet
+4149,2026-06-29,Idli Sambar,Breakfast,3,40,120,Card
+4150,2026-06-29,Veg Biryani,Meals,1,90,90,Cash
+4151,2026-06-29,Veg Sandwich,Snacks,2,50,100,UPI
+4152,2026-06-29,Masala Dosa,Breakfast,2,60,120,UPI
+4153,2026-06-29,Veg Biryani,Meals,1,90,90,Wallet
+4154,2026-06-29,Cold Coffee,Beverages,1,45,45,Cash
+4155,2026-06-29,Cold Coffee,Beverages,3,45,135,Card
+4156,2026-06-29,Fried Rice,Meals,2,80,160,Cash
+4157,2026-06-29,Veg Biryani,Meals,1,90,90,Cash
+4158,2026-06-29,Cold Coffee,Beverages,1,45,45,UPI
+4159,2026-06-29,Fried Rice,Meals,1,80,80,UPI
+4160,2026-06-29,Idli Sambar,Breakfast,3,40,120,Wallet
+4161,2026-06-29,Fried Rice,Meals,2,80,160,UPI
+4162,2026-06-29,Veg Sandwich,Snacks,3,50,150,Card
+4163,2026-06-29,Chicken Biryani,Meals,2,130,260,Card
+4164,2026-06-29,Idli Sambar,Breakfast,1,40,40,UPI
+4165,2026-06-29,Idli Sambar,Breakfast,1,40,40,Card
+4166,2026-06-29,Masala Dosa,Breakfast,3,60,180,UPI
+4167,2026-06-29,Idli Sambar,Breakfast,3,40,120,Card
+4168,2026-06-29,Samosa,Snacks,3,20,60,Wallet
+4169,2026-06-29,Paneer Roll,Snacks,1,70,70,UPI
+4170,2026-06-29,Idli Sambar,Breakfast,2,40,80,UPI
+4171,2026-06-29,Tea,Beverages,1,15,15,Cash
+4172,2026-06-29,Paneer Roll,Snacks,3,70,210,Wallet
+4173,2026-06-29,Idli Sambar,Breakfast,2,40,80,Wallet
+4174,2026-06-29,Chicken Biryani,Meals,2,130,260,Wallet
+4175,2026-06-29,Samosa,Snacks,1,20,20,Wallet
+4176,2026-06-29,Veg Sandwich,Snacks,2,50,100,Wallet
+4177,2026-06-29,Masala Dosa,Breakfast,2,60,120,Card
+4178,2026-06-29,Samosa,Snacks,2,20,40,Card
+4179,2026-06-29,Paneer Roll,Snacks,3,70,210,UPI
+4180,2026-06-29,Fried Rice,Meals,3,80,240,UPI
+4181,2026-06-29,Paneer Roll,Snacks,2,70,140,Wallet
+4182,2026-06-29,Paneer Roll,Snacks,2,70,140,Cash
+4183,2026-06-29,Samosa,Snacks,3,20,60,Wallet
+4184,2026-06-29,Chicken Biryani,Meals,2,130,260,UPI
+4185,2026-06-29,Veg Sandwich,Snacks,1,50,50,UPI
+4186,2026-06-29,Idli Sambar,Breakfast,1,40,40,Card
+4187,2026-06-29,Fried Rice,Meals,3,80,240,Cash
+4188,2026-06-29,Veg Sandwich,Snacks,2,50,100,Wallet
+4189,2026-06-29,Samosa,Snacks,3,20,60,Cash
+4190,2026-06-29,Samosa,Snacks,2,20,40,Cash
+4191,2026-06-29,Tea,Beverages,1,15,15,Wallet
+4192,2026-06-29,Veg Biryani,Meals,1,90,90,Wallet
+4193,2026-06-29,Tea,Beverages,1,15,15,UPI
+4194,2026-06-29,Samosa,Snacks,2,20,40,Cash
+4195,2026-06-29,Fried Rice,Meals,3,80,240,Wallet
+4196,2026-06-29,Cold Coffee,Beverages,3,45,135,Card
+4197,2026-06-29,Samosa,Snacks,2,20,40,UPI
+4198,2026-06-29,Idli Sambar,Breakfast,2,40,80,Card
+4199,2026-06-29,Cold Coffee,Beverages,3,45,135,Card
+4200,2026-06-29,Masala Dosa,Breakfast,2,60,120,Wallet
+4201,2026-06-29,Masala Dosa,Breakfast,2,60,120,UPI
+4202,2026-06-29,Tea,Beverages,3,15,45,UPI
+4203,2026-06-29,Veg Biryani,Meals,1,90,90,Card
+4204,2026-06-29,Samosa,Snacks,2,20,40,Card
+4205,2026-06-29,Fried Rice,Meals,1,80,80,Wallet
+4206,2026-06-29,Masala Dosa,Breakfast,2,60,120,Cash
+4207,2026-06-29,Paneer Roll,Snacks,3,70,210,Wallet
+4208,2026-06-29,Tea,Beverages,2,15,30,Wallet
+4209,2026-06-29,Chicken Biryani,Meals,1,130,130,Cash
+4210,2026-06-29,Masala Dosa,Breakfast,2,60,120,UPI
+4211,2026-06-29,Samosa,Snacks,3,20,60,Cash
+4212,2026-06-29,Veg Biryani,Meals,1,90,90,Wallet
+4213,2026-06-29,Veg Biryani,Meals,1,90,90,Card
+4214,2026-06-29,Samosa,Snacks,3,20,60,Wallet
+4215,2026-06-29,Paneer Roll,Snacks,3,70,210,Wallet
+4216,2026-06-29,Masala Dosa,Breakfast,1,60,60,Cash
+4217,2026-06-29,Masala Dosa,Breakfast,3,60,180,UPI
+4218,2026-06-29,Idli Sambar,Breakfast,2,40,80,UPI
+4219,2026-06-29,Fried Rice,Meals,1,80,80,Wallet
+4220,2026-06-29,Tea,Beverages,1,15,15,UPI
+4221,2026-06-29,Idli Sambar,Breakfast,1,40,40,UPI
+4222,2026-06-29,Idli Sambar,Breakfast,2,40,80,Wallet
+4223,2026-06-29,Veg Sandwich,Snacks,3,50,150,Card
+4224,2026-06-29,Masala Dosa,Breakfast,1,60,60,Cash
+4225,2026-06-29,Chicken Biryani,Meals,2,130,260,Card
+4226,2026-06-29,Paneer Roll,Snacks,1,70,70,Cash
+4227,2026-06-29,Veg Biryani,Meals,3,90,270,UPI
+4228,2026-06-29,Veg Sandwich,Snacks,2,50,100,Card
+4229,2026-06-29,Veg Biryani,Meals,1,90,90,Cash
+4230,2026-06-29,Veg Biryani,Meals,3,90,270,Card
+4231,2026-06-29,Chicken Biryani,Meals,1,130,130,Card
+4232,2026-06-29,Samosa,Snacks,3,20,60,Cash
+4233,2026-06-29,Veg Sandwich,Snacks,2,50,100,Cash
+4234,2026-06-29,Tea,Beverages,2,15,30,Cash
+4235,2026-06-30,Cold Coffee,Beverages,2,45,90,UPI
+4236,2026-06-30,Cold Coffee,Beverages,3,45,135,Wallet
+4237,2026-06-30,Samosa,Snacks,3,20,60,Card
+4238,2026-06-30,Cold Coffee,Beverages,2,45,90,Card
+4239,2026-06-30,Veg Biryani,Meals,2,90,180,Wallet
+4240,2026-06-30,Masala Dosa,Breakfast,1,60,60,Card
+4241,2026-06-30,Fried Rice,Meals,2,80,160,UPI
+4242,2026-06-30,Cold Coffee,Beverages,2,45,90,Wallet
+4243,2026-06-30,Fried Rice,Meals,2,80,160,UPI
+4244,2026-06-30,Veg Biryani,Meals,3,90,270,Cash
+4245,2026-06-30,Veg Biryani,Meals,3,90,270,Cash
+4246,2026-06-30,Veg Biryani,Meals,3,90,270,Cash
+4247,2026-06-30,Veg Sandwich,Snacks,1,50,50,Wallet
+4248,2026-06-30,Samosa,Snacks,3,20,60,Card
+4249,2026-06-30,Cold Coffee,Beverages,2,45,90,Wallet
+4250,2026-06-30,Chicken Biryani,Meals,3,130,390,Wallet
+4251,2026-06-30,Paneer Roll,Snacks,3,70,210,UPI
+4252,2026-06-30,Masala Dosa,Breakfast,3,60,180,Card
+4253,2026-06-30,Masala Dosa,Breakfast,2,60,120,Card
+4254,2026-06-30,Paneer Roll,Snacks,3,70,210,Wallet
+4255,2026-06-30,Masala Dosa,Breakfast,2,60,120,Card
+4256,2026-06-30,Veg Sandwich,Snacks,3,50,150,UPI
+4257,2026-06-30,Idli Sambar,Breakfast,1,40,40,UPI
+4258,2026-06-30,Chicken Biryani,Meals,1,130,130,Wallet
+4259,2026-06-30,Veg Biryani,Meals,1,90,90,Cash
+4260,2026-06-30,Samosa,Snacks,2,20,40,UPI
+4261,2026-06-30,Paneer Roll,Snacks,3,70,210,Wallet
+4262,2026-06-30,Chicken Biryani,Meals,3,130,390,UPI
+4263,2026-06-30,Fried Rice,Meals,3,80,240,Wallet
+4264,2026-06-30,Chicken Biryani,Meals,3,130,390,Cash
+4265,2026-06-30,Idli Sambar,Breakfast,3,40,120,Card
+4266,2026-06-30,Cold Coffee,Beverages,2,45,90,Wallet
+4267,2026-06-30,Fried Rice,Meals,2,80,160,UPI
+4268,2026-06-30,Idli Sambar,Breakfast,2,40,80,Card
+4269,2026-06-30,Paneer Roll,Snacks,1,70,70,Card
+4270,2026-06-30,Chicken Biryani,Meals,2,130,260,UPI
+4271,2026-06-30,Chicken Biryani,Meals,3,130,390,Cash
+4272,2026-06-30,Masala Dosa,Breakfast,2,60,120,Wallet
+4273,2026-06-30,Tea,Beverages,3,15,45,Card
+4274,2026-06-30,Paneer Roll,Snacks,1,70,70,UPI
+4275,2026-06-30,Samosa,Snacks,2,20,40,Cash
+4276,2026-06-30,Cold Coffee,Beverages,3,45,135,UPI
+4277,2026-06-30,Fried Rice,Meals,3,80,240,UPI
+4278,2026-06-30,Chicken Biryani,Meals,2,130,260,Card
+4279,2026-06-30,Fried Rice,Meals,2,80,160,Cash
+4280,2026-06-30,Masala Dosa,Breakfast,2,60,120,UPI
+4281,2026-06-30,Veg Sandwich,Snacks,3,50,150,Wallet
+4282,2026-06-30,Masala Dosa,Breakfast,3,60,180,Cash
+4283,2026-06-30,Masala Dosa,Breakfast,3,60,180,Card
+4284,2026-06-30,Tea,Beverages,2,15,30,Cash
+4285,2026-06-30,Fried Rice,Meals,3,80,240,Card
+4286,2026-06-30,Paneer Roll,Snacks,3,70,210,Wallet
+4287,2026-06-30,Idli Sambar,Breakfast,2,40,80,Cash
+4288,2026-06-30,Samosa,Snacks,1,20,20,Cash
+4289,2026-06-30,Masala Dosa,Breakfast,3,60,180,UPI
+4290,2026-06-30,Idli Sambar,Breakfast,3,40,120,Card
+4291,2026-06-30,Masala Dosa,Breakfast,2,60,120,Wallet
+4292,2026-06-30,Paneer Roll,Snacks,3,70,210,UPI
+4293,2026-06-30,Veg Biryani,Meals,3,90,270,Wallet
+4294,2026-06-30,Cold Coffee,Beverages,2,45,90,Wallet
+4295,2026-06-30,Cold Coffee,Beverages,2,45,90,Wallet
+4296,2026-06-30,Chicken Biryani,Meals,3,130,390,Cash
+4297,2026-06-30,Paneer Roll,Snacks,3,70,210,UPI
+4298,2026-06-30,Fried Rice,Meals,2,80,160,Card
+4299,2026-06-30,Masala Dosa,Breakfast,2,60,120,Card
+4300,2026-06-30,Paneer Roll,Snacks,2,70,140,UPI
+4301,2026-06-30,Tea,Beverages,1,15,15,Wallet
+4302,2026-06-30,Veg Sandwich,Snacks,2,50,100,UPI
+4303,2026-06-30,Idli Sambar,Breakfast,1,40,40,UPI
+4304,2026-06-30,Veg Biryani,Meals,2,90,180,Card
+4305,2026-06-30,Masala Dosa,Breakfast,2,60,120,Wallet
+4306,2026-06-30,Masala Dosa,Breakfast,1,60,60,Card
+4307,2026-06-30,Cold Coffee,Beverages,2,45,90,UPI
+4308,2026-06-30,Veg Biryani,Meals,1,90,90,Cash
+4309,2026-06-30,Tea,Beverages,2,15,30,UPI
+4310,2026-06-30,Samosa,Snacks,1,20,20,Card
+4311,2026-06-30,Chicken Biryani,Meals,1,130,130,Wallet
+4312,2026-06-30,Veg Sandwich,Snacks,2,50,100,UPI
+4313,2026-06-30,Samosa,Snacks,3,20,60,Card
+4314,2026-06-30,Veg Sandwich,Snacks,3,50,150,Wallet
+4315,2026-06-30,Paneer Roll,Snacks,3,70,210,Wallet
+4316,2026-06-30,Cold Coffee,Beverages,1,45,45,Card
+4317,2026-06-30,Chicken Biryani,Meals,1,130,130,Card
+4318,2026-06-30,Veg Sandwich,Snacks,3,50,150,UPI
+4319,2026-06-30,Veg Biryani,Meals,3,90,270,Wallet
+4320,2026-06-30,Paneer Roll,Snacks,3,70,210,Card
+4321,2026-06-30,Tea,Beverages,1,15,15,Wallet
+4322,2026-06-30,Veg Sandwich,Snacks,3,50,150,Wallet
+4323,2026-06-30,Paneer Roll,Snacks,3,70,210,UPI
+4324,2026-06-30,Chicken Biryani,Meals,2,130,260,Card
+4325,2026-06-30,Fried Rice,Meals,1,80,80,Wallet
+4326,2026-06-30,Veg Biryani,Meals,2,90,180,Wallet
+4327,2026-06-30,Chicken Biryani,Meals,3,130,390,Card
+4328,2026-06-30,Idli Sambar,Breakfast,3,40,120,Card
+4329,2026-06-30,Masala Dosa,Breakfast,3,60,180,UPI
+4330,2026-06-30,Veg Biryani,Meals,3,90,270,Wallet
+4331,2026-06-30,Cold Coffee,Beverages,1,45,45,Card
+4332,2026-06-30,Masala Dosa,Breakfast,3,60,180,UPI
+4333,2026-06-30,Masala Dosa,Breakfast,1,60,60,Cash
+4334,2026-06-30,Veg Biryani,Meals,1,90,90,Card
+4335,2026-06-30,Fried Rice,Meals,2,80,160,Cash
+4336,2026-06-30,Fried Rice,Meals,1,80,80,Wallet
+4337,2026-06-30,Veg Biryani,Meals,1,90,90,Cash
+4338,2026-06-30,Veg Biryani,Meals,3,90,270,Cash
+4339,2026-06-30,Fried Rice,Meals,2,80,160,UPI
+4340,2026-06-30,Tea,Beverages,2,15,30,Cash
+4341,2026-06-30,Fried Rice,Meals,2,80,160,UPI
+4342,2026-06-30,Chicken Biryani,Meals,3,130,390,Card
+4343,2026-06-30,Idli Sambar,Breakfast,1,40,40,UPI
+4344,2026-06-30,Masala Dosa,Breakfast,2,60,120,UPI
+4345,2026-06-30,Masala Dosa,Breakfast,3,60,180,UPI
+4346,2026-06-30,Tea,Beverages,2,15,30,Cash
+4347,2026-06-30,Masala Dosa,Breakfast,3,60,180,Wallet
+4348,2026-06-30,Chicken Biryani,Meals,3,130,390,Cash
+4349,2026-06-30,Paneer Roll,Snacks,2,70,140,UPI
+4350,2026-06-30,Samosa,Snacks,2,20,40,Card
+4351,2026-06-30,Paneer Roll,Snacks,3,70,210,Wallet
+4352,2026-06-30,Masala Dosa,Breakfast,3,60,180,UPI
+4353,2026-06-30,Chicken Biryani,Meals,3,130,390,Cash
+4354,2026-06-30,Idli Sambar,Breakfast,3,40,120,Cash
+4355,2026-06-30,Tea,Beverages,3,15,45,UPI
+4356,2026-06-30,Samosa,Snacks,1,20,20,Cash
+4357,2026-06-30,Samosa,Snacks,2,20,40,Card
+4358,2026-06-30,Tea,Beverages,1,15,15,Card
+4359,2026-06-30,Paneer Roll,Snacks,1,70,70,Card
+4360,2026-06-30,Fried Rice,Meals,2,80,160,Card
+4361,2026-06-30,Cold Coffee,Beverages,3,45,135,Card
